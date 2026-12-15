@@ -1,0 +1,111 @@
+{
+  "lesson_id": "iro_a2_01",
+  "jlpt_level": "NONE",
+  "jft_level": "JFT_A2",
+  "theme_tag": "Irodori A2 L.1",
+  "title": {
+    "jp": "新[あたら]しい町[まち]の生活[せいかつ]",
+    "en": "Lesson 1: Settling Into a New Town",
+    "mm": "အခန်း ၁ - မြို့အသစ်တွင် နေထိုင်စ အတွေ့အကြုံ"
+  },
+  "can_do": {
+    "en": "Talk about moving to a new town and recommend local spots to coworkers.",
+    "mm": "မြို့သစ်သို့ ပြောင်းရွှေ့နေထိုင်ခြင်းနှင့် အနီးအနားရှိ ကောင်းသောနေရာများကို လုပ်ဖော်ကိုင်ဖက်များထံ ပြောပြနိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_iro_a2_01"
+  ],
+  "kanji_ids": [
+    "k_mnn02_01",
+    "k_mnn02_02"
+  ],
+  "grammar_ids": [
+    "g_iro_a2_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_iro_a2_01",
+      "jp": "駅の近くに安いスーパーがあって、とても便利です。",
+      "furigana": "駅[えき]の近[ちか]くに安[やす]いスーパーがあって、とても便[べん]利[り]です。",
+      "en": "There is an affordable supermarket near the station, so it is very convenient.",
+      "mm": "ဘူတာနားမှာ ဈေးသက်သာတဲ့ စူပါမားကတ်ရှိလို့ အရမ်းအဆင်ပြေပါတယ်။",
+      "nuance": {
+        "en": "～て connects a reason/feature smoothly to an evaluation.",
+        "mm": "～て ဖြင့် အကြောင်းရင်း/အခြေအနေကို ဆက်ပြီး အဆင်ပြေကြောင်း ပြောပြနိုင်ပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_iro_a2_01",
+      "topic_tag": "Workplace Chat",
+      "title": {
+        "jp": "引[ひ]っ越[こ]しのメッセージ",
+        "en": "Moving Town Chat Message",
+        "mm": "အိမ်ပြောင်းခြင်း မက်ဆေ့ချ်"
+      },
+      "passage": {
+        "jp": "先週、川越に引っ越しました。アパートは静かで、近くに大きな公園があります。日曜日によく散歩します。今度、おいしいパン屋さんも紹介してください。",
+        "furigana": "先[せん]週[しゅう]、川[かわ]越[ごえ]に引[ひ]っ越[こ]しました。アパートは静[しず]かで、近[ちか]くに大[おお]きな公[こう]園[えん]があります。日[にち]曜[よう]日[び]によく散[さん]歩[ぽ]します。今[こん]度[ど]、おいしいパン屋[や]さんも紹[しょう]介[かい]してください。",
+        "en": "Last week I moved to Kawagoe. My apartment is quiet, and there is a large park nearby. I often take walks on Sundays. Next time, please introduce a delicious bakery too.",
+        "mm": "ပြီးခဲ့တဲ့အပတ်က ခါဝါဂိုအဲမြို့ကို ပြောင်းလာပါတယ်။ တိုက်ခန်းက တိတ်ဆိတ်ပြီး အနီးနားမှာ ပန်းခြံကြီးတစ်ခု ရှိပါတယ်။ တနင်္ဂနွေနေ့တွေမှာ လမ်းလျှောက်လေ့ရှိပါတယ်။ နောက်တစ်ခါ စားကောင်းတဲ့ ပေါင်မုန့်ဆိုင်လည်း မိတ်ဆက်ပေးပါဦး။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "rq_iro_a2_01",
+          "question": {
+            "jp": "アパートの近くに何がありますか。",
+            "furigana": "アパートの近[ちか]くに何[なに]がありますか。",
+            "en": "What is near the apartment?",
+            "mm": "တိုက်ခန်းနားမှာ ဘာရှိလဲ။"
+          },
+          "options": [
+            {
+              "jp": "大きな公園",
+              "furigana": "大[おお]きな公[こう]園[えん]",
+              "mm": "ပန်းခြံကြီး"
+            },
+            {
+              "jp": "大きな病院",
+              "furigana": "大[おお]きな病[びょう]院[いん]",
+              "mm": "ဆေးရုံကြီး"
+            }
+          ],
+          "correct_index": 0,
+          "explanation_mm": "「近くに大きな公園があります」 ဟု ရေးသားထားပါသည်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_iro_a2_01",
+      "title": {
+        "jp": "近[ちか]くのパン屋[や]さん",
+        "en": "Recommending a Local Bakery",
+        "mm": "အနီးနားက ပေါင်မုန့်ဆိုင် မိတ်ဆက်ခြင်း"
+      },
+      "scene": {
+        "setting": "Cozy neighborhood bakery and grocery",
+        "visual_description_en": "Shopkeeper and customer at a bright neighborhood bakery.",
+        "visual_description_mm": "ရပ်ကွက်ထဲက ပေါင်မုန့်ဆိုင်လေးတွင် ဝယ်ယူအားပေးနေပုံ။",
+        "image_prompt": "Cozy neighborhood bakery and grocery, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_iro_a2_01.jpg",
+      "audio_file": "lst_iro_a2_01.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "同僚 (Coworker)",
+          "role": "staff",
+          "voice_gender": "male",
+          "jp": "駅の南口に焼きたてのパン屋があって、安くておいしいですよ。",
+          "furigana": "駅[えき]の南[みなみ]口[ぐち]に焼[や]きたてのパン屋[や]があって、安[やす]くておいしいですよ。",
+          "en": "There is a freshly baked bakery at the south exit of the station—cheap and delicious!",
+          "mm": "ဘူတာတောင်ဘက်ထွက်ပေါက်နားမှာ ပူပူနွေးနွေးဖုတ်တဲ့ ပေါင်မုန့်ဆိုင်ရှိတယ်၊ ဈေးသက်သာပြီး အရမ်းစားကောင်းတယ်။"
+        }
+      ],
+      "quiz": []
+    }
+  ]
+}

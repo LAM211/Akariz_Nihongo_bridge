@@ -1,0 +1,226 @@
+{
+  "lesson_id": "mnn_01",
+  "jlpt_level": "N5",
+  "jft_level": "NONE",
+  "theme_tag": "Minna L.1",
+  "title": {
+    "jp": "初[はじ]めまして・自[じ]己[こ]紹[しょう]介[かい]",
+    "en": "Lesson 1: Nice to Meet You & Introductions",
+    "mm": "အခန်း ၁ - မိတ်ဆက်ခြင်းနှင့် အခြေခံဝါကျ"
+  },
+  "can_do": {
+    "en": "Introduce your name, nationality, occupation, and ask politely about others.",
+    "mm": "မိမိအမည်၊ လူမျိုး၊ အလုပ်အကိုင်ကို မိတ်ဆက်ပြောဆိုနိုင်ပြီး တစ်ဖက်သားကို ယဉ်ကျေးစွာ မေးမြန်းနိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_mnn01_01",
+    "v_mnn01_02",
+    "v_mnn01_03",
+    "v_mnn01_04",
+    "v_mnn01_05"
+  ],
+  "kanji_ids": [
+    "k_mnn01_01",
+    "k_mnn01_02",
+    "k_mnn01_03",
+    "k_mnn01_04"
+  ],
+  "grammar_ids": [
+    "g_mnn01_01",
+    "g_mnn01_02",
+    "g_mnn01_03"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_mnn01_01",
+      "jp": "わたしはさくら病院の看護助手です。",
+      "furigana": "わたしはさくら病[びょう]院[いん]の看[かん]護[ご]助[じょ]手[しゅ]です。",
+      "en": "I am a nursing assistant at Sakura Hospital.",
+      "mm": "ကျွန်မက ဆာကူရာဆေးရုံက သူနာပြုအကူ ဖြစ်ပါတယ်။",
+      "nuance": {
+        "en": "Place the organization first, then の + role/occupation.",
+        "mm": "အဖွဲ့အစည်း/ကုမ္ပဏီအမည်ကို ရှေ့မှာထားပြီး の ဖြင့် အလုပ်အကိုင်ကို ဆက်ပါ။"
+      }
+    },
+    {
+      "id": "s_mnn01_02",
+      "jp": "ケンさんは先生じゃありません。エンジニアです。",
+      "furigana": "ケンさんは先[せん]生[せい]じゃありません。エンジニアです。",
+      "en": "Ken is not a teacher. He is an engineer.",
+      "mm": "ကန်စံက ဆရာ မဟုတ်ပါဘူး။ အင်ဂျင်နီယာ ဖြစ်ပါတယ်။",
+      "nuance": {
+        "en": "じゃありません is polite negative in speech; ではありません is more formal.",
+        "mm": "စကားပြောတွင် じゃありません ကို သုံးလေ့ရှိပြီး တရားဝင်စကားပြောတွင် ではありません ကို သုံးပါသည်။"
+      }
+    },
+    {
+      "id": "s_mnn01_03",
+      "jp": "マリアさんも日本語の学生です。",
+      "furigana": "マリアさんも日[に]本[ほん]語[ご]の学[がく]生[せい]です。",
+      "en": "Maria is also a Japanese language student.",
+      "mm": "မာရီယာစံလည်း ဂျပန်စာကျောင်းသူ ဖြစ်ပါတယ်။",
+      "nuance": {
+        "en": "Particle も replaces は when saying 'also / too'.",
+        "mm": "'～လည်း' ဟု ပြောလိုလျှင် は နေရာတွင် も ကို အစားထိုး သုံးရပါမည်။"
+      }
+    },
+    {
+      "id": "s_mnn01_04",
+      "jp": "あの方はどなたですか。— あおい病院の林先生です。",
+      "furigana": "あの方[かた]はどなたですか。— あおい病[びょう]院[いん]の林[はやし]先[せん]生[せい]です。",
+      "en": "Who is that person over there? — That is Dr. Hayashi from Aoi Hospital.",
+      "mm": "ဟိုဘက်က ပုဂ္ဂိုလ်က ဘယ်သူပါလဲ။ — အအိုအိဆေးရုံက ဆရာ ဟာယာရှီ ဖြစ်ပါတယ်။",
+      "nuance": {
+        "en": "あの方 and どなた are polite equivalents of あの人 and だれ.",
+        "mm": "あの方 (ထိုပုဂ္ဂိုလ်) နှင့် どなた (မည်သူ) တို့သည် あの人 နှင့် だれ ထက် ပိုမိုယဉ်ကျေးပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_mnn_01",
+      "topic_tag": "Welcome Profile",
+      "title": {
+        "jp": "さくらセンターの自[じ]己[こ]紹[しょう]介[かい]ボード",
+        "en": "Sakura Center Self-Introduction Board",
+        "mm": "ဆာကူရာစင်တာ မိတ်ဆက်သင်ပုန်း"
+      },
+      "passage": {
+        "jp": "おはようございます。わたしはヤミンです。ミャンマー人です。さくら病院の看護師じゃありません。介護士です。23歳です。あちらのテイラーさんはアメリカ人です。テイラーさんも介護士です。どうぞよろしくお願いします。",
+        "furigana": "おはようございます。わたしはヤミンです。ミャンマー人[じん]です。さくら病[びょう]院[いん]の看[かん]護[ご]師[し]じゃありません。介[かい]護[ご]士[し]です。23歳[さい]です。あちらのテイラーさんはアメリカ人[じん]です。テイラーさんも介[かい]護[ご]士[し]です。どうぞよろしくお願[ねが]いします。",
+        "en": "Good morning. I am Yamin. I am from Myanmar. I am not a nurse at Sakura Hospital; I am a care worker. I am 23 years old. Taylor over there is American. Taylor is also a care worker. Nice to meet you.",
+        "mm": "မင်္ဂလာနံနက်ခင်းပါ။ ကျွန်မက ယမင်း ဖြစ်ပါတယ်။ မြန်မာလူမျိုးပါ။ ဆာကူရာဆေးရုံက သူနာပြု မဟုတ်ပါဘူး။ သက်ကြီးရွယ်အိုပြုစုစောင့်ရှောက်သူ (Kaigoshi) ဖြစ်ပါတယ်။ အသက် ၂၃ နှစ် ရှိပါပြီ။ ဟိုဘက်က တေလာစံကတော့ အမေရိကန်လူမျိုး ဖြစ်ပါတယ်။ တေလာစံလည်း ပြုစုစောင့်ရှောက်သူ ဖြစ်ပါတယ်။ ကူညီစောင့်ရှောက်ပေးပါဦးရှင့်။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "rq_mnn01_01",
+          "question": {
+            "jp": "ヤミンさんは看護師ですか。",
+            "furigana": "ヤミンさんは看[かん]護[ご]師[し]ですか。",
+            "en": "Is Yamin a nurse?",
+            "mm": "ယမင်းစံက သူနာပြု ဖြစ်ပါသလား။"
+          },
+          "options": [
+            {
+              "jp": "はい、看護師です。",
+              "furigana": "はい、看[かん]護[ご]師[し]です。",
+              "mm": "ဟုတ်ကဲ့၊ သူနာပြုပါ။"
+            },
+            {
+              "jp": "いいえ、介護士です。",
+              "furigana": "いいえ、介[かい]護[ご]士[し]です。",
+              "mm": "မဟုတ်ပါဘူး၊ ပြုစုစောင့်ရှောက်သူပါ။"
+            },
+            {
+              "jp": "いいえ、教師です。",
+              "furigana": "いいえ、教[きょう]師[し]です。",
+              "mm": "မဟုတ်ပါဘူး၊ ဆရာမပါ။"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "စာပိုဒ်ထဲတွင် 「看護師じゃありません。介護士です。」 ဟု ဖော်ပြထားသောကြောင့် 介護士 ဖြစ်ပါသည်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_mnn_01",
+      "title": {
+        "jp": "日[に]本[ほん]語[ご]センターのロビーで",
+        "en": "At the Japanese Center Lobby",
+        "mm": "ဂျပန်စာသင်တန်းကျောင်း ဧည့်ခန်းမတွင်"
+      },
+      "scene": {
+        "setting": "Bright welcome lobby of a Japanese training center",
+        "visual_description_en": "A young Myanmar woman greets a Japanese coordinator and a male trainee at the center reception desk.",
+        "visual_description_mm": "သန့်ရှင်းသပ်ရပ်သော ဂျပန်စာသင်တန်း ဧည့်ခန်းမတွင် မြန်မာအမျိုးသမီးတစ်ဦးက ဂျပန်တာဝန်ခံနှင့် အတန်းဖော်လူငယ်တို့အား မိတ်ဆက်နေပုံ။",
+        "image_prompt": "Bright welcome lobby of a Japanese training center, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_mnn_01.jpg",
+      "audio_file": "lst_mnn_01.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "小林 (Kobayashi)",
+          "role": "staff",
+          "voice_gender": "female",
+          "jp": "おはようございます。わたしはさくらセンターの小林です。",
+          "furigana": "おはようございます。わたしはさくらセンターの小[こ]林[ばやし]です。",
+          "en": "Good morning. I am Kobayashi from Sakura Center.",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ။ ကျွန်မက ဆာကူရာစင်တာက ကိုဘာယာရှီ ဖြစ်ပါတယ်။"
+        },
+        {
+          "turn": 2,
+          "speaker": "ヤミン (Yamin)",
+          "role": "learner",
+          "voice_gender": "female",
+          "jp": "初めまして。ヤミンです。ミャンマー人です。どうぞよろしくお願いします。",
+          "furigana": "初[はじ]めまして。ヤミンです。ミャンマー人[じん]です。どうぞよろしくお願[ねが]いします。",
+          "en": "Nice to meet you. I am Yamin. I am from Myanmar.",
+          "mm": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ယမင်း ဖြစ်ပါတယ်။ မြန်မာလူမျိုးပါ။ ကူညီစောင့်ရှောက်ပေးပါဦးရှင့်။"
+        },
+        {
+          "turn": 3,
+          "speaker": "小林 (Kobayashi)",
+          "role": "staff",
+          "voice_gender": "female",
+          "jp": "ヤミンさん、お仕事は何ですか。",
+          "furigana": "ヤミンさん、お仕[し]事[ごと]は何[なん]ですか。",
+          "en": "Yamin, what is your occupation?",
+          "mm": "ယမင်းစံ အလုပ်အကိုင်က ဘာလဲရှင့်။"
+        },
+        {
+          "turn": 4,
+          "speaker": "ヤミン (Yamin)",
+          "role": "learner",
+          "voice_gender": "female",
+          "jp": "わたしは看護師です。あちらのケンさんも看護師ですか。",
+          "furigana": "わたしは看[かん]護[ご]師[し]です。あちらのケンさんも看[かん]護[ご]師[し]ですか。",
+          "en": "I am a nurse. Is Ken over there a nurse too?",
+          "mm": "ကျွန်မက သူနာပြုပါ။ ဟိုဘက်က ကန်စံလည်း သူနာပြုပဲလားရှင့်။"
+        },
+        {
+          "turn": 5,
+          "speaker": "ケン (Ken)",
+          "role": "learner",
+          "voice_gender": "male",
+          "jp": "いいえ、看護師じゃありません。わたしはエンジニアです。24歳です。",
+          "furigana": "いいえ、看[かん]護[ご]師[し]じゃありません。わたしはエンジニアです。24歳[さい]です。",
+          "en": "No, I am not a nurse. I am an engineer. I am 24 years old.",
+          "mm": "ဟင့်အင်း၊ သူနာပြု မဟုတ်ပါဘူး။ ကျွန်တော်က အင်ဂျင်နီယာပါ။ အသက် ၂၄ နှစ် ရှိပါပြီ။"
+        }
+      ],
+      "quiz": [
+        {
+          "quiz_id": "q_mnn01_01",
+          "question": {
+            "jp": "ヤミンさんのお仕事は何ですか。",
+            "furigana": "ヤミンさんのお仕[し]事[ごと]は何[なん]ですか。",
+            "en": "What is Yamin's job?",
+            "mm": "ယမင်းစံရဲ့ အလုပ်အကိုင်က ဘာလဲ။"
+          },
+          "options": [
+            {
+              "jp": "教師",
+              "furigana": "教[きょう]師[し]",
+              "mm": "ဆရာမ"
+            },
+            {
+              "jp": "看護師",
+              "furigana": "看[かん]護[ご]師[し]",
+              "mm": "သူနာပြု"
+            },
+            {
+              "jp": "エンジニア",
+              "furigana": "エンジニア",
+              "mm": "အင်ဂျင်နီယာ"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "ヤミン က 「わたしは看護師です」 ဟု ပြောထားသောကြောင့် သူနာပြု ဖြစ်ပါသည်။"
+        }
+      ]
+    }
+  ]
+}

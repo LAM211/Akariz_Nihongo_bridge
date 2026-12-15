@@ -1,0 +1,156 @@
+{
+  "lesson_id": "mnn_03",
+  "jlpt_level": "N5",
+  "jft_level": "NONE",
+  "theme_tag": "Minna L.3",
+  "title": {
+    "jp": "ここはどこですか・場[ば]所[しょ]と値[ね]段[だん]",
+    "en": "Places, Floors & Prices",
+    "mm": "အခန်း ၃ - နေရာဒေသနှင့် ဈေးနှုန်းမေးခြင်း"
+  },
+  "can_do": {
+    "en": "Understand and use key expressions from Places, Floors & Prices.",
+    "mm": "အခန်း ၃ - နေရာဒေသနှင့် ဈေးနှုန်းမေးခြင်း မှ အဓိက ဝေါဟာရနှင့် ဝါကျပုံစံများကို လက်တွေ့အသုံးချနိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_mnn_03_01"
+  ],
+  "kanji_ids": [
+    "k_core_yama",
+    "k_core_kawa"
+  ],
+  "grammar_ids": [
+    "g_mnn_03_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_mnn_03_01",
+      "jp": "お手洗いはあそこです。エレベーターの隣です。",
+      "furigana": "お手[て]洗[あら]いはあそこです。エレベーターの隣[となり]です。",
+      "en": "The restroom is over there, next to the elevator.",
+      "mm": "သန့်စင်ခန်းက ဟိုဘက်မှာပါ။ ဓာတ်လှေကားဘေးမှာ ရှိပါတယ်။",
+      "nuance": {
+        "en": "Use こちら / そちら / あちら when guiding guests or customers politely in shops or offices.",
+        "mm": "ဆိုင်နှင့် ရုံးခန်းများတွင် ဧည့်သည်ကို လမ်းညွှန်ရာ၌ ここ အစား こちら / そちら / あちら ကို သုံးလျှင် ပိုမိုယဉ်ကျေးပါသည်။"
+      }
+    },
+    {
+      "id": "s_mnn_03_02",
+      "jp": "すみません、ワイン売り場はどこですか。",
+      "furigana": "すみません、ワイン売[う]り場[ば]はどこですか。",
+      "en": "Excuse me, where is the wine section?",
+      "mm": "တစ်ဆိတ်လောက်၊ ဝိုင်အရောင်းကောင်တာက ဘယ်နားမှာလဲရှင့်။",
+      "nuance": {
+        "en": "Polite everyday phrasing used in conversations.",
+        "mm": "နေ့စဉ်စကားပြောတွင် ယဉ်ကျေးစွာ ပြောဆိုသည့်ပုံစံ ဖြစ်ပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_mnn_03_01",
+      "topic_tag": "Minna L.3 Reading",
+      "title": {
+        "jp": "ここはどこですか・場[ば]所[しょ]と値[ね]段[だん]",
+        "en": "Places, Floors & Prices — Short Passage",
+        "mm": "အခန်း ၃ - နေရာဒေသနှင့် ဈေးနှုန်းမေးခြင်း — စာဖတ်လေ့ကျင့်ခန်း"
+      },
+      "passage": {
+        "jp": "お手洗いはあそこです。エレベーターの隣です。 すみません、ワイン売り場はどこですか。 地下一階でございます。あちらのエレベーターでどうぞ。",
+        "furigana": "お手[て]洗[あら]いはあそこです。エレベーターの隣[となり]です。 すみません、ワイン売[う]り場[ば]はどこですか。 地[ち]下[か]一[いっ]階[かい]でございます。あちらのエレベーターでどうぞ。",
+        "en": "The restroom is over there, next to the elevator. Excuse me, where is the wine section? It is on Basement 1. Please take that elevator over there.",
+        "mm": "သန့်စင်ခန်းက ဟိုဘက်မှာပါ။ ဓာတ်လှေကားဘေးမှာ ရှိပါတယ်။ တစ်ဆိတ်လောက်၊ ဝိုင်အရောင်းကောင်တာက ဘယ်နားမှာလဲရှင့်။ မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "q_rd_mnn_03",
+          "question": {
+            "jp": "本文の内容に合うものはどれですか。",
+            "furigana": "本[ほん]文[ぶん]の内[ない]容[よう]に合[あ]うものはどれですか。",
+            "en": "Which statement matches the passage?",
+            "mm": "စာပိုဒ်၏ အကြောင်းအရာနှင့် ကိုက်ညီသော အဖြေကို ရွေးပါ။"
+          },
+          "options": [
+            {
+              "jp": "地下一階でございます。あちらのエレベーターでどうぞ。",
+              "furigana": "地[ち]下[か]一[いっ]階[かい]でございます。あちらのエレベーターでどうぞ。",
+              "mm": "မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။"
+            },
+            {
+              "jp": "確認しませんでした。",
+              "furigana": "確[かく]認[にん]しませんでした。",
+              "mm": "စစ်ဆေးအတည်ပြုခြင်း မလုပ်ခဲ့ပါ။"
+            }
+          ],
+          "correct_index": 0,
+          "explanation_mm": "မှန်ကန်သောအဖြေမှာ (1) ဖြစ်ပါသည် — မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_mnn_03_01",
+      "title": {
+        "jp": "Minna L.3 会話",
+        "en": "Places, Floors & Prices Listening Practice",
+        "mm": "အခန်း ၃ - နေရာဒေသနှင့် ဈေးနှုန်းမေးခြင်း — နားထောင်လေ့ကျင့်ခန်း"
+      },
+      "scene": {
+        "setting": "Minna L.3 • Everyday Dialogue Scene",
+        "visual_description_en": "Textbook scene illustration for Places, Floors & Prices (hosted remotely on remote_content/listening_media/).",
+        "visual_description_mm": "အခန်း ၃ - နေရာဒေသနှင့် ဈေးနှုန်းမေးခြင်း အတွက် သရုပ်ဖော်ပုံနှင့် နားထောင်ခန်း MP3 ကို Remote Server မှ Offline Cache ဆွဲသိမ်းနိုင်ပါသည်။",
+        "image_prompt": "Minna L.3 • Everyday Dialogue Scene, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_mnn_03_01.jpg",
+      "audio_file": "lst_mnn_03_01.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "Yamin",
+          "role": "Learner",
+          "voice_gender": "female",
+          "jp": "すみません、ワイン売り場はどこですか。",
+          "furigana": "すみません、ワイン売[う]り場[ば]はどこですか。",
+          "en": "Excuse me, where is the wine section?",
+          "mm": "တစ်ဆိတ်လောက်၊ ဝိုင်အရောင်းကောင်တာက ဘယ်နားမှာလဲရှင့်။"
+        },
+        {
+          "turn": 2,
+          "speaker": "Ken",
+          "role": "Partner",
+          "voice_gender": "male",
+          "jp": "地下一階でございます。あちらのエレベーターでどうぞ。",
+          "furigana": "地[ち]下[か]一[いっ]階[かい]でございます。あちらのエレベーターでどうぞ。",
+          "en": "It is on Basement 1. Please take that elevator over there.",
+          "mm": "မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။"
+        }
+      ],
+      "quiz": [
+        {
+          "quiz_id": "q_lst_mnn_03",
+          "question": {
+            "jp": "会話のあと、二人はどうしますか。",
+            "furigana": "会[かい]話[わ]のあと、二[ふた]人[り]はどうしますか。",
+            "en": "What do the two speakers agree to do?",
+            "mm": "စကားပြောပြီးနောက် နှစ်ဦးသား ဘာလုပ်ကြမည်နည်း။"
+          },
+          "options": [
+            {
+              "jp": "地下一階でございます。あちらのエレベーターでどうぞ。",
+              "furigana": "地[ち]下[か]一[いっ]階[かい]でございます。あちらのエレベーターでどうぞ。",
+              "mm": "မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။"
+            },
+            {
+              "jp": "何もしません。",
+              "furigana": "何[なに]もしません。",
+              "mm": "ဘာမှ မလုပ်ပါ။"
+            }
+          ],
+          "correct_index": 0,
+          "explanation_mm": "မြေအောက် ၁ ထပ်မှာပါခင်ဗျာ။ ဟိုဘက်က ဓာတ်လှေကားနဲ့ ဆင်းသွားနိုင်ပါတယ်။ ဟု သဘောတူခဲ့ကြပါသည်။"
+        }
+      ]
+    }
+  ]
+}
