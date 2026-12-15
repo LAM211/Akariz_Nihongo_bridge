@@ -1,0 +1,1823 @@
+{
+  "tips": [
+    {
+      "id": "tip_mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "grammar_id": "g_mnn01_01",
+      "lesson_id": "mnn_01",
+      "category": "Speaking Tip",
+      "title": "わたしは ကို ဖြုတ်ပြောတတ်သော သဘာဝစကားပြော",
+      "en": "Omit わたしは in natural conversation when it is obvious you are talking about yourself.",
+      "mm": "စကားပြောရာတွင် မိမိကိုယ်မိမိ ပြောနေမှန်း သိသာပါက わたしは ကို မထည့်ဘဲ 「ヤミンです」 ဟု တိုက်ရိုက်ပြောလျှင် ပိုသဘာဝကျပါသည်။",
+      "example": {
+        "jp": "初[はじ]めまして。ヤミンです。",
+        "en": "Nice to meet you. I am Yamin.",
+        "mm": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ယမင်း ဖြစ်ပါတယ်။"
+      },
+      "source": "N5 Conversation Tip"
+    },
+    {
+      "id": "tip_mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn26_01",
+      "lesson_id": "mnn_26",
+      "category": "Exam Trap",
+      "title": "～んです vs ～から",
+      "en": "Use ～んです when responding to a curious situation; avoid sounding overly blunt with ～から alone.",
+      "mm": "အခြေအနေတစ်ခုကို ယဉ်ကျေးစွာ ရှင်းပြလိုသည့်အခါ ～から です ထက် ～んです ကို သုံးခြင်းက ပိုမိုနူးညံ့သိမ်မွေ့ပါသည်။",
+      "example": {
+        "jp": "電[でん]車[しゃ]が遅[おく]れたんです。",
+        "en": "It is because the train was delayed.",
+        "mm": "ရထားနောက်ကျသွားလို့ပါ။"
+      },
+      "source": "JLPT N4 Coach"
+    },
+    {
+      "id": "tip_mnn_03",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_03_01",
+      "lesson_id": "mnn_03",
+      "category": "Study Tip",
+      "title": "ここ vs こちら (ပိုယဉ်ကျေးတဲ့ နေရာညွှန်း)",
+      "en": "Use こちら / そちら / あちら when guiding guests or customers politely in shops or offices.",
+      "mm": "ဆိုင်နှင့် ရုံးခန်းများတွင် ဧည့်သည်ကို လမ်းညွှန်ရာ၌ ここ အစား こちら / そちら / あちら ကို သုံးလျှင် ပိုမိုယဉ်ကျေးပါသည်။",
+      "example": {
+        "jp": "すみません、ワイン売[う]り場[ば]はどこですか。",
+        "en": "Excuse me, where is the wine section?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဝိုင်အရောင်းကောင်တာက ဘယ်နားမှာလဲရှင့်။"
+      },
+      "source": "Minna L.3 Guide"
+    },
+    {
+      "id": "tip_mnn_04",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_04_01",
+      "lesson_id": "mnn_04",
+      "category": "Study Tip",
+      "title": "～時 に (Time Particle に ပါသင့်/မပါသင့်)",
+      "en": "Specific clock times take に (7時に起きます), while relative words like 今日, 毎日, 明日 do NOT take に.",
+      "mm": "နာရီအတိအကျ (7時に) နောက်တွင် に ထည့်ရသော်လည်း 毎日 (နေ့တိုင်း)၊ 今日 (ဒီနေ့)၊ 明日 (မနက်ဖြန်) နောက်တွင် に မထည့်ရပါ။",
+      "example": {
+        "jp": "さくら図[と]書[しょ]館[かん]は日[にち]曜[よう]日[び]も開[あ]いていますか。",
+        "en": "Is Sakura Library also open on Sundays?",
+        "mm": "ဆာကူရာစာကြည့်တိုက်က တနင်္ဂနွေနေ့လည်း ဖွင့်ပါသလားရှင့်။"
+      },
+      "source": "Minna L.4 Guide"
+    },
+    {
+      "id": "tip_mnn_05",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_05_01",
+      "lesson_id": "mnn_05",
+      "category": "Study Tip",
+      "title": "歩いて (ခြေလျင်) မှာ で မထည့်ရပါ",
+      "en": "Vehicles take で (電車で), but walking uses 歩いて without で.",
+      "mm": "ရထား/ကားများတွင် 電車で ဟု で ထည့်သော်လည်း ခြေလျင်လျှောက်လျှင် 歩いて ဟုသာ ပြောပြီး で မထည့်ရပါ။",
+      "example": {
+        "jp": "いつ日[に]本[ほん]へ来[き]ましたか。",
+        "en": "When did you come to Japan?",
+        "mm": "ဘယ်တုန်းက ဂျပန်ကို ရောက်လာတာလဲရှင့်။"
+      },
+      "source": "Minna L.5 Guide"
+    },
+    {
+      "id": "tip_mnn_06",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_06_01",
+      "lesson_id": "mnn_06",
+      "category": "Study Tip",
+      "title": "に vs で (နေရာပြ Particle ခွဲနည်း)",
+      "en": "Static location takes に, whereas active actions (eat, study, buy) take で (カフェでコーヒーを飲みます).",
+      "mm": "ရှိနေသည့်နေရာတွင် に သုံးပြီး တစ်စုံတစ်ခုပြုလုပ်ရာနေရာ (ဥပမာ- စားသောက်ဆိုင်၌ စားသည်) တွင် で ကို သုံးရပါမည်။",
+      "example": {
+        "jp": "週[しゅう]末[まつ]、いっしょに映[えい]画[が]を見[み]ませんか。",
+        "en": "Would you like to watch a movie together this weekend?",
+        "mm": "စနေ/တနင်္ဂနွေ အတူတူ ရုပ်ရှင်သွားမကြည့်ချင်ဘူးလား။"
+      },
+      "source": "Minna L.6 Guide"
+    },
+    {
+      "id": "tip_mnn_07",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_07_01",
+      "lesson_id": "mnn_07",
+      "category": "Study Tip",
+      "title": "Minna L.7 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.7 Guide"
+    },
+    {
+      "id": "tip_mnn_08",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_08_01",
+      "lesson_id": "mnn_08",
+      "category": "Study Tip",
+      "title": "Minna L.8 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.8 Guide"
+    },
+    {
+      "id": "tip_mnn_09",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_09_01",
+      "lesson_id": "mnn_09",
+      "category": "Study Tip",
+      "title": "Minna L.9 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.9 Guide"
+    },
+    {
+      "id": "tip_mnn_10",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_10_01",
+      "lesson_id": "mnn_10",
+      "category": "Study Tip",
+      "title": "Minna L.10 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.10 Guide"
+    },
+    {
+      "id": "tip_mnn_11",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_11_01",
+      "lesson_id": "mnn_11",
+      "category": "Study Tip",
+      "title": "Minna L.11 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.11 Guide"
+    },
+    {
+      "id": "tip_mnn_12",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_12_01",
+      "lesson_id": "mnn_12",
+      "category": "Study Tip",
+      "title": "Minna L.12 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.12 Guide"
+    },
+    {
+      "id": "tip_mnn_13",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_13_01",
+      "lesson_id": "mnn_13",
+      "category": "Study Tip",
+      "title": "Minna L.13 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.13 Guide"
+    },
+    {
+      "id": "tip_mnn_14",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_14_01",
+      "lesson_id": "mnn_14",
+      "category": "Study Tip",
+      "title": "Minna L.14 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.14 Guide"
+    },
+    {
+      "id": "tip_mnn_15",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_15_01",
+      "lesson_id": "mnn_15",
+      "category": "Study Tip",
+      "title": "Minna L.15 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.15 Guide"
+    },
+    {
+      "id": "tip_mnn_16",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_16_01",
+      "lesson_id": "mnn_16",
+      "category": "Study Tip",
+      "title": "Minna L.16 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.16 Guide"
+    },
+    {
+      "id": "tip_mnn_17",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_17_01",
+      "lesson_id": "mnn_17",
+      "category": "Study Tip",
+      "title": "Minna L.17 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.17 Guide"
+    },
+    {
+      "id": "tip_mnn_18",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_18_01",
+      "lesson_id": "mnn_18",
+      "category": "Study Tip",
+      "title": "Minna L.18 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.18 Guide"
+    },
+    {
+      "id": "tip_mnn_19",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_19_01",
+      "lesson_id": "mnn_19",
+      "category": "Study Tip",
+      "title": "Minna L.19 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.19 Guide"
+    },
+    {
+      "id": "tip_mnn_20",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_20_01",
+      "lesson_id": "mnn_20",
+      "category": "Study Tip",
+      "title": "Minna L.20 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.20 Guide"
+    },
+    {
+      "id": "tip_mnn_21",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_21_01",
+      "lesson_id": "mnn_21",
+      "category": "Study Tip",
+      "title": "Minna L.21 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.21 Guide"
+    },
+    {
+      "id": "tip_mnn_22",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_22_01",
+      "lesson_id": "mnn_22",
+      "category": "Study Tip",
+      "title": "Minna L.22 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.22 Guide"
+    },
+    {
+      "id": "tip_mnn_23",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_23_01",
+      "lesson_id": "mnn_23",
+      "category": "Study Tip",
+      "title": "Minna L.23 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.23 Guide"
+    },
+    {
+      "id": "tip_mnn_24",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_24_01",
+      "lesson_id": "mnn_24",
+      "category": "Study Tip",
+      "title": "Minna L.24 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.24 Guide"
+    },
+    {
+      "id": "tip_mnn_25",
+      "levels": [
+        "N5"
+      ],
+      "grammar_id": "g_mnn_25_01",
+      "lesson_id": "mnn_25",
+      "category": "Study Tip",
+      "title": "Minna L.25 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、準[じゅん]備[び]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding preparation?",
+        "mm": "တစ်ဆိတ်လောက်၊ ကြိုတင်ပြင်ဆင်ခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.25 Guide"
+    },
+    {
+      "id": "tip_mnn_27",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_27_01",
+      "lesson_id": "mnn_27",
+      "category": "Study Tip",
+      "title": "Minna L.27 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.27 Guide"
+    },
+    {
+      "id": "tip_mnn_28",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_28_01",
+      "lesson_id": "mnn_28",
+      "category": "Study Tip",
+      "title": "Minna L.28 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.28 Guide"
+    },
+    {
+      "id": "tip_mnn_29",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_29_01",
+      "lesson_id": "mnn_29",
+      "category": "Study Tip",
+      "title": "Minna L.29 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.29 Guide"
+    },
+    {
+      "id": "tip_mnn_30",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_30_01",
+      "lesson_id": "mnn_30",
+      "category": "Study Tip",
+      "title": "Minna L.30 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.30 Guide"
+    },
+    {
+      "id": "tip_mnn_31",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_31_01",
+      "lesson_id": "mnn_31",
+      "category": "Study Tip",
+      "title": "Minna L.31 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.31 Guide"
+    },
+    {
+      "id": "tip_mnn_32",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_32_01",
+      "lesson_id": "mnn_32",
+      "category": "Study Tip",
+      "title": "Minna L.32 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.32 Guide"
+    },
+    {
+      "id": "tip_mnn_33",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_33_01",
+      "lesson_id": "mnn_33",
+      "category": "Study Tip",
+      "title": "Minna L.33 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.33 Guide"
+    },
+    {
+      "id": "tip_mnn_34",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_34_01",
+      "lesson_id": "mnn_34",
+      "category": "Study Tip",
+      "title": "Minna L.34 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.34 Guide"
+    },
+    {
+      "id": "tip_mnn_35",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_35_01",
+      "lesson_id": "mnn_35",
+      "category": "Study Tip",
+      "title": "Minna L.35 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.35 Guide"
+    },
+    {
+      "id": "tip_mnn_36",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_36_01",
+      "lesson_id": "mnn_36",
+      "category": "Study Tip",
+      "title": "Minna L.36 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.36 Guide"
+    },
+    {
+      "id": "tip_mnn_37",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_37_01",
+      "lesson_id": "mnn_37",
+      "category": "Study Tip",
+      "title": "Minna L.37 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.37 Guide"
+    },
+    {
+      "id": "tip_mnn_38",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_38_01",
+      "lesson_id": "mnn_38",
+      "category": "Study Tip",
+      "title": "Minna L.38 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.38 Guide"
+    },
+    {
+      "id": "tip_mnn_39",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_39_01",
+      "lesson_id": "mnn_39",
+      "category": "Study Tip",
+      "title": "Minna L.39 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.39 Guide"
+    },
+    {
+      "id": "tip_mnn_40",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_40_01",
+      "lesson_id": "mnn_40",
+      "category": "Study Tip",
+      "title": "Minna L.40 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.40 Guide"
+    },
+    {
+      "id": "tip_mnn_41",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_41_01",
+      "lesson_id": "mnn_41",
+      "category": "Study Tip",
+      "title": "Minna L.41 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.41 Guide"
+    },
+    {
+      "id": "tip_mnn_42",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_42_01",
+      "lesson_id": "mnn_42",
+      "category": "Study Tip",
+      "title": "Minna L.42 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.42 Guide"
+    },
+    {
+      "id": "tip_mnn_43",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_43_01",
+      "lesson_id": "mnn_43",
+      "category": "Study Tip",
+      "title": "Minna L.43 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.43 Guide"
+    },
+    {
+      "id": "tip_mnn_44",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_44_01",
+      "lesson_id": "mnn_44",
+      "category": "Study Tip",
+      "title": "Minna L.44 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.44 Guide"
+    },
+    {
+      "id": "tip_mnn_45",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_45_01",
+      "lesson_id": "mnn_45",
+      "category": "Study Tip",
+      "title": "Minna L.45 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.45 Guide"
+    },
+    {
+      "id": "tip_mnn_46",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_46_01",
+      "lesson_id": "mnn_46",
+      "category": "Study Tip",
+      "title": "Minna L.46 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.46 Guide"
+    },
+    {
+      "id": "tip_mnn_47",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_47_01",
+      "lesson_id": "mnn_47",
+      "category": "Study Tip",
+      "title": "Minna L.47 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.47 Guide"
+    },
+    {
+      "id": "tip_mnn_48",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_48_01",
+      "lesson_id": "mnn_48",
+      "category": "Study Tip",
+      "title": "Minna L.48 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.48 Guide"
+    },
+    {
+      "id": "tip_mnn_49",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_49_01",
+      "lesson_id": "mnn_49",
+      "category": "Study Tip",
+      "title": "Minna L.49 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.49 Guide"
+    },
+    {
+      "id": "tip_mnn_50",
+      "levels": [
+        "N4"
+      ],
+      "grammar_id": "g_mnn_50_01",
+      "lesson_id": "mnn_50",
+      "category": "Study Tip",
+      "title": "Minna L.50 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding contact / notice?",
+        "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Minna L.50 Guide"
+    },
+    {
+      "id": "tip_iro_a1_02",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_02_01",
+      "lesson_id": "iro_a1_02",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.2 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.2 Guide"
+    },
+    {
+      "id": "tip_iro_a1_03",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_03_01",
+      "lesson_id": "iro_a1_03",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.3 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.3 Guide"
+    },
+    {
+      "id": "tip_iro_a1_04",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_04_01",
+      "lesson_id": "iro_a1_04",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.4 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.4 Guide"
+    },
+    {
+      "id": "tip_iro_a1_05",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_05_01",
+      "lesson_id": "iro_a1_05",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.5 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.5 Guide"
+    },
+    {
+      "id": "tip_iro_a1_06",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_06_01",
+      "lesson_id": "iro_a1_06",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.6 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.6 Guide"
+    },
+    {
+      "id": "tip_iro_a1_07",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_07_01",
+      "lesson_id": "iro_a1_07",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.7 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.7 Guide"
+    },
+    {
+      "id": "tip_iro_a1_08",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_08_01",
+      "lesson_id": "iro_a1_08",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.8 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.8 Guide"
+    },
+    {
+      "id": "tip_iro_a1_09",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_09_01",
+      "lesson_id": "iro_a1_09",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.9 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.9 Guide"
+    },
+    {
+      "id": "tip_iro_a1_10",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_10_01",
+      "lesson_id": "iro_a1_10",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.10 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.10 Guide"
+    },
+    {
+      "id": "tip_iro_a1_11",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_11_01",
+      "lesson_id": "iro_a1_11",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.11 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.11 Guide"
+    },
+    {
+      "id": "tip_iro_a1_12",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_12_01",
+      "lesson_id": "iro_a1_12",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.12 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.12 Guide"
+    },
+    {
+      "id": "tip_iro_a1_13",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_13_01",
+      "lesson_id": "iro_a1_13",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.13 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.13 Guide"
+    },
+    {
+      "id": "tip_iro_a1_14",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_14_01",
+      "lesson_id": "iro_a1_14",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.14 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.14 Guide"
+    },
+    {
+      "id": "tip_iro_a1_15",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_15_01",
+      "lesson_id": "iro_a1_15",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.15 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.15 Guide"
+    },
+    {
+      "id": "tip_iro_a1_16",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_16_01",
+      "lesson_id": "iro_a1_16",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.16 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.16 Guide"
+    },
+    {
+      "id": "tip_iro_a1_17",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_17_01",
+      "lesson_id": "iro_a1_17",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.17 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.17 Guide"
+    },
+    {
+      "id": "tip_iro_a1_18",
+      "levels": [
+        "JFT_A1"
+      ],
+      "grammar_id": "g_iro_a1_18_01",
+      "lesson_id": "iro_a1_18",
+      "category": "Study Tip",
+      "title": "Irodori A1 L.18 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、確[かく]認[にん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding confirmation?",
+        "mm": "တစ်ဆိတ်လောက်၊ အတည်ပြုစစ်ဆေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A1 L.18 Guide"
+    },
+    {
+      "id": "tip_iro_a2_02",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_02_01",
+      "lesson_id": "iro_a2_02",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.2 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.2 Guide"
+    },
+    {
+      "id": "tip_iro_a2_03",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_03_01",
+      "lesson_id": "iro_a2_03",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.3 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.3 Guide"
+    },
+    {
+      "id": "tip_iro_a2_04",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_04_01",
+      "lesson_id": "iro_a2_04",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.4 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.4 Guide"
+    },
+    {
+      "id": "tip_iro_a2_05",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_05_01",
+      "lesson_id": "iro_a2_05",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.5 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.5 Guide"
+    },
+    {
+      "id": "tip_iro_a2_06",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_06_01",
+      "lesson_id": "iro_a2_06",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.6 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.6 Guide"
+    },
+    {
+      "id": "tip_iro_a2_07",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_07_01",
+      "lesson_id": "iro_a2_07",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.7 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.7 Guide"
+    },
+    {
+      "id": "tip_iro_a2_08",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_08_01",
+      "lesson_id": "iro_a2_08",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.8 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.8 Guide"
+    },
+    {
+      "id": "tip_iro_a2_09",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_09_01",
+      "lesson_id": "iro_a2_09",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.9 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.9 Guide"
+    },
+    {
+      "id": "tip_iro_a2_10",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_10_01",
+      "lesson_id": "iro_a2_10",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.10 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.10 Guide"
+    },
+    {
+      "id": "tip_iro_a2_11",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_11_01",
+      "lesson_id": "iro_a2_11",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.11 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.11 Guide"
+    },
+    {
+      "id": "tip_iro_a2_12",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_12_01",
+      "lesson_id": "iro_a2_12",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.12 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.12 Guide"
+    },
+    {
+      "id": "tip_iro_a2_13",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_13_01",
+      "lesson_id": "iro_a2_13",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.13 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.13 Guide"
+    },
+    {
+      "id": "tip_iro_a2_14",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_14_01",
+      "lesson_id": "iro_a2_14",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.14 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.14 Guide"
+    },
+    {
+      "id": "tip_iro_a2_15",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_15_01",
+      "lesson_id": "iro_a2_15",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.15 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.15 Guide"
+    },
+    {
+      "id": "tip_iro_a2_16",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_16_01",
+      "lesson_id": "iro_a2_16",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.16 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.16 Guide"
+    },
+    {
+      "id": "tip_iro_a2_17",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_17_01",
+      "lesson_id": "iro_a2_17",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.17 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.17 Guide"
+    },
+    {
+      "id": "tip_iro_a2_18",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_18_01",
+      "lesson_id": "iro_a2_18",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.18 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.18 Guide"
+    },
+    {
+      "id": "tip_iro_a2_19",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_19_01",
+      "lesson_id": "iro_a2_19",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.19 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.19 Guide"
+    },
+    {
+      "id": "tip_iro_a2_20",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_20_01",
+      "lesson_id": "iro_a2_20",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.20 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.20 Guide"
+    },
+    {
+      "id": "tip_iro_a2_21",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_21_01",
+      "lesson_id": "iro_a2_21",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.21 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.21 Guide"
+    },
+    {
+      "id": "tip_iro_a2_22",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_22_01",
+      "lesson_id": "iro_a2_22",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.22 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.22 Guide"
+    },
+    {
+      "id": "tip_iro_a2_23",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_23_01",
+      "lesson_id": "iro_a2_23",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.23 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.23 Guide"
+    },
+    {
+      "id": "tip_iro_a2_24",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_24_01",
+      "lesson_id": "iro_a2_24",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.24 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.24 Guide"
+    },
+    {
+      "id": "tip_iro_a2_25",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_25_01",
+      "lesson_id": "iro_a2_25",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.25 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.25 Guide"
+    },
+    {
+      "id": "tip_iro_a2_26",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_26_01",
+      "lesson_id": "iro_a2_26",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.26 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.26 Guide"
+    },
+    {
+      "id": "tip_iro_a2_27",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_27_01",
+      "lesson_id": "iro_a2_27",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.27 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.27 Guide"
+    },
+    {
+      "id": "tip_iro_a2_28",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_28_01",
+      "lesson_id": "iro_a2_28",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.28 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.28 Guide"
+    },
+    {
+      "id": "tip_iro_a2_29",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_29_01",
+      "lesson_id": "iro_a2_29",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.29 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.29 Guide"
+    },
+    {
+      "id": "tip_iro_a2_30",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_30_01",
+      "lesson_id": "iro_a2_30",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.30 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.30 Guide"
+    },
+    {
+      "id": "tip_iro_a2_31",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_31_01",
+      "lesson_id": "iro_a2_31",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.31 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.31 Guide"
+    },
+    {
+      "id": "tip_iro_a2_32",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_32_01",
+      "lesson_id": "iro_a2_32",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.32 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.32 Guide"
+    },
+    {
+      "id": "tip_iro_a2_33",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_33_01",
+      "lesson_id": "iro_a2_33",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.33 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.33 Guide"
+    },
+    {
+      "id": "tip_iro_a2_34",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_34_01",
+      "lesson_id": "iro_a2_34",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.34 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.34 Guide"
+    },
+    {
+      "id": "tip_iro_a2_35",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_35_01",
+      "lesson_id": "iro_a2_35",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.35 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.35 Guide"
+    },
+    {
+      "id": "tip_iro_a2_36",
+      "levels": [
+        "JFT_A2"
+      ],
+      "grammar_id": "g_iro_a2_36_01",
+      "lesson_id": "iro_a2_36",
+      "category": "Study Tip",
+      "title": "Irodori A2 L.36 · Self-Study Tip & Exam Note",
+      "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+      "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+      "example": {
+        "jp": "すみません、相[そう]談[だん]について確[かく]認[にん]してもいいですか。",
+        "en": "Excuse me, may I check regarding consultation / advice?",
+        "mm": "တစ်ဆိတ်လောက်၊ တိုင်ပင်ဆွေးနွေးခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+      },
+      "source": "Irodori A2 L.36 Guide"
+    }
+  ]
+}
