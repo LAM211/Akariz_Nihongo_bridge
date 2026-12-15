@@ -1,0 +1,32 @@
+name: akariz_nihongo_bridge
+description: "JLPT N5-N4 and JFT-Basic A1-A2 Tri-language Self-Study App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.3
+  flutter_tts: ^4.2.5
+  just_audio: ^0.10.6
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/data/lessons/
+    - assets/data/vocab/
+    - assets/data/kanji/
+    - assets/data/grammar/
+    - assets/data/tips/
