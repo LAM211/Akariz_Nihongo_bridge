@@ -1,0 +1,1244 @@
+{
+  "kanji": [
+    {
+      "id": "k_mnn01_01",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "私",
+      "strokes": 7,
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたし",
+        "わたくし"
+      ],
+      "meaning": {
+        "en": "I, private, personal",
+        "mm": "ကျွန်တော် / ကျွန်မ၊ ကိုယ်ပိုင်"
+      },
+      "group_tag": "Minna L.1",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Left radical 禾 (grain) + right 厶 (self). Used for personal/private words.",
+        "mm": "ဘယ်ဘက် စပါးနှံ 禾 နှင့် ညာဘက် 厶 တွဲထားပြီး ကိုယ်ပိုင် / ကျွန်တော် ဟု မှတ်သားနိုင်ပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn01_03"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "私",
+          "furigana": "私[わたし]",
+          "meaning_mm": "ကျွန်တော် / ကျွန်မ"
+        },
+        {
+          "word": "私立",
+          "furigana": "私[し]立[りつ]",
+          "meaning_mm": "ပုဂ္ဂလိက (ကျောင်း)"
+        },
+        {
+          "word": "私鉄",
+          "furigana": "私[し]鉄[てつ]",
+          "meaning_mm": "ပုဂ္ဂလိက ရထားလိုင်း"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn01_02",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "先",
+      "strokes": 6,
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき"
+      ],
+      "meaning": {
+        "en": "Previous, ahead, teacher",
+        "mm": "အရင်၊ ရှေ့၊ ဆရာ"
+      },
+      "group_tag": "Minna L.1",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Pairs with 生 to form 先生 (teacher) or 週 to form 先週 (last week).",
+        "mm": "生 နှင့်တွဲလျှင် 先生 (ဆရာ)၊ 週 နှင့်တွဲလျှင် 先週 (ပြီးခဲ့သည့်အပတ်) ဖြစ်လာပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_mnn01_04"
+      ],
+      "examples": [
+        {
+          "word": "先生",
+          "furigana": "先[せん]生[せい]",
+          "meaning_mm": "ဆရာ / ဆရာမ"
+        },
+        {
+          "word": "先週",
+          "furigana": "先[せん]週[しゅう]",
+          "meaning_mm": "ပြီးခဲ့သည့်အပတ်"
+        },
+        {
+          "word": "先月",
+          "furigana": "先[せん]月[げつ]",
+          "meaning_mm": "ပြီးခဲ့သည့်လ"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn01_03",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "和",
+      "strokes": 8,
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "やわ.らぐ"
+      ],
+      "meaning": {
+        "en": "Harmony, Japanese style",
+        "mm": "ငြိမ်းချမ်းမှု၊ ဂျပန်စတိုင်"
+      },
+      "group_tag": "Minna L.1",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Shares the left radical 禾 (grain) with 私, but pairs with 口 (mouth) on the right.",
+        "mm": "私 နှင့် ဘယ်ဘက် 禾 တူသော်လည်း ညာဘက်တွင် 口 ပါသဖြင့် ရေးသားပုံတူ၍ မှားတတ်သော Kanji ဖြစ်ပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn01_01"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "和食",
+          "furigana": "和[わ]食[しょく]",
+          "meaning_mm": "ဂျပန်ရိုးရာအစားအစာ"
+        },
+        {
+          "word": "平和",
+          "furigana": "平[へい]和[わ]",
+          "meaning_mm": "ငြိမ်းချမ်းရေး"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn01_04",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "後",
+      "strokes": 9,
+      "onyomi": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunyomi": [
+        "あと",
+        "うし.ろ"
+      ],
+      "meaning": {
+        "en": "After, behind, later",
+        "mm": "နောက်ပိုင်း၊ အနောက်"
+      },
+      "group_tag": "Core Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Opposite of 先 / 前 when expressing time order or position.",
+        "mm": "အချိန်အစဉ်တွင် 先 (ရှေ့/အရင်) ၏ ဆန့်ကျင်ဘက် အဓိပ္ပာယ်အဖြစ် နောက်/ပြီးနောက် ဟု သုံးပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_mnn01_02"
+      ],
+      "examples": [
+        {
+          "word": "午後",
+          "furigana": "午[ご]後[ご]",
+          "meaning_mm": "မွန်းလွဲပိုင်း"
+        },
+        {
+          "word": "後ろ",
+          "furigana": "後[うし]ろ",
+          "meaning_mm": "အနောက်ဘက်"
+        },
+        {
+          "word": "最後",
+          "furigana": "最[さい]後[ご]",
+          "meaning_mm": "နောက်ဆုံး"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn02_01",
+      "lesson_id": "mnn_02",
+      "levels": [
+        "N5",
+        "JFT_A2"
+      ],
+      "kanji": "本",
+      "strokes": 5,
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "meaning": {
+        "en": "Book, origin, main",
+        "mm": "စာအုပ်၊ မူလ၊ အဓိက"
+      },
+      "group_tag": "Minna L.2",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Tree 木 with a horizontal mark at the root. Compare with 休 (rest) and 体 (body).",
+        "mm": "သစ်ပင် 木 အောက်ခြေတွင် မျဉ်းတိုထည့်ထားပြီး အခြေခံ/စာအုပ်ဟု မှတ်သားနိုင်ပါသည်။ 木 နှင့် ဆင်တူ၍ ခွဲခြားမှတ်ပါ။"
+      },
+      "similar_ids": [
+        "k_mnn02_02"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "日本",
+          "furigana": "日[に]本[ほん]",
+          "meaning_mm": "ဂျပန်နိုင်ငံ"
+        },
+        {
+          "word": "本屋",
+          "furigana": "本[ほん]屋[や]",
+          "meaning_mm": "စာအုပ်ဆိုင်"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn02_02",
+      "lesson_id": "mnn_02",
+      "levels": [
+        "N5",
+        "JFT_A2"
+      ],
+      "kanji": "休",
+      "strokes": 6,
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす.む"
+      ],
+      "meaning": {
+        "en": "Rest, day off",
+        "mm": "အနားယူသည်၊ ပိတ်ရက်"
+      },
+      "group_tag": "Minna L.2",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Person 亻 leaning against a tree 木 to rest. Similar in look to 体 (body).",
+        "mm": "လူ 亻 က သစ်ပင် 木 ကို မှီပြီး အနားယူနေပုံဖြစ်ပါသည်။ 体 (ခန္ဓာကိုယ်) နှင့် ရေးပုံတူ၍ သတိထားပါ။"
+      },
+      "similar_ids": [
+        "k_mnn02_01"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "休み",
+          "furigana": "休[やす]み",
+          "meaning_mm": "အားလပ်ရက် / အနားယူခြင်း"
+        },
+        {
+          "word": "休日",
+          "furigana": "休[きゅう]日[じつ]",
+          "meaning_mm": "ရုံးပိတ်ရက်"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn26_01",
+      "lesson_id": "mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "kanji": "出",
+      "strokes": 5,
+      "onyomi": [
+        "シュツ"
+      ],
+      "kunyomi": [
+        "で.る",
+        "だ.す"
+      ],
+      "meaning": {
+        "en": "Exit, put out, leave",
+        "mm": "ထွက်သည်၊ ထုတ်သည်"
+      },
+      "group_tag": "Minna L.26",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Opposite of 入 (enter). Used in ゴミを出す (put out garbage) and 出口 (exit).",
+        "mm": "入 (ဝင်သည်) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။ ゴミを出す (အမှိုက်ထုတ်ပစ်သည်) တွင် အသုံးများပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_mnn26_02"
+      ],
+      "examples": [
+        {
+          "word": "出口",
+          "furigana": "出[で]口[ぐち]",
+          "meaning_mm": "ထွက်ပေါက်"
+        },
+        {
+          "word": "出す",
+          "furigana": "出[だ]す",
+          "meaning_mm": "ထုတ်သည် / ပစ်သည်"
+        }
+      ]
+    },
+    {
+      "id": "k_mnn26_02",
+      "lesson_id": "mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "kanji": "入",
+      "strokes": 2,
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "はい.る",
+        "い.れる"
+      ],
+      "meaning": {
+        "en": "Enter, put in",
+        "mm": "ဝင်သည်၊ ထည့်သည်"
+      },
+      "group_tag": "Minna L.26",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Opposite of 出 (exit). Compare 入 (enter) with 人 (person).",
+        "mm": "出 (ထွက်သည်) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။ 人 (လူ) နှင့် ရေးသားပုံ ဆင်တူ၍ အပေါ်ထိပ်ချွန်ပုံ ခွဲခြားမှတ်ပါ။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_mnn26_01"
+      ],
+      "examples": [
+        {
+          "word": "入口",
+          "furigana": "入[いり]口[ぐち]",
+          "meaning_mm": "ဝင်ပေါက်"
+        },
+        {
+          "word": "入れる",
+          "furigana": "入[い]れる",
+          "meaning_mm": "ထည့်သည်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_yama",
+      "lesson_id": "mnn_03",
+      "levels": [
+        "N5",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "山",
+      "strokes": 3,
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "やま"
+      ],
+      "meaning": {
+        "en": "Mountain",
+        "mm": "တောင်"
+      },
+      "group_tag": "Nature Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Three vertical peaks rising from a base — the classic pictograph of a mountain.",
+        "mm": "တောင်ထွတ် ၃ ခုပုံစံကို တိုက်ရိုက်ရေးဆွဲထားသော Kanji ဖြစ်ပြီး 富士山 (ဖူဂျီတောင်) တွင် တွေ့ရပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn26_01"
+      ],
+      "antonym_ids": [
+        "k_core_kawa"
+      ],
+      "examples": [
+        {
+          "word": "山",
+          "furigana": "山[やま]",
+          "meaning_mm": "တောင်"
+        },
+        {
+          "word": "富士山",
+          "furigana": "富[ふ]士[じ]山[さん]",
+          "meaning_mm": "ဖူဂျီတောင်"
+        },
+        {
+          "word": "火山",
+          "furigana": "火[か]山[ざん]",
+          "meaning_mm": "မီးတောင်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_kawa",
+      "lesson_id": "mnn_03",
+      "levels": [
+        "N5",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "川",
+      "strokes": 3,
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "meaning": {
+        "en": "River, stream",
+        "mm": "မြစ် / ချောင်း"
+      },
+      "group_tag": "Nature Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Three flowing vertical lines representing water moving down a river.",
+        "mm": "ရေစီးကြောင်း ၃ ကြောင်း စီးဆင်းနေပုံဖြစ်ပါသည်။ 山 (တောင်) နှင့်တွဲ၍ 自然 (သဘာဝ) ဝေါဟာရများတွင် သုံးပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_yama"
+      ],
+      "examples": [
+        {
+          "word": "川",
+          "furigana": "川[かわ]",
+          "meaning_mm": "မြစ်"
+        },
+        {
+          "word": "山川",
+          "furigana": "山[やま]川[かわ]",
+          "meaning_mm": "တောင်နှင့်မြစ်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_hi",
+      "lesson_id": "mnn_04",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "日",
+      "strokes": 4,
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "か"
+      ],
+      "meaning": {
+        "en": "Day, sun, Japan",
+        "mm": "နေ့ / နေမင်း / ဂျပန်"
+      },
+      "group_tag": "Time Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Used in days of the week (日曜日), today (今日), and 日本 (Japan).",
+        "mm": "နေ့ရက်များ (日曜日) နှင့် 日本 (ဂျပန်) တွင် အသုံးအများဆုံး Kanji ဖြစ်ပါသည်။ 月 (လ) နှင့် ဆန့်ကျင်ဘက်တွဲမှတ်ပါ။"
+      },
+      "similar_ids": [
+        "k_core_tsuki"
+      ],
+      "antonym_ids": [
+        "k_core_tsuki"
+      ],
+      "examples": [
+        {
+          "word": "日本",
+          "furigana": "日[に]本[ほん]",
+          "meaning_mm": "ဂျပန်နိုင်ငံ"
+        },
+        {
+          "word": "毎日",
+          "furigana": "毎[まい]日[にち]",
+          "meaning_mm": "နေ့တိုင်း"
+        },
+        {
+          "word": "日曜日",
+          "furigana": "日[にち]曜[よう]日[び]",
+          "meaning_mm": "တနင်္ဂနွေနေ့"
+        }
+      ]
+    },
+    {
+      "id": "k_core_tsuki",
+      "lesson_id": "mnn_04",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "月",
+      "strokes": 4,
+      "onyomi": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ],
+      "meaning": {
+        "en": "Moon, month",
+        "mm": "လ / လမင်း"
+      },
+      "group_tag": "Time Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Crescent moon shape. Read がつ for calendar months (一月) and げつ in 今月 (this month).",
+        "mm": "ပြက္ခဒိန်လ (一月 = いちがつ) တွင် がつ ဟုဖတ်ပြီး 今月 (こんげつ) တွင် げつ ဟုဖတ်ပါသည်။"
+      },
+      "similar_ids": [
+        "k_core_hi"
+      ],
+      "antonym_ids": [
+        "k_core_hi"
+      ],
+      "examples": [
+        {
+          "word": "今月",
+          "furigana": "今[こん]月[げつ]",
+          "meaning_mm": "ဒီလ"
+        },
+        {
+          "word": "月曜日",
+          "furigana": "月[げつ]曜[よう]日[び]",
+          "meaning_mm": "တနင်္လာနေ့"
+        }
+      ]
+    },
+    {
+      "id": "k_core_iku",
+      "lesson_id": "mnn_05",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "行",
+      "strokes": 6,
+      "onyomi": [
+        "コウ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "い.く",
+        "おこな.う"
+      ],
+      "meaning": {
+        "en": "Go, conduct",
+        "mm": "သွားသည်"
+      },
+      "group_tag": "Movement Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Intersection crossroad icon. Pair with 来 (come) and 帰 (return).",
+        "mm": "လမ်းဆုံပုံစံ Kanji ဖြစ်ပြီး 来 (လာသည်) ၏ ဆန့်ကျင်ဘက် သွားသည် ဟု မှတ်သားပါ။"
+      },
+      "similar_ids": [
+        "k_mnn01_04"
+      ],
+      "antonym_ids": [
+        "k_core_kuru"
+      ],
+      "examples": [
+        {
+          "word": "行く",
+          "furigana": "行[い]く",
+          "meaning_mm": "သွားသည်"
+        },
+        {
+          "word": "銀行",
+          "furigana": "銀[ぎん]行[こう]",
+          "meaning_mm": "ဘဏ်"
+        },
+        {
+          "word": "旅行",
+          "furigana": "旅[りょ]行[こう]",
+          "meaning_mm": "ခရီးသွားခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "k_core_kuru",
+      "lesson_id": "mnn_05",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "来",
+      "strokes": 7,
+      "onyomi": [
+        "ライ"
+      ],
+      "kunyomi": [
+        "く.る"
+      ],
+      "meaning": {
+        "en": "Come, next",
+        "mm": "လာသည် / နောက်"
+      },
+      "group_tag": "Movement Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Used for 来週 (next week), 来月 (next month), 来年 (next year).",
+        "mm": "လာသည် (来る) အပြင် 来週 (နောက်အပတ်)၊ 来月 (နောက်လ) ကဲ့သို့ အနာဂတ်အချိန်များတွင်လည်း သုံးပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn02_01"
+      ],
+      "antonym_ids": [
+        "k_core_iku"
+      ],
+      "examples": [
+        {
+          "word": "来る",
+          "furigana": "来[く]る",
+          "meaning_mm": "လာသည်"
+        },
+        {
+          "word": "来週",
+          "furigana": "来[らい]週[しゅう]",
+          "meaning_mm": "နောက်အပတ်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_taberu",
+      "lesson_id": "mnn_06",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "食",
+      "strokes": 9,
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た.べる"
+      ],
+      "meaning": {
+        "en": "Eat, food, meal",
+        "mm": "စားသည် / အစားအသောက်"
+      },
+      "group_tag": "Daily Action",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Roof over a bowl of rice. Appears in 食べ物 (food), 食堂 (cafeteria).",
+        "mm": "ထမင်းပန်းကန်ပုံစံဖြစ်ပြီး 食べ物 (အစားအစာ) နှင့် 食事 (ထမင်းစားခြင်း) တွင် အသုံးများပါသည်။"
+      },
+      "similar_ids": [
+        "k_core_nomu"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "食べる",
+          "furigana": "食[た]べる",
+          "meaning_mm": "စားသည်"
+        },
+        {
+          "word": "食堂",
+          "furigana": "食[しょく]堂[どう]",
+          "meaning_mm": "ထမင်းစားဆောင်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_nomu",
+      "lesson_id": "mnn_06",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "飲",
+      "strokes": 12,
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の.む"
+      ],
+      "meaning": {
+        "en": "Drink",
+        "mm": "သောက်သည်"
+      },
+      "group_tag": "Daily Action",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Left radical 飠 (food/drink) + right 欠 (open mouth).",
+        "mm": "ဘယ်ဘက် 食 အတိုကောက် 飠 ပါဝင်ပြီး 飲み物 (သောက်စရာ) တွင် တွေ့ရပါသည်။"
+      },
+      "similar_ids": [
+        "k_core_taberu"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "飲む",
+          "furigana": "飲[の]む",
+          "meaning_mm": "သောက်သည်"
+        },
+        {
+          "word": "飲み物",
+          "furigana": "飲[の]み物[もの]",
+          "meaning_mm": "သောက်စရာ"
+        }
+      ]
+    },
+    {
+      "id": "k_core_ookii",
+      "lesson_id": "mnn_08",
+      "levels": [
+        "N5",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "大",
+      "strokes": 3,
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "おお.きい"
+      ],
+      "meaning": {
+        "en": "Big, large, university",
+        "mm": "ကြီးသော / များသော"
+      },
+      "group_tag": "Adjective Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Person stretching arms wide. Opposite of 小 (small).",
+        "mm": "လူတစ်ယောက် လက်နှစ်ဖက်ဆန့်ကားထားပုံဖြစ်ပြီး 小 (သေးသော) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn02_01"
+      ],
+      "antonym_ids": [
+        "k_core_chiisai"
+      ],
+      "examples": [
+        {
+          "word": "大きい",
+          "furigana": "大[おお]きい",
+          "meaning_mm": "ကြီးသော"
+        },
+        {
+          "word": "大学",
+          "furigana": "大[だい]学[がく]",
+          "meaning_mm": "တက္ကသိုလ်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_chiisai",
+      "lesson_id": "mnn_08",
+      "levels": [
+        "N5",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "小",
+      "strokes": 3,
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ちい.さい",
+        "こ"
+      ],
+      "meaning": {
+        "en": "Small, little",
+        "mm": "သေးငယ်သော"
+      },
+      "group_tag": "Adjective Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Opposite of 大 (big). Used in 小学校 (elementary school).",
+        "mm": "大 (ကြီးသော) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပြီး 小さい (သေးသော) တွင် သုံးပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_ookii"
+      ],
+      "examples": [
+        {
+          "word": "小さい",
+          "furigana": "小[ちい]さい",
+          "meaning_mm": "သေးသော"
+        },
+        {
+          "word": "小学校",
+          "furigana": "小[しょう]学[がっ]校[こう]",
+          "meaning_mm": "မူလတန်းကျောင်း"
+        }
+      ]
+    },
+    {
+      "id": "k_core_ue",
+      "lesson_id": "mnn_10",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "上",
+      "strokes": 3,
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "うえ",
+        "あ.がる"
+      ],
+      "meaning": {
+        "en": "Up, above, top",
+        "mm": "အပေါ် / တက်သည်"
+      },
+      "group_tag": "Direction Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Line rising above the ground line. Opposite of 下 (down/below).",
+        "mm": "မျဉ်းအပေါ်သို့ ထိုးထွက်နေပုံဖြစ်ပြီး 下 (အောက်) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_shita"
+      ],
+      "examples": [
+        {
+          "word": "上",
+          "furigana": "上[うえ]",
+          "meaning_mm": "အပေါ်"
+        },
+        {
+          "word": "上手",
+          "furigana": "上[じょう]手[ず]",
+          "meaning_mm": "တော်သော / ကျွမ်းကျင်သော"
+        }
+      ]
+    },
+    {
+      "id": "k_core_shita",
+      "lesson_id": "mnn_10",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "kanji": "下",
+      "strokes": 3,
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "した",
+        "さ.がる"
+      ],
+      "meaning": {
+        "en": "Down, below, under",
+        "mm": "အောက် / ဆင်းသည်"
+      },
+      "group_tag": "Direction Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Line pointing below the surface. Opposite of 上 (up/above).",
+        "mm": "မျဉ်းအောက်သို့ ညွှန်ပြနေပုံဖြစ်ပြီး 上 (အပေါ်) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_ue"
+      ],
+      "examples": [
+        {
+          "word": "下",
+          "furigana": "下[した]",
+          "meaning_mm": "အောက်"
+        },
+        {
+          "word": "地下鉄",
+          "furigana": "地[ち]下[か]鉄[てつ]",
+          "meaning_mm": "မြေအောက်ရထား"
+        }
+      ]
+    },
+    {
+      "id": "k_core_kau",
+      "lesson_id": "mnn_11",
+      "levels": [
+        "N5",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "買",
+      "strokes": 12,
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か.う"
+      ],
+      "meaning": {
+        "en": "Buy",
+        "mm": "ဝယ်သည်"
+      },
+      "group_tag": "Daily Action",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Net 罒 over shell/money 貝. Used in 買い物 (shopping).",
+        "mm": "ပိုက်ကွန် 罒 အောက်မှာ ငွေကြေး 貝 ပါဝင်ပြီး 買い物 (ဈေးဝယ်ခြင်း) တွင် အသုံးများပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_uru"
+      ],
+      "examples": [
+        {
+          "word": "買う",
+          "furigana": "買[か]う",
+          "meaning_mm": "ဝယ်သည်"
+        },
+        {
+          "word": "買い物",
+          "furigana": "買[かい]物[もの]",
+          "meaning_mm": "ဈေးဝယ်ခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "k_core_uru",
+      "lesson_id": "mnn_27",
+      "levels": [
+        "N4",
+        "JFT_A2"
+      ],
+      "kanji": "売",
+      "strokes": 7,
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う.る"
+      ],
+      "meaning": {
+        "en": "Sell",
+        "mm": "ရောင်းသည်"
+      },
+      "group_tag": "Daily Action",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Opposite of 買 (buy). Appears in 売り場 (sales counter).",
+        "mm": "買 (ဝယ်သည်) ၏ ဆန့်ကျင်ဘက် ဖြစ်ပြီး 売り場 (အရောင်းကောင်တာ) တွင် တွေ့ရပါသည်။"
+      },
+      "similar_ids": [
+        "k_core_yomu"
+      ],
+      "antonym_ids": [
+        "k_core_kau"
+      ],
+      "examples": [
+        {
+          "word": "売る",
+          "furigana": "売[う]る",
+          "meaning_mm": "ရောင်းသည်"
+        },
+        {
+          "word": "売り場",
+          "furigana": "売[う]り場[ば]",
+          "meaning_mm": "အရောင်းကောင်တာ"
+        }
+      ]
+    },
+    {
+      "id": "k_core_yomu",
+      "lesson_id": "mnn_14",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A2"
+      ],
+      "kanji": "読",
+      "strokes": 14,
+      "onyomi": [
+        "ドク"
+      ],
+      "kunyomi": [
+        "よ.む"
+      ],
+      "meaning": {
+        "en": "Read",
+        "mm": "ဖတ်သည်"
+      },
+      "group_tag": "Study Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Words radical 言 + 売. Be careful not to confuse with 売 (sell) or 続 (continue).",
+        "mm": "စကား言 နှင့် 売 တွဲထားပြီး 読書 (စာဖတ်ခြင်း) တွင် သုံးပါသည်။ 売 နှင့် 続 ကို ခွဲခြားမှတ်ပါ။"
+      },
+      "similar_ids": [
+        "k_core_uru"
+      ],
+      "antonym_ids": [
+        "k_core_kaku"
+      ],
+      "examples": [
+        {
+          "word": "読む",
+          "furigana": "読[よ]む",
+          "meaning_mm": "ဖတ်သည်"
+        },
+        {
+          "word": "読書",
+          "furigana": "読[どく]書[しょ]",
+          "meaning_mm": "စာဖတ်ခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "k_core_kaku",
+      "lesson_id": "mnn_14",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A2"
+      ],
+      "kanji": "書",
+      "strokes": 10,
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "か.く"
+      ],
+      "meaning": {
+        "en": "Write, book",
+        "mm": "ရေးသည် / စာအုပ်"
+      },
+      "group_tag": "Study Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Hand holding a brush over paper. Used in 辞書 (dictionary) and 図書館 (library).",
+        "mm": "စုတ်တံကိုင်ပြီး စာရေးနေပုံဖြစ်ပါသည်။ 辞書 (အဘိဓာန်) နှင့် 図書館 (စာကြည့်တိုက်) တို့တွင် ပါဝင်ပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [
+        "k_core_yomu"
+      ],
+      "examples": [
+        {
+          "word": "書く",
+          "furigana": "書[か]く",
+          "meaning_mm": "ရေးသည်"
+        },
+        {
+          "word": "辞書",
+          "furigana": "辞[じ]書[しょ]",
+          "meaning_mm": "အဘိဓာန်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_eki",
+      "lesson_id": "mnn_05",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "駅",
+      "strokes": 14,
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "meaning": {
+        "en": "Train station",
+        "mm": "ဘူတာရုံ"
+      },
+      "group_tag": "Transport Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Horse 馬 radical on left (historically post-horse relay stations).",
+        "mm": "ဘယ်ဘက်တွင် မြင်း 馬 ပါဝင်ပြီး 駅前 (ဘူတာရှေ့) နှင့် 東京駅 (တိုကျိုဘူတာ) တွင် သုံးပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "駅",
+          "furigana": "駅[えき]",
+          "meaning_mm": "ဘူတာရုံ"
+        },
+        {
+          "word": "駅前",
+          "furigana": "駅[えき]前[まえ]",
+          "meaning_mm": "ဘူတာရှေ့"
+        }
+      ]
+    },
+    {
+      "id": "k_core_densha",
+      "lesson_id": "mnn_23",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A1",
+        "JFT_A2"
+      ],
+      "kanji": "電",
+      "strokes": 13,
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [],
+      "meaning": {
+        "en": "Electricity",
+        "mm": "လျှပ်စစ်"
+      },
+      "group_tag": "Daily Life Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Rain 雨 + lightning bolt. Forms 電車 (train), 電話 (telephone), 電気 (light).",
+        "mm": "မိုး雨 နှင့် လျှပ်စီးပုံစံဖြစ်ပြီး 電車 (ရထား)၊ 電話 (ဖုန်း) စကားလုံးများတွင် ပါဝင်ပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "電車",
+          "furigana": "電[でん]車[しゃ]",
+          "meaning_mm": "ရထား"
+        },
+        {
+          "word": "電話",
+          "furigana": "電[でん]話[わ]",
+          "meaning_mm": "တယ်လီဖုန်း"
+        }
+      ]
+    },
+    {
+      "id": "k_core_kaisha",
+      "lesson_id": "mnn_28",
+      "levels": [
+        "N5",
+        "N4",
+        "JFT_A2"
+      ],
+      "kanji": "会",
+      "strokes": 6,
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あ.う"
+      ],
+      "meaning": {
+        "en": "Meet, company, society",
+        "mm": "တွေ့ဆုံသည် / ကုမ္ပဏီ"
+      },
+      "group_tag": "Workplace Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Used in 会う (meet), 会社 (company), and 会議 (meeting).",
+        "mm": "会う (တွေ့ဆုံသည်)၊ 会社 (ကုမ္ပဏီ) နှင့် 会議 (အစည်းအဝေး) တို့တွင် အသုံးများပါသည်။"
+      },
+      "similar_ids": [],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "会社",
+          "furigana": "会[かい]社[しゃ]",
+          "meaning_mm": "ကုမ္ပဏီ"
+        },
+        {
+          "word": "会う",
+          "furigana": "会[あ]う",
+          "meaning_mm": "တွေ့ဆုံသည်"
+        }
+      ]
+    },
+    {
+      "id": "k_core_tsukuru",
+      "lesson_id": "mnn_30",
+      "levels": [
+        "N4",
+        "JFT_A2"
+      ],
+      "kanji": "作",
+      "strokes": 7,
+      "onyomi": [
+        "サク",
+        "サ"
+      ],
+      "kunyomi": [
+        "つく.る"
+      ],
+      "meaning": {
+        "en": "Make, create",
+        "mm": "ပြုလုပ်သည် / ဖန်တီးသည်"
+      },
+      "group_tag": "Action Kanji",
+      "sources": "JLPT / JFT Core",
+      "note": {
+        "en": "Person 亻 + work/make. Used in 作る (make) and 作文 (essay).",
+        "mm": "လူ 亻 က ပစ္စည်းပြုလုပ်နေပုံဖြစ်ပြီး 作る (ပြုလုပ်သည်)၊ 作文 (စာစီစာကုံး) တွင် သုံးပါသည်။"
+      },
+      "similar_ids": [
+        "k_mnn02_02"
+      ],
+      "antonym_ids": [],
+      "examples": [
+        {
+          "word": "作る",
+          "furigana": "作[つく]る",
+          "meaning_mm": "ပြုလုပ်သည်"
+        },
+        {
+          "word": "作文",
+          "furigana": "作[さく]文[ぶん]",
+          "meaning_mm": "စာစီစာကုံး"
+        }
+      ]
+    }
+  ]
+}
