@@ -1,0 +1,2537 @@
+{
+  "vocab": [
+    {
+      "id": "v_mnn01_01",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "word": "私",
+      "reading": "わたし",
+      "furigana": "私[わたし]",
+      "romaji": "watashi",
+      "pos": "Pronoun",
+      "chapter_label": "Minna L.1",
+      "meaning": {
+        "en": "I, me",
+        "mm": "ကျွန်တော် / ကျွန်မ"
+      },
+      "note_mm": "သဘာဝစကားပြောတွင် မိမိအကြောင်းပြောနေကြောင်း ထင်ရှားပါက わたしは ကို ဖြုတ်ပြောလေ့ရှိပါသည်။",
+      "example": {
+        "jp": "私[わたし]はヤンゴンから来[き]ました。",
+        "en": "I came from Yangon.",
+        "mm": "ကျွန်မက ရန်ကုန်က လာတာပါ။"
+      }
+    },
+    {
+      "id": "v_mnn01_02",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "word": "看護師",
+      "reading": "かんごし",
+      "furigana": "看[かん]護[ご]師[し]",
+      "romaji": "kangoshi",
+      "pos": "Noun",
+      "chapter_label": "Minna L.1",
+      "meaning": {
+        "en": "Nurse",
+        "mm": "သူနာပြု"
+      },
+      "note_mm": "ဂျပန်ဆေးရုံများတွင် လက်ထောက်သူနာပြုအကူကို 看護助手 (かんごじょしゅ) ဟု ခေါ်ပါသည်။",
+      "example": {
+        "jp": "姉[あね]はさくら病[びょう]院[いん]の看[かん]護[ご]師[し]です。",
+        "en": "My older sister is a nurse at Sakura Hospital.",
+        "mm": "ကျွန်မအစ်မက ဆာကူရာဆေးရုံက သူနာပြု ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn01_03",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5"
+      ],
+      "word": "会社員",
+      "reading": "かいしゃいん",
+      "furigana": "会[かい]社[しゃ]員[いん]",
+      "romaji": "kaishain",
+      "pos": "Noun",
+      "chapter_label": "Minna L.1",
+      "meaning": {
+        "en": "Company employee",
+        "mm": "ကုမ္ပဏီဝန်ထမ်း"
+      },
+      "note_mm": "ကုမ္ပဏီအမည်ပါတွဲပြောလိုလျှင် 「～の社員 (しゃいん)」 ကို သုံးပါသည်။",
+      "example": {
+        "jp": "兄[あに]はトキワ商[しょう]事[じ]の社[しゃ]員[いん]です。",
+        "en": "My older brother is an employee of Tokiwa Trading.",
+        "mm": "ကျွန်တော့်အစ်ကိုက တိုကီဝါကုမ္ပဏီ ဝန်ထမ်းပါ။"
+      }
+    },
+    {
+      "id": "v_mnn01_04",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5"
+      ],
+      "word": "先生",
+      "reading": "せんせい",
+      "furigana": "先[せん]生[せい]",
+      "romaji": "sensei",
+      "pos": "Noun",
+      "chapter_label": "Minna L.1",
+      "meaning": {
+        "en": "Teacher, Doctor",
+        "mm": "ဆရာ / ဆရာမ / ဆရာဝန်"
+      },
+      "note_mm": "မိမိကိုယ်ကို ဆရာဟု မိတ်ဆက်လျှင် 先生 မသုံးဘဲ 教師 (きょうし) ကို သုံးရပါမည်။",
+      "example": {
+        "jp": "林[はやし]先[せん]生[せい]はとても優[やさ]しいです。",
+        "en": "Dr. Hayashi is very kind.",
+        "mm": "ဆရာ ဟာယာရှီက အရမ်းသဘောကောင်းပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn01_05",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5"
+      ],
+      "word": "病院",
+      "reading": "びょういん",
+      "furigana": "病[びょう]院[いん]",
+      "romaji": "byouin",
+      "pos": "Noun",
+      "chapter_label": "Minna L.1",
+      "meaning": {
+        "en": "Hospital",
+        "mm": "ဆေးရုံ"
+      },
+      "note_mm": "美容院 (びよういん - အလှပြင်ဆိုင်) နှင့် အသံထွက် ခွဲခြားမှတ်သားပါ။",
+      "example": {
+        "jp": "駅[えき]の前[まえ]に大[おお]きい病[びょう]院[いん]があります。",
+        "en": "There is a big hospital in front of the station.",
+        "mm": "ဘူတာရှေ့မှာ ဆေးရုံကြီးတစ်ရုံ ရှိပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn02_01",
+      "lesson_id": "mnn_02",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "word": "辞書",
+      "reading": "じしょ",
+      "furigana": "辞[じ]書[しょ]",
+      "romaji": "jisho",
+      "pos": "Noun",
+      "chapter_label": "Minna L.2",
+      "meaning": {
+        "en": "Dictionary",
+        "mm": "အဘိဓာန်"
+      },
+      "note_mm": "အီလက်ထရောနစ် အဘိဓာန်ကို 電子辞書 (でんしじしょ) ဟု ခေါ်ပါသည်။",
+      "example": {
+        "jp": "これはとても便[べん]利[り]な日[に]本[ほん]語[ご]の辞[じ]書[しょ]です。",
+        "en": "This is a very convenient Japanese dictionary.",
+        "mm": "ဒါက အရမ်းအသုံးဝင်တဲ့ ဂျပန်စာအဘိဓာန် ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn02_02",
+      "lesson_id": "mnn_02",
+      "levels": [
+        "N5"
+      ],
+      "word": "手帳",
+      "reading": "てちょう",
+      "furigana": "手[て]帳[ちょう]",
+      "romaji": "techou",
+      "pos": "Noun",
+      "chapter_label": "Minna L.2",
+      "meaning": {
+        "en": "Pocket planner, notebook",
+        "mm": "လက်ကိုင်မှတ်စုစာအုပ်"
+      },
+      "note_mm": "ဂျပန်တွင် အချိန်ဇယားရေးမှတ်ရန် သုံးသော မှတ်စုစာအုပ်ငယ် ဖြစ်ပါသည်။",
+      "example": {
+        "jp": "予定[よてい]を手[て]帳[ちょう]に書[か]きます。",
+        "en": "I write my schedule in a pocket planner.",
+        "mm": "အချိန်ဇယားကို လက်ကိုင်မှတ်စုစာအုပ်ထဲ ရေးမှတ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn26_01",
+      "lesson_id": "mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "word": "燃えるゴミ",
+      "reading": "もえるごみ",
+      "furigana": "燃[も]えるゴミ",
+      "romaji": "moeru gomi",
+      "pos": "Noun",
+      "chapter_label": "Minna L.26",
+      "meaning": {
+        "en": "Burnable garbage",
+        "mm": "မီးရှို့နိုင်သောအမှိုက်"
+      },
+      "note_mm": "မီးရှို့မရသောအမှိုက်ကို 燃えないゴミ (もえないごみ) ဟု ခွဲခြားထားပါသည်။",
+      "example": {
+        "jp": "燃[も]えるゴミは火[か]曜[よう]日[び]に出[だ]します。",
+        "en": "We put out burnable garbage on Tuesdays.",
+        "mm": "မီးရှို့နိုင်တဲ့အမှိုက်ကို အင်္ဂါနေ့မှာ ထုတ်ပစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn26_02",
+      "lesson_id": "mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "word": "管理人",
+      "reading": "かんりにん",
+      "furigana": "管[かん]理[り]人[にん]",
+      "romaji": "kanrinin",
+      "pos": "Noun",
+      "chapter_label": "Minna L.26",
+      "meaning": {
+        "en": "Building manager / caretaker",
+        "mm": "တိုက်ခန်းတာဝန်ခံ / အဆောက်အဦးစောင့်"
+      },
+      "note_mm": "ဂျပန်တိုက်ခန်းများတွင် စည်းကမ်းမေးလိုပါက 管理人さん ကို မေးနိုင်ပါသည်။",
+      "example": {
+        "jp": "分[わ]からないときは管[かん]理[り]人[にん]さんに聞[き]いてください。",
+        "en": "When unsure, please ask the building manager.",
+        "mm": "နားမလည်ပါက တိုက်ခန်းတာဝန်ခံကို မေးမြန်းပါ။"
+      }
+    },
+    {
+      "id": "v_iro_a1_01",
+      "lesson_id": "iro_a1_01",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "もう一度",
+      "reading": "もういちど",
+      "furigana": "もう一[いち]度[ど]",
+      "romaji": "mou ichido",
+      "pos": "Expression",
+      "chapter_label": "Irodori A1 L.1",
+      "meaning": {
+        "en": "Once more, again",
+        "mm": "နောက်တစ်ကြိမ် ထပ်ပြီး"
+      },
+      "note_mm": "နားမလည်လျှင် 「もう一度お願いします」 ဟု ယဉ်ကျေးစွာ ပြောနိုင်ပါသည်။",
+      "example": {
+        "jp": "すみません、もう一[いち]度[ど]ゆっくりお願[ねが]いします。",
+        "en": "Excuse me, once more slowly please.",
+        "mm": "တစ်ဆိတ်လောက်၊ နောက်တစ်ကြိမ် ဖြည်းဖြည်း ထပ်ပြောပေးပါဦး။"
+      }
+    },
+    {
+      "id": "v_iro_a2_01",
+      "lesson_id": "iro_a2_01",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "引っ越す",
+      "reading": "ひっこす",
+      "furigana": "引[ひ]っ越[こ]す",
+      "romaji": "hikkosu",
+      "pos": "Verb (G1)",
+      "chapter_label": "Irodori A2 L.1",
+      "meaning": {
+        "en": "To move (house)",
+        "mm": "အိမ်ပြောင်းရွှေ့သည်"
+      },
+      "note_mm": "ပြောင်းရွှေ့မည့်နေရာကို に ဖြင့် ပြပါသည်။ (例: 東京に引っ越す)",
+      "example": {
+        "jp": "来[らい]月[げつ]、川[かわ]越[ごえ]に引[ひ]っ越[こ]します。",
+        "en": "I will move to Kawagoe next month.",
+        "mm": "နောက်လ ခါဝါဂိုအဲကို အိမ်ပြောင်းပါမယ်။"
+      }
+    },
+    {
+      "id": "v_mnn_03_01",
+      "lesson_id": "mnn_03",
+      "levels": [
+        "N5"
+      ],
+      "word": "教室",
+      "reading": "きょうしつ",
+      "furigana": "教[きょう]室[しつ]",
+      "romaji": "kyoushitsu",
+      "pos": "Noun",
+      "chapter_label": "Minna L.3",
+      "meaning": {
+        "en": "Classroom",
+        "mm": "စာသင်ခန်း"
+      },
+      "note_mm": "အခန်းများကို ～室 ဖြင့် ဖွဲ့စည်းလေ့ရှိသည် (ဥပမာ 会議室 = အစည်းအဝေးခန်း)။",
+      "example": {
+        "jp": "お手[て]洗[あら]いはあそこです。エレベーターの隣[となり]です。",
+        "en": "The restroom is over there, next to the elevator.",
+        "mm": "သန့်စင်ခန်းက ဟိုဘက်မှာပါ။ ဓာတ်လှေကားဘေးမှာ ရှိပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn_04_01",
+      "lesson_id": "mnn_04",
+      "levels": [
+        "N5"
+      ],
+      "word": "起きます",
+      "reading": "おきます",
+      "furigana": "起[お]きます",
+      "romaji": "okimasu",
+      "pos": "Verb (G2)",
+      "chapter_label": "Minna L.4",
+      "meaning": {
+        "en": "Wake up, get up",
+        "mm": "အိပ်ရာထသည်"
+      },
+      "note_mm": "အိပ်ရာဝင်သည်မှာ 寝ます (ねます) ဖြစ်ပါသည်။",
+      "example": {
+        "jp": "毎[まい]朝[あさ]六[ろく]時[じ]半[はん]に起[お]きます。銀[ぎん]行[こう]は九[く]時[じ]から三[さん]時[じ]までです。",
+        "en": "I wake up at 6:30 every morning. The bank is open from 9 to 3.",
+        "mm": "မနက်တိုင်း ၆ နာရီခွဲမှာ အိပ်ရာထပါတယ်။ ဘဏ်က ၉ နာရီကနေ ၃ နာရီအထိ ဖွင့်ပါတယ်။"
+      }
+    },
+    {
+      "id": "v_mnn_05_01",
+      "lesson_id": "mnn_05",
+      "levels": [
+        "N5"
+      ],
+      "word": "電車",
+      "reading": "でんしゃ",
+      "furigana": "電[でん]車[しゃ]",
+      "romaji": "densha",
+      "pos": "Noun",
+      "chapter_label": "Minna L.5",
+      "meaning": {
+        "en": "Train",
+        "mm": "ရထား"
+      },
+      "note_mm": "မြေအောက်ရထားကို 地下鉄 (ちかてつ) ဟု ခေါ်ပါသည်။",
+      "example": {
+        "jp": "友[とも]達[だち]と電[でん]車[しゃ]で京[きょう]都[と]へ行[い]きます。",
+        "en": "I am going to Kyoto by train with my friend.",
+        "mm": "သူငယ်ချင်းနဲ့အတူ ရထားစီးပြီး ကျိုတိုကို သွားပါမယ်။"
+      }
+    },
+    {
+      "id": "v_mnn_06_01",
+      "lesson_id": "mnn_06",
+      "levels": [
+        "N5"
+      ],
+      "word": "昼ごはん",
+      "reading": "ひるごはん",
+      "furigana": "昼[ひる]ごはん",
+      "romaji": "hirugohan",
+      "pos": "Noun",
+      "chapter_label": "Minna L.6",
+      "meaning": {
+        "en": "Lunch",
+        "mm": "နေ့လယ်စာ"
+      },
+      "note_mm": "朝ごはん (မနက်စာ)၊ 晩ごはん (ညစာ) ဟု တွဲမှတ်ပါ။",
+      "example": {
+        "jp": "いっしょに食[しょく]堂[どう]で昼[ひる]ごはんを食[た]べませんか。",
+        "en": "Won’t you have lunch together at the cafeteria?",
+        "mm": "ထမင်းစားဆောင်မှာ အတူတူ နေ့လယ်စာ သွားမစားကြဘူးလား။"
+      }
+    },
+    {
+      "id": "v_mnn_07_01",
+      "lesson_id": "mnn_07",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.7",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.7 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "あげます・もらいます・道具[どうぐ]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Giving, Receiving & Tools.",
+        "mm": "အခန်း ၇ - ပေးခြင်း/လက်ခံခြင်းနှင့် ကိရိယာများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_08_01",
+      "lesson_id": "mnn_08",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.8",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.8 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "形容詞[けいようし]・街[まち]と人[ひと]の印象[いんしょう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Adjectives (い / な) & Impressions.",
+        "mm": "အခန်း ၈ - နာမဝိသေသနများနှင့် ဖော်ပြချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_09_01",
+      "lesson_id": "mnn_09",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.9",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.9 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "好[す]きです・上手[じょうず]です・理由[りゆう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Likes, Skills & Reasons (から).",
+        "mm": "အခန်း ၉ - နှစ်သက်မှု၊ ကျွမ်းကျင်မှုနှင့် အကြောင်းပြချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_10_01",
+      "lesson_id": "mnn_10",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.10",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.10 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "います・あります・位置[いち]関係[かんけい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Existence & Locations (上・下・中).",
+        "mm": "အခန်း ၁၀ - ရှိခြင်းနှင့် တည်နေရာအညွှန်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_11_01",
+      "lesson_id": "mnn_11",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.11",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.11 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "いくつありますか・数[かぞ]え方[かた]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Counters & Duration.",
+        "mm": "အခန်း ၁၁ - ရေတွက်ပုံများနှင့် ကြာချိန် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_12_01",
+      "lesson_id": "mnn_12",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.12",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.12 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "比較[ひかく]・季節[きせつ]と天気[てんき]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Past Adjectives & Comparisons.",
+        "mm": "အခန်း ၁၂ - အတိတ်ဝိသေသနနှင့် နှိုင်းယှဉ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_13_01",
+      "lesson_id": "mnn_13",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.13",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.13 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "ほしいです・～たいですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Desires & Purpose (～に 行く).",
+        "mm": "အခန်း ၁၃ - လိုချင်မှု၊ ဆန္ဒနှင့် ရည်ရွယ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_14_01",
+      "lesson_id": "mnn_14",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.14",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.14 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "て形[けい]・～てくださいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Verb て-form & Polite Requests.",
+        "mm": "အခန်း ၁၄ - て-Form နှင့် တောင်းဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_15_01",
+      "lesson_id": "mnn_15",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.15",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.15 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～てもいいです・～てはいけませんの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Permission, Prohibition & States.",
+        "mm": "အခန်း ၁၅ - ခွင့်ပြုချက်နှင့် တားမြစ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_16_01",
+      "lesson_id": "mnn_16",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.16",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.16 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "動作[どうさ]の順番[じゅんばん]・～てからの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Sequential Actions & Connections.",
+        "mm": "အခန်း ၁၆ - အစဉ်လိုက်လုပ်ဆောင်မှုနှင့် ဆက်စပ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_17_01",
+      "lesson_id": "mnn_17",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.17",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.17 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "ない形[けい]・～ないでくださいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Verb ない-form & Obligations.",
+        "mm": "အခန်း ၁၇ - ない-Form နှင့် မဖြစ်မနေလုပ်ရမည့်ကိစ္စ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_18_01",
+      "lesson_id": "mnn_18",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.18",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.18 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "辞書形[じしょけい]・趣味[しゅみ]と能力[のうりょく]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Dictionary Form & Abilities (ことができる).",
+        "mm": "အခန်း ၁၈ - အဘိဓာန်ပုံစံနှင့် စွမ်းဆောင်နိုင်မှု မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_19_01",
+      "lesson_id": "mnn_19",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.19",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.19 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "た形[けい]・経験[けいけん]（～たことがあります）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from た-form & Past Experiences.",
+        "mm": "အခန်း ၁၉ - た-Form နှင့် အတွေ့အကြုံများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_20_01",
+      "lesson_id": "mnn_20",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.20",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.20 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "普通体[ふつうたい]・友達[ともだち]との会話[かいわ]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Plain Style & Casual Conversation.",
+        "mm": "အခန်း ၂၀ - ရင်းနှီးသော စကားပြောပုံစံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_21_01",
+      "lesson_id": "mnn_21",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.21",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.21 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～と思[おも]います・～と言[い]いますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Opinions & Quoting Speech.",
+        "mm": "အခန်း ၂၁ - ထင်မြင်ချက်နှင့် တစ်ဆင့်ပြောခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_22_01",
+      "lesson_id": "mnn_22",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.22",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.22 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "名詞修飾[めいししゅうしょく]・服[ふく]と人[ひと]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Noun Modification Clauses.",
+        "mm": "အခန်း ၂၂ - နာမ်ကို အထူးပြုဝါကျဖြင့် တွဲစပ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_23_01",
+      "lesson_id": "mnn_23",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.23",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.23 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～とき・～と（道[みち]案内[あんない]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from When (~とき) & Automatic Results (~と).",
+        "mm": "အခန်း ၂၃ - အချိန်အခါနှင့် လမ်းညွှန်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_24_01",
+      "lesson_id": "mnn_24",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.24",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.24 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "くれます・～てあげます／もらいますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Giving & Receiving Favors.",
+        "mm": "အခန်း ၂၄ - အကူအညီ ပေး/ယူခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_25_01",
+      "lesson_id": "mnn_25",
+      "levels": [
+        "N5"
+      ],
+      "word": "準備",
+      "reading": "じゅんび",
+      "furigana": "準[じゅん]備[び]",
+      "romaji": "junbi",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.25",
+      "meaning": {
+        "en": "Preparation",
+        "mm": "ကြိုတင်ပြင်ဆင်ခြင်း"
+      },
+      "note_mm": "Minna L.25 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～たら・～ても（条件[じょうけん]と譲歩[じょうほ]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Conditionals (~たら) & Even If (~ても).",
+        "mm": "အခန်း ၂၅ - အကယ်၍ (~たら) နှင့် သော်လည်း (~ても) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_27_01",
+      "lesson_id": "mnn_27",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.27",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.27 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "可能動詞[かのうどうし]・できることの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Potential Verbs & Abilities.",
+        "mm": "အခန်း ၂၇ - နိုင်ခြင်းပြ ကြိယာများ (Potential) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_28_01",
+      "lesson_id": "mnn_28",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.28",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.28 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～ながら・～し、～しの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Simultaneous Actions & Listing Reasons.",
+        "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_29_01",
+      "lesson_id": "mnn_29",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.29",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.29 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "自動詞[じどうし]・～ています（結果[けっか]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Intransitive Verbs & Resulting States.",
+        "mm": "အခန်း ၂၉ - အခြေအနေကျန်ရှိမှု (~ています / てある) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_30_01",
+      "lesson_id": "mnn_30",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.30",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.30 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～てあります・～ておきますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Preparation & Intentional States.",
+        "mm": "အခန်း ၃၀ - ကြိုတင်ပြင်ဆင်ထားခြင်း (~ておく) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_31_01",
+      "lesson_id": "mnn_31",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.31",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.31 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "意向形[いこうけい]・～つもりですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Volitional Form & Intentions.",
+        "mm": "အခန်း ၃၁ - ဆန္ဒပြပုံစံနှင့် ရည်ရွယ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_32_01",
+      "lesson_id": "mnn_32",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.32",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.32 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～ほうがいいです・～でしょうの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Advice, Probability & Guess.",
+        "mm": "အခန်း ၃၂ - အကြံပေးခြင်းနှင့် ခန့်မှန်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_33_01",
+      "lesson_id": "mnn_33",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.33",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.33 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "命令形[めいれいけい]・禁止形[きんしけい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Imperative, Prohibitive & Signs.",
+        "mm": "အခန်း ၃၃ - အမိန့်ပေးခြင်းနှင့် သတိပေးဆိုင်းဘုတ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_34_01",
+      "lesson_id": "mnn_34",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.34",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.34 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～とおりに・～あとでの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Following Instructions & Order.",
+        "mm": "အခန်း ၃၄ - လမ်းညွှန်အတိုင်း လုပ်ဆောင်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_35_01",
+      "lesson_id": "mnn_35",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.35",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.35 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "条件形[じょうけんけい]（～ば）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Conditional Form (~ば).",
+        "mm": "အခန်း ၃၅ - အခြေအနေပြ ~ば ပုံစံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_36_01",
+      "lesson_id": "mnn_36",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.36",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.36 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～ように・～ようになりますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Goals & Changes Over Time.",
+        "mm": "အခန်း ၃၆ - ရည်မှန်းချက်နှင့် ပြောင်းလဲတိုးတက်လာမှု မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_37_01",
+      "lesson_id": "mnn_37",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.37",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.37 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "受身形[うけみけい]（Passive）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Passive Voice.",
+        "mm": "အခန်း ၃၇ - Passive (ခံရခြင်းပြ) ဝါကျများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_38_01",
+      "lesson_id": "mnn_38",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.38",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.38 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～のは／～のが／～のをの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Nominalizing Verbs with の.",
+        "mm": "အခန်း ၃၈ - ကြိယာကို နာမ်ပြောင်းခြင်း (~の) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_39_01",
+      "lesson_id": "mnn_39",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.39",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.39 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～て／～で（原因[げんいん]・理由[りゆう]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Causes, Feelings & Reasons.",
+        "mm": "အခန်း ၃၉ - ခံစားချက်နှင့် အကြောင်းရင်းဖော်ပြခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_40_01",
+      "lesson_id": "mnn_40",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.40",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.40 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～かどうか・～てみますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Embedded Questions & Trying Out.",
+        "mm": "အခန်း ၄၀ - ဟုတ်/မဟုတ် မေးခွန်းထည့်သွင်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_41_01",
+      "lesson_id": "mnn_41",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.41",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.41 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "いただきます・くださいます・やりますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Polite Giving & Receiving.",
+        "mm": "အခန်း ၄၁ - ယဉ်ကျေးသော ပေး/ယူ အသုံးအနှုန်းများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_42_01",
+      "lesson_id": "mnn_42",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.42",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.42 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～ために・～のにの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Purpose (~ために) & Use (~のに).",
+        "mm": "အခန်း ၄၂ - ရည်ရွယ်ချက်နှင့် အသုံးဝင်ပုံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_43_01",
+      "lesson_id": "mnn_43",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.43",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.43 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～そうです（様態[ようたい]）・～てきますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Appearance (~そう) & Coming Back.",
+        "mm": "အခန်း ၄၃ - ပုံပန်းသဏ္ဌာန်ခန့်မှန်းခြင်း (~そう) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_44_01",
+      "lesson_id": "mnn_44",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.44",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.44 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～すぎます・～やすい／～にくいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Excessiveness & Ease/Difficulty.",
+        "mm": "အခန်း ၄၄ - လွန်ကဲခြင်းနှင့် လွယ်/ခက်ပုံစံများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_45_01",
+      "lesson_id": "mnn_45",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.45",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.45 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～場合は・～のに（逆接[ぎゃくせつ]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from In Case Of (~場合) & Unexpected Contrast (~のに).",
+        "mm": "အခန်း ၄၅ - အခြေအနေပေါ်မူတည်၍နှင့် ဆန့်ကျင်ဘက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_46_01",
+      "lesson_id": "mnn_46",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.46",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.46 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～ところです・～ばかりですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Just About To / Just Finished.",
+        "mm": "အခန်း ၄၆ - လုပ်ဆဲ/ပြီးစ အချိန်အခါ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_47_01",
+      "lesson_id": "mnn_47",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.47",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.47 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "～そうです（伝聞[でんぶん]）・～ようですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Hearsay (~そう) & Seeming (~よう).",
+        "mm": "အခန်း ၄၇ - တစ်ဆင့်ကြားသိခြင်းနှင့် ပုံပေါ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_48_01",
+      "lesson_id": "mnn_48",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.48",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.48 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "使役形[しえきけい]（Causative）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Causative Verbs (Make / Let).",
+        "mm": "အခန်း ၄၈ - ခိုင်းစေခြင်း/ခွင့်ပြုခြင်း (Causative) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_49_01",
+      "lesson_id": "mnn_49",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.49",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.49 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "尊敬語[そんけいご]（Respectful Language）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Honorific Expressions.",
+        "mm": "အခန်း ၄၉ - တစ်ဖက်သားကို ချီးမြှောက်ပြောဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_mnn_50_01",
+      "lesson_id": "mnn_50",
+      "levels": [
+        "N4"
+      ],
+      "word": "連絡",
+      "reading": "れんらく",
+      "furigana": "連[れん]絡[らく]",
+      "romaji": "renraku",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Minna L.50",
+      "meaning": {
+        "en": "Contact / notice",
+        "mm": "ဆက်သွယ်အကြောင်းကြားခြင်း"
+      },
+      "note_mm": "Minna L.50 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "謙譲語[けんじょうご]（Humble Language）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Humble Expressions.",
+        "mm": "အခန်း ၅၀ - မိမိကိုယ်ကို နှိမ့်ချယဉ်ကျေးပြောဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_02_01",
+      "lesson_id": "iro_a1_02",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.2",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.2 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "どうぞよろしく・自[じ]己[こ]紹[しょう]介[かい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Introducing Yourself & Origin.",
+        "mm": "အခန်း ၂ - မိမိကိုယ်ကို မိတ်ဆက်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_03_01",
+      "lesson_id": "iro_a1_03",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.3",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.3 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "わたしの一[いっ]週[しゅう]間[かん]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Routines & Days of the Week.",
+        "mm": "အခန်း ၃ - နေ့စဉ်လုပ်ငန်းနှင့် ရက်သတ္တပတ် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_04_01",
+      "lesson_id": "iro_a1_04",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.4",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.4 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "趣味[しゅみ]は何[なん]ですかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Hobbies & Free Time.",
+        "mm": "အခန်း ၄ - ဝါသနာနှင့် အားလပ်ချိန် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_05_01",
+      "lesson_id": "iro_a1_05",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.5",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.5 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "休[やす]みの日[ひ]は何[なに]をしますかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Days Off & Weekend Plans.",
+        "mm": "အခန်း ၅ - အားလပ်ရက် အစီအစဉ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_06_01",
+      "lesson_id": "iro_a1_06",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.6",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.6 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "家[いえ]から会社[かいしゃ]までの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Commuting & Transportation.",
+        "mm": "အခန်း ၆ - အိမ်မှ အလုပ်သို့ သွားလာရေး မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_07_01",
+      "lesson_id": "iro_a1_07",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.7",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.7 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "どこにありますか・部屋[へや]の中[なか]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Rooms, Furniture & Locations.",
+        "mm": "အခန်း ၇ - အခန်းနှင့် ပစ္စည်းတည်နေရာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_08_01",
+      "lesson_id": "iro_a1_08",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.8",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.8 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "これはいくらですか・買[か]い物[もの]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Shopping & Prices.",
+        "mm": "အခန်း ၈ - ဈေးဝယ်ခြင်းနှင့် ဈေးနှုန်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_09_01",
+      "lesson_id": "iro_a1_09",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.9",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.9 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "朝[あさ]ごはんは何[なに]を食[た]べますかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Food, Drinks & Breakfast.",
+        "mm": "အခန်း ၉ - အစားအသောက်နှင့် နံနက်စာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_10_01",
+      "lesson_id": "iro_a1_10",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.10",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.10 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "レストランで注文[ちゅうもん]するの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Ordering at a Restaurant.",
+        "mm": "အခန်း ၁၀ - စားသောက်ဆိုင်တွင် မှာယူခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_11_01",
+      "lesson_id": "iro_a1_11",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.11",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.11 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "好[す]きな料[りょう]理[り]・お勧[すす]めの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Recommending Food & Allergies.",
+        "mm": "အခန်း ၁၁ - အကြိုက်အစားအစာနှင့် ရှောင်ကြဉ်စရာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_12_01",
+      "lesson_id": "iro_a1_12",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.12",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.12 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "家族[かぞく]の写真[しゃしん]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Talking About Family.",
+        "mm": "အခန်း ၁၂ - မိသားစုအကြောင်း ပြောပြခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_13_01",
+      "lesson_id": "iro_a1_13",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.13",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.13 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "お誕生[たんじょう]日[び]おめでとうの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Invitations & Celebrations.",
+        "mm": "အခန်း ၁၃ - ဖိတ်ခေါ်ခြင်းနှင့် မွေးနေ့ပွဲ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_14_01",
+      "lesson_id": "iro_a1_14",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.14",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.14 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "体調[たいちょう]はどうですかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Health & Describing Symptoms.",
+        "mm": "အခန်း ၁၄ - ကျန်းမာရေးနှင့် နေမကောင်းဖြစ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_15_01",
+      "lesson_id": "iro_a1_15",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.15",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.15 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "病院[びょういん]へ行[い]きますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Visiting a Clinic or Pharmacy.",
+        "mm": "အခန်း ၁၅ - ဆေးခန်းနှင့် ဆေးဆိုင်သွားခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_16_01",
+      "lesson_id": "iro_a1_16",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.16",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.16 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "お願[ねが]いがありますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Making Polite Requests at Work.",
+        "mm": "အခန်း ၁၆ - အလုပ်တွင် အကူအညီတောင်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_17_01",
+      "lesson_id": "iro_a1_17",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.17",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.17 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "旅行[りょこう]の予定[よてい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Travel Plans & Sightseeing.",
+        "mm": "အခန်း ၁၇ - ခရီးသွားအစီအစဉ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a1_18_01",
+      "lesson_id": "iro_a1_18",
+      "levels": [
+        "JFT_A1"
+      ],
+      "word": "確認",
+      "reading": "かくにん",
+      "furigana": "確[かく]認[にん]",
+      "romaji": "kakunin",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A1 L.18",
+      "meaning": {
+        "en": "Confirmation",
+        "mm": "အတည်ပြုစစ်ဆေးခြင်း"
+      },
+      "note_mm": "Irodori A1 L.18 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "これからは・日本[にほん]での目標[もくひょう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Future Goals in Japan.",
+        "mm": "အခန်း ၁၈ - ဂျပန်နိုင်ငံရှိ ရှေ့ဆက်ရည်မှန်းချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_02_01",
+      "lesson_id": "iro_a2_02",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.2",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.2 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "休[やす]みの日[ひ]の過[す]ごし方[かた]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Sharing Weekend Stories.",
+        "mm": "အခန်း ၂ - အားလပ်ရက် အတွေ့အကြုံ မျှဝေခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_03_01",
+      "lesson_id": "iro_a2_03",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.3",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.3 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "季節[きせつ]の行事[ぎょうじ]と天気[てんき]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Seasons, Weather & Local Events.",
+        "mm": "အခန်း ၃ - ရာသီဥတုနှင့် ပွဲတော်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_04_01",
+      "lesson_id": "iro_a2_04",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.4",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.4 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "街[まち]のお勧[すす]めスポットの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Recommending Neighborhood Places.",
+        "mm": "အခန်း ၄ - ရပ်ကွက်ထဲက ကောင်းသောနေရာများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_05_01",
+      "lesson_id": "iro_a2_05",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.5",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.5 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "日本[にほん]の電車[でんしゃ]と道[みち]案内[あんない]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Trains & Giving Clear Directions.",
+        "mm": "အခန်း ၅ - ရထားစီးခြင်းနှင့် လမ်းညွှန်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_06_01",
+      "lesson_id": "iro_a2_06",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.6",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.6 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "仕事[しごと]のルールと連絡[れんらく]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Workplace Rules & Reporting Delays.",
+        "mm": "အခန်း ၆ - လုပ်ငန်းခွင်စည်းကမ်းနှင့် ဆက်သွယ်အကြောင်းကြားခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_07_01",
+      "lesson_id": "iro_a2_07",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.7",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.7 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]7課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 7.",
+        "mm": "အခန်း 7 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_08_01",
+      "lesson_id": "iro_a2_08",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.8",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.8 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]8課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 8.",
+        "mm": "အခန်း 8 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_09_01",
+      "lesson_id": "iro_a2_09",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.9",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.9 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]9課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 9.",
+        "mm": "အခန်း 9 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_10_01",
+      "lesson_id": "iro_a2_10",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.10",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.10 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]10課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 10.",
+        "mm": "အခန်း 10 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_11_01",
+      "lesson_id": "iro_a2_11",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.11",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.11 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]11課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 11.",
+        "mm": "အခန်း 11 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_12_01",
+      "lesson_id": "iro_a2_12",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.12",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.12 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]12課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 12.",
+        "mm": "အခန်း 12 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_13_01",
+      "lesson_id": "iro_a2_13",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.13",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.13 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]13課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 13.",
+        "mm": "အခန်း 13 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_14_01",
+      "lesson_id": "iro_a2_14",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.14",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.14 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]14課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 14.",
+        "mm": "အခန်း 14 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_15_01",
+      "lesson_id": "iro_a2_15",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.15",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.15 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]15課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 15.",
+        "mm": "အခန်း 15 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_16_01",
+      "lesson_id": "iro_a2_16",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.16",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.16 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]16課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 16.",
+        "mm": "အခန်း 16 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_17_01",
+      "lesson_id": "iro_a2_17",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.17",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.17 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]17課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 17.",
+        "mm": "အခန်း 17 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_18_01",
+      "lesson_id": "iro_a2_18",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.18",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.18 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]18課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 18.",
+        "mm": "အခန်း 18 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_19_01",
+      "lesson_id": "iro_a2_19",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.19",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.19 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]19課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 19.",
+        "mm": "အခန်း 19 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_20_01",
+      "lesson_id": "iro_a2_20",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.20",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.20 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]20課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 20.",
+        "mm": "အခန်း 20 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_21_01",
+      "lesson_id": "iro_a2_21",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.21",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.21 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]21課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 21.",
+        "mm": "အခန်း 21 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_22_01",
+      "lesson_id": "iro_a2_22",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.22",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.22 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]22課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 22.",
+        "mm": "အခန်း 22 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_23_01",
+      "lesson_id": "iro_a2_23",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.23",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.23 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]23課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 23.",
+        "mm": "အခန်း 23 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_24_01",
+      "lesson_id": "iro_a2_24",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.24",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.24 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]24課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 24.",
+        "mm": "အခန်း 24 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_25_01",
+      "lesson_id": "iro_a2_25",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.25",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.25 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]25課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 25.",
+        "mm": "အခန်း 25 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_26_01",
+      "lesson_id": "iro_a2_26",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.26",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.26 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]26課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 26.",
+        "mm": "အခန်း 26 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_27_01",
+      "lesson_id": "iro_a2_27",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.27",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.27 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]27課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 27.",
+        "mm": "အခန်း 27 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_28_01",
+      "lesson_id": "iro_a2_28",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.28",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.28 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]28課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 28.",
+        "mm": "အခန်း 28 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_29_01",
+      "lesson_id": "iro_a2_29",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.29",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.29 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]29課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 29.",
+        "mm": "အခန်း 29 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_30_01",
+      "lesson_id": "iro_a2_30",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.30",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.30 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]30課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 30.",
+        "mm": "အခန်း 30 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_31_01",
+      "lesson_id": "iro_a2_31",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.31",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.31 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]31課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 31.",
+        "mm": "အခန်း 31 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_32_01",
+      "lesson_id": "iro_a2_32",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.32",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.32 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]32課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 32.",
+        "mm": "အခန်း 32 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_33_01",
+      "lesson_id": "iro_a2_33",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.33",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.33 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]33課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 33.",
+        "mm": "အခန်း 33 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_34_01",
+      "lesson_id": "iro_a2_34",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.34",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.34 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]34課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 34.",
+        "mm": "အခန်း 34 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_35_01",
+      "lesson_id": "iro_a2_35",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.35",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.35 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]35課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 35.",
+        "mm": "အခန်း 35 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "v_iro_a2_36_01",
+      "lesson_id": "iro_a2_36",
+      "levels": [
+        "JFT_A2"
+      ],
+      "word": "相談",
+      "reading": "そうだん",
+      "furigana": "相[そう]談[だん]",
+      "romaji": "soudan",
+      "pos": "Noun / Suru-Verb",
+      "chapter_label": "Irodori A2 L.36",
+      "meaning": {
+        "en": "Consultation / advice",
+        "mm": "တိုင်ပင်ဆွေးနွေးခြင်း"
+      },
+      "note_mm": "Irodori A2 L.36 စကားပြောနှင့် လုပ်ငန်းခွင်တွင် အသုံးများသော စကားလုံးဖြစ်ပါသည်။",
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]36課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 36.",
+        "mm": "အခန်း 36 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    }
+  ]
+}
