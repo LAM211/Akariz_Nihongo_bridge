@@ -1,0 +1,2655 @@
+{
+  "grammar": [
+    {
+      "id": "g_mnn01_01",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5",
+        "JFT_A1"
+      ],
+      "tag": "Minna L.1 • Affirmative",
+      "pattern": "N1 は N2 です",
+      "formation": "Noun 1 + は (wa) + Noun 2 + です",
+      "textbook": {
+        "en": "States politely that N1 is N2. Particle は marks the sentence topic and is pronounced \"wa\".",
+        "mm": "N1 သည် N2 ဖြစ်ကြောင်း ယဉ်ကျေးစွာ ဖော်ပြသည့် ဝါကျဖြစ်ပါသည်။ は ကို \"ဝ\" (wa) ဟု အသံထွက်ပြီး Topic ကို ညွှန်ပြပါသည်။"
+      },
+      "teacher_note": {
+        "title": "は (wa) vs が နှင့် わたしは ဖြုတ်ပြောခြင်း",
+        "en": "In real Japanese conversation, drop わたしは once it is clear you are speaking about yourself.",
+        "mm": "စာအုပ်ထဲမှာ わたしは～ ဟု တွဲသင်သော်လည်း လက်တွေ့စကားပြောတွင် ကျွန်တော်/ကျွန်မဟု သိသာနေလျှင် わたしは ကို ဖြုတ်ပြောလေ့ရှိပါသည်။",
+        "source": "Online Sensei Lecture Note"
+      },
+      "example": {
+        "jp": "さくら病[びょう]院[いん]のヤミンです。",
+        "en": "I am Yamin from Sakura Hospital.",
+        "mm": "ဆာကူရာဆေးရုံက ယမင်း ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn01_02",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.1 • Negative",
+      "pattern": "N1 は N2 じゃありません",
+      "formation": "Noun 1 + は + Noun 2 + じゃありません / ではありません",
+      "textbook": {
+        "en": "Polite negative sentence meaning \"N1 is not N2\".",
+        "mm": "\"N1 သည် N2 မဟုတ်ပါ\" ဟု ငြင်းဆိုပြောဆိုသည့် ယဉ်ကျေးသော ဝါကျပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Exam Trap: じゃありません vs ではありません",
+        "en": "JLPT reading passages often use ではありません, while listening uses じゃありません.",
+        "mm": "JLPT စာဖတ်မေးခွန်းတွင် ではありません ကို ပိုတွေ့ရတတ်ပြီး နားထောင်မေးခွန်းတွင် じゃありません ကို အသုံးများပါသည်။",
+        "source": "JLPT Exam Focus"
+      },
+      "example": {
+        "jp": "ケンさんは学[がく]生[せい]じゃありません。",
+        "en": "Ken is not a student.",
+        "mm": "ကန်စံက ကျောင်းသား မဟုတ်ပါဘူး။"
+      }
+    },
+    {
+      "id": "g_mnn01_03",
+      "lesson_id": "mnn_01",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.1 • Also",
+      "pattern": "N1 も N2 です",
+      "formation": "Noun 1 + も + Noun 2 + です",
+      "textbook": {
+        "en": "Used when the predicate of N1 is the same as the previous topic.",
+        "mm": "\"N1 လည်း N2 ဖြစ်ပါတယ်\" ဟု ရှေ့ဝါကျနှင့် တူညီကြောင်း ပြောရာတွင် は နေရာ၌ も ကို သုံးပါသည်။"
+      },
+      "teacher_note": {
+        "title": "は + も တွဲမသုံးမိပါစေနှင့်",
+        "en": "Never combine はも together — も replaces は completely.",
+        "mm": "ကျောင်းသားအများစု မှားတတ်သည်မှာ 「私もは」 ဟု တွဲမိခြင်းဖြစ်ပါသည်။ も သည် は နေရာကို အပြည့်အဝ အစားထိုးပါသည်။",
+        "source": "Common Beginner Mistake"
+      },
+      "example": {
+        "jp": "テイラーさんも介[かい]護[ご]士[し]です。",
+        "en": "Taylor is also a care worker.",
+        "mm": "တေလာစံလည်း ပြုစုစောင့်ရှောက်သူ ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn02_01",
+      "lesson_id": "mnn_02",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.2 • Demonstratives",
+      "pattern": "これ / それ / あれ は N です",
+      "formation": "これ (near me) / それ (near you) / あれ (far from both) + は + Noun + です",
+      "textbook": {
+        "en": "Points out objects depending on distance from speaker and listener.",
+        "mm": "ပြောသူနှင့် နားထောင်သူ၏ အကွာအဝေးပေါ်မူတည်၍ これ / それ / あれ ကို ခွဲခြားသုံးစွဲပါသည်။"
+      },
+      "teacher_note": {
+        "title": "これ vs この (Noun ပါမပါ ခွဲခြားနည်း)",
+        "en": "これ stands alone; この must always be followed directly by a noun (e.g., この本).",
+        "mm": "これ နောက်တွင် は တိုက်ရိုက်လိုက်နိုင်သော်လည်း この နောက်တွင်မူ Noun (ဥပမာ- この本) မဖြစ်မနေ လိုက်ရပါမည်။",
+        "source": "Online Sensei Lecture Note"
+      },
+      "example": {
+        "jp": "この赤[あか]い本[ほん]は私[わたし]のです。",
+        "en": "This red book is mine.",
+        "mm": "ဒီစာအုပ်အနီက ကျွန်တော့်ဟာ ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn26_01",
+      "lesson_id": "mnn_26",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.26 • Explanation",
+      "pattern": "Plain Form + んです",
+      "formation": "Verb/Adj Plain + んです | Noun/Na-adj + な + んです",
+      "textbook": {
+        "en": "Used to ask for an explanation or give a reason / background context.",
+        "mm": "အကြောင်းပြချက် မေးမြန်းရာတွင်လည်းကောင်း၊ အခြေအနေတစ်ခုကို ရှင်းပြရာတွင်လည်းကောင်း သုံးပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Na-adj / Noun တွဲရင် な မမေ့ပါနှင့်",
+        "en": "Remember to insert な before んです after nouns and na-adjectives (e.g., 暇なんです).",
+        "mm": "Noun နှင့် な-Adjective နောက်တွင် んです တိုက်ရိုက်မကပ်ဘဲ な ကြားခံထည့်ရန် (ဥပမာ- 暇なんです) သတိပြုပါ။",
+        "source": "N4 Grammar Trap"
+      },
+      "example": {
+        "jp": "日[に]本[ほん]で働[はたら]きたいんです。",
+        "en": "Because I want to work in Japan.",
+        "mm": "ဂျပန်မှာ အလုပ်လုပ်ချင်လို့ပါ။"
+      }
+    },
+    {
+      "id": "g_iro_a1_01",
+      "lesson_id": "iro_a1_01",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.1 • Asking Words",
+      "pattern": "これは 日本語で 何ですか",
+      "formation": "これは + [Language] で + 何ですか / 何と言いますか",
+      "textbook": {
+        "en": "Asks how to name or express something in a specific language.",
+        "mm": "ပစ္စည်းတစ်ခုကို ဂျပန်လို (သို့မဟုတ် ဘာသာစကားတစ်ခုဖြင့်) ဘယ်လိုခေါ်လဲဟု မေးမြန်းသည့်ပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Particle で = ဘာသာစကား/နည်းလမ်း",
+        "en": "Use で after a language name (日本語で) to mean \"in Japanese\".",
+        "mm": "ဘာသာစကားအမည်နောက်တွင် で ထည့်လျှင် \"ထိုဘာသာစကားဖြင့်\" ဟု အဓိပ္ပာယ်ရပါသည်။",
+        "source": "Irodori Speaking Tip"
+      },
+      "example": {
+        "jp": "これは日[に]本[ほん]語[ご]で何[なん]と言[い]いますか。",
+        "en": "What do you call this in Japanese?",
+        "mm": "ဒါကို ဂျပန်လို ဘယ်လိုခေါ်ပါသလဲ။"
+      }
+    },
+    {
+      "id": "g_iro_a2_01",
+      "lesson_id": "iro_a2_01",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.1 • Reason/Feature",
+      "pattern": "～て / ～で、…",
+      "formation": "Verb て-form / い-Adj く + て / な-Adj + で",
+      "textbook": {
+        "en": "Links an adjective or state smoothly to explain why something is convenient or pleasant.",
+        "mm": "အခြေအနေ သို့မဟုတ် ဝိသေသနတစ်ခုကို ဆက်ပြီး အကျိုးရလဒ်/ထင်မြင်ချက်ကို ပြောပြရာတွင် သုံးပါသည်။"
+      },
+      "teacher_note": {
+        "title": "JFT Speaking Natural Flow",
+        "en": "Combine two short sentences into one smooth ～て clause to sound natural in JFT speaking.",
+        "mm": "ဝါကျတို ၂ ကြောင်းခွဲပြောမည့်အစား ～て ဖြင့် ဆက်ပြောလျှင် JFT စကားပြောတွင် ပိုမိုသဘာဝကျပါသည်။",
+        "source": "Irodori Coach"
+      },
+      "example": {
+        "jp": "部[へ]屋[や]が広[ひろ]くて、気[き]持[も]ちがいいです。",
+        "en": "The room is spacious and feels pleasant.",
+        "mm": "အခန်းက ကျယ်ပြီး နေလို့ကောင်းပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn_03_01",
+      "lesson_id": "mnn_03",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.3 • Core",
+      "pattern": "ここ / そこ / あそこ は N です",
+      "formation": "Place pronoun + は + Noun + です (これ/それ/あれ = objects, ここ/そこ/あそこ = places)",
+      "textbook": {
+        "en": "Indicates locations relative to the speaker and listener, and asks prices using いくらですか.",
+        "mm": "နေရာညွှန်ပြရာတွင် ここ (ဒီနေရာ) / そこ (အဲဒီနေရာ) / あそこ (ဟိုနေရာ) ကို သုံးပြီး ဈေးနှုန်းမေးရာတွင် いくらですか ကို သုံးပါသည်။"
+      },
+      "teacher_note": {
+        "title": "ここ vs こちら (ပိုယဉ်ကျေးတဲ့ နေရာညွှန်း)",
+        "en": "Use こちら / そちら / あちら when guiding guests or customers politely in shops or offices.",
+        "mm": "ဆိုင်နှင့် ရုံးခန်းများတွင် ဧည့်သည်ကို လမ်းညွှန်ရာ၌ ここ အစား こちら / そちら / あちら ကို သုံးလျှင် ပိုမိုယဉ်ကျေးပါသည်။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "お手[て]洗[あら]いはあそこです。エレベーターの隣[となり]です。",
+        "en": "The restroom is over there, next to the elevator.",
+        "mm": "သန့်စင်ခန်းက ဟိုဘက်မှာပါ။ ဓာတ်လှေကားဘေးမှာ ရှိပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn_04_01",
+      "lesson_id": "mnn_04",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.4 • Core",
+      "pattern": "今 ～時 ～分です / ～から ～まで",
+      "formation": "Time + に + Verb | Place/Time 1 + から + Place/Time 2 + まで",
+      "textbook": {
+        "en": "Expresses exact time, days of the week, opening hours (~から ~まで), and past/negative verb tenses (ました / ませんでした).",
+        "mm": "အချိန်၊ နေ့ရက်၊ စတင်/ပြီးဆုံးချိန် (~から ~まで) နှင့် ကြိယာ၏ အတိတ်/အငြင်းပုံစံ (ました / ませんでした) ကို ဖော်ပြပါသည်။"
+      },
+      "teacher_note": {
+        "title": "～時 に (Time Particle に ပါသင့်/မပါသင့်)",
+        "en": "Specific clock times take に (7時に起きます), while relative words like 今日, 毎日, 明日 do NOT take に.",
+        "mm": "နာရီအတိအကျ (7時に) နောက်တွင် に ထည့်ရသော်လည်း 毎日 (နေ့တိုင်း)၊ 今日 (ဒီနေ့)၊ 明日 (မနက်ဖြန်) နောက်တွင် に မထည့်ရပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "毎[まい]朝[あさ]六[ろく]時[じ]半[はん]に起[お]きます。銀[ぎん]行[こう]は九[く]時[じ]から三[さん]時[じ]までです。",
+        "en": "I wake up at 6:30 every morning. The bank is open from 9 to 3.",
+        "mm": "မနက်တိုင်း ၆ နာရီခွဲမှာ အိပ်ရာထပါတယ်။ ဘဏ်က ၉ နာရီကနေ ၃ နာရီအထိ ဖွင့်ပါတယ်။"
+      }
+    },
+    {
+      "id": "g_mnn_05_01",
+      "lesson_id": "mnn_05",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.5 • Core",
+      "pattern": "Place へ 行きます / 来ます / 帰ります",
+      "formation": "Destination + へ (e) + 行く・来る・帰る | Transport + で + Verb",
+      "textbook": {
+        "en": "Indicates movement toward a destination with へ, means of transport with で, and companions with と.",
+        "mm": "ဦးတည်ရာနေရာကို へ (အဲ) ဖြင့်ပြပြီး စီးနင်းသွားလာသော ယာဉ်ကို で ဖြင့်၊ အတူသွားသူကို と ဖြင့် ဖော်ပြပါသည်။"
+      },
+      "teacher_note": {
+        "title": "歩いて (ခြေလျင်) မှာ で မထည့်ရပါ",
+        "en": "Vehicles take で (電車で), but walking uses 歩いて without で.",
+        "mm": "ရထား/ကားများတွင် 電車で ဟု で ထည့်သော်လည်း ခြေလျင်လျှောက်လျှင် 歩いて ဟုသာ ပြောပြီး で မထည့်ရပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "友[とも]達[だち]と電[でん]車[しゃ]で京[きょう]都[と]へ行[い]きます。",
+        "en": "I am going to Kyoto by train with my friend.",
+        "mm": "သူငယ်ချင်းနဲ့အတူ ရထားစီးပြီး ကျိုတိုကို သွားပါမယ်။"
+      }
+    },
+    {
+      "id": "g_mnn_06_01",
+      "lesson_id": "mnn_06",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.6 • Core",
+      "pattern": "N を Vます / Place で Vます / ～ませんか",
+      "formation": "Direct Object + を (o) + Transitive Verb | Action Place + で + Verb",
+      "textbook": {
+        "en": "Marks direct objects with を, action locations with で, and polite invitations with ～ませんか.",
+        "mm": "ပြုလုပ်ခံရသော အရာဝတ္ထုကို を (အို) ဖြင့်ပြပြီး လှုပ်ရှားမှုဖြစ်ရာနေရာကို で ဖြင့်ပြကာ ～ませんか ဖြင့် ယဉ်ကျေးစွာ ဖိတ်ခေါ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "に vs で (နေရာပြ Particle ခွဲနည်း)",
+        "en": "Static location takes に, whereas active actions (eat, study, buy) take で (カフェでコーヒーを飲みます).",
+        "mm": "ရှိနေသည့်နေရာတွင် に သုံးပြီး တစ်စုံတစ်ခုပြုလုပ်ရာနေရာ (ဥပမာ- စားသောက်ဆိုင်၌ စားသည်) တွင် で ကို သုံးရပါမည်။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "いっしょに食[しょく]堂[どう]で昼[ひる]ごはんを食[た]べませんか。",
+        "en": "Won’t you have lunch together at the cafeteria?",
+        "mm": "ထမင်းစားဆောင်မှာ အတူတူ နေ့လယ်စာ သွားမစားကြဘူးလား။"
+      }
+    },
+    {
+      "id": "g_mnn_07_01",
+      "lesson_id": "mnn_07",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.7 • Core",
+      "pattern": "Minna L.7 基本文型",
+      "formation": "Giving, Receiving & Tools — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.7 structure for \"Giving, Receiving & Tools\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.7 (အခန်း ၇ - ပေးခြင်း/လက်ခံခြင်းနှင့် ကိရိယာများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.7 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "あげます・もらいます・道具[どうぐ]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Giving, Receiving & Tools.",
+        "mm": "အခန်း ၇ - ပေးခြင်း/လက်ခံခြင်းနှင့် ကိရိယာများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_08_01",
+      "lesson_id": "mnn_08",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.8 • Core",
+      "pattern": "Minna L.8 基本文型",
+      "formation": "Adjectives (い / な) & Impressions — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.8 structure for \"Adjectives (い / な) & Impressions\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.8 (အခန်း ၈ - နာမဝိသေသနများနှင့် ဖော်ပြချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.8 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "形容詞[けいようし]・街[まち]と人[ひと]の印象[いんしょう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Adjectives (い / な) & Impressions.",
+        "mm": "အခန်း ၈ - နာမဝိသေသနများနှင့် ဖော်ပြချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_09_01",
+      "lesson_id": "mnn_09",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.9 • Core",
+      "pattern": "Minna L.9 基本文型",
+      "formation": "Likes, Skills & Reasons (から) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.9 structure for \"Likes, Skills & Reasons (から)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.9 (အခန်း ၉ - နှစ်သက်မှု၊ ကျွမ်းကျင်မှုနှင့် အကြောင်းပြချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.9 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "好[す]きです・上手[じょうず]です・理由[りゆう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Likes, Skills & Reasons (から).",
+        "mm": "အခန်း ၉ - နှစ်သက်မှု၊ ကျွမ်းကျင်မှုနှင့် အကြောင်းပြချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_10_01",
+      "lesson_id": "mnn_10",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.10 • Core",
+      "pattern": "Minna L.10 基本文型",
+      "formation": "Existence & Locations (上・下・中) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.10 structure for \"Existence & Locations (上・下・中)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.10 (အခန်း ၁၀ - ရှိခြင်းနှင့် တည်နေရာအညွှန်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.10 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "います・あります・位置[いち]関係[かんけい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Existence & Locations (上・下・中).",
+        "mm": "အခန်း ၁၀ - ရှိခြင်းနှင့် တည်နေရာအညွှန်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_11_01",
+      "lesson_id": "mnn_11",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.11 • Core",
+      "pattern": "Minna L.11 基本文型",
+      "formation": "Counters & Duration — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.11 structure for \"Counters & Duration\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.11 (အခန်း ၁၁ - ရေတွက်ပုံများနှင့် ကြာချိန်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.11 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "いくつありますか・数[かぞ]え方[かた]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Counters & Duration.",
+        "mm": "အခန်း ၁၁ - ရေတွက်ပုံများနှင့် ကြာချိန် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_12_01",
+      "lesson_id": "mnn_12",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.12 • Core",
+      "pattern": "Minna L.12 基本文型",
+      "formation": "Past Adjectives & Comparisons — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.12 structure for \"Past Adjectives & Comparisons\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.12 (အခန်း ၁၂ - အတိတ်ဝိသေသနနှင့် နှိုင်းယှဉ်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.12 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "比較[ひかく]・季節[きせつ]と天気[てんき]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Past Adjectives & Comparisons.",
+        "mm": "အခန်း ၁၂ - အတိတ်ဝိသေသနနှင့် နှိုင်းယှဉ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_13_01",
+      "lesson_id": "mnn_13",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.13 • Core",
+      "pattern": "Minna L.13 基本文型",
+      "formation": "Desires & Purpose (～に 行く) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.13 structure for \"Desires & Purpose (～に 行く)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.13 (အခန်း ၁၃ - လိုချင်မှု၊ ဆန္ဒနှင့် ရည်ရွယ်ချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.13 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "ほしいです・～たいですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Desires & Purpose (～に 行く).",
+        "mm": "အခန်း ၁၃ - လိုချင်မှု၊ ဆန္ဒနှင့် ရည်ရွယ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_14_01",
+      "lesson_id": "mnn_14",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.14 • Core",
+      "pattern": "Minna L.14 基本文型",
+      "formation": "Verb て-form & Polite Requests — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.14 structure for \"Verb て-form & Polite Requests\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.14 (အခန်း ၁၄ - て-Form နှင့် တောင်းဆိုခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.14 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "て形[けい]・～てくださいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Verb て-form & Polite Requests.",
+        "mm": "အခန်း ၁၄ - て-Form နှင့် တောင်းဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_15_01",
+      "lesson_id": "mnn_15",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.15 • Core",
+      "pattern": "Minna L.15 基本文型",
+      "formation": "Permission, Prohibition & States — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.15 structure for \"Permission, Prohibition & States\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.15 (အခန်း ၁၅ - ခွင့်ပြုချက်နှင့် တားမြစ်ချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.15 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～てもいいです・～てはいけませんの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Permission, Prohibition & States.",
+        "mm": "အခန်း ၁၅ - ခွင့်ပြုချက်နှင့် တားမြစ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_16_01",
+      "lesson_id": "mnn_16",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.16 • Core",
+      "pattern": "Minna L.16 基本文型",
+      "formation": "Sequential Actions & Connections — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.16 structure for \"Sequential Actions & Connections\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.16 (အခန်း ၁၆ - အစဉ်လိုက်လုပ်ဆောင်မှုနှင့် ဆက်စပ်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.16 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "動作[どうさ]の順番[じゅんばん]・～てからの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Sequential Actions & Connections.",
+        "mm": "အခန်း ၁၆ - အစဉ်လိုက်လုပ်ဆောင်မှုနှင့် ဆက်စပ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_17_01",
+      "lesson_id": "mnn_17",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.17 • Core",
+      "pattern": "Minna L.17 基本文型",
+      "formation": "Verb ない-form & Obligations — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.17 structure for \"Verb ない-form & Obligations\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.17 (အခန်း ၁၇ - ない-Form နှင့် မဖြစ်မနေလုပ်ရမည့်ကိစ္စ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.17 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "ない形[けい]・～ないでくださいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Verb ない-form & Obligations.",
+        "mm": "အခန်း ၁၇ - ない-Form နှင့် မဖြစ်မနေလုပ်ရမည့်ကိစ္စ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_18_01",
+      "lesson_id": "mnn_18",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.18 • Core",
+      "pattern": "Minna L.18 基本文型",
+      "formation": "Dictionary Form & Abilities (ことができる) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.18 structure for \"Dictionary Form & Abilities (ことができる)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.18 (အခန်း ၁၈ - အဘိဓာန်ပုံစံနှင့် စွမ်းဆောင်နိုင်မှု) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.18 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "辞書形[じしょけい]・趣味[しゅみ]と能力[のうりょく]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Dictionary Form & Abilities (ことができる).",
+        "mm": "အခန်း ၁၈ - အဘိဓာန်ပုံစံနှင့် စွမ်းဆောင်နိုင်မှု မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_19_01",
+      "lesson_id": "mnn_19",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.19 • Core",
+      "pattern": "Minna L.19 基本文型",
+      "formation": "た-form & Past Experiences — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.19 structure for \"た-form & Past Experiences\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.19 (အခန်း ၁၉ - た-Form နှင့် အတွေ့အကြုံများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.19 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "た形[けい]・経験[けいけん]（～たことがあります）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from た-form & Past Experiences.",
+        "mm": "အခန်း ၁၉ - た-Form နှင့် အတွေ့အကြုံများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_20_01",
+      "lesson_id": "mnn_20",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.20 • Core",
+      "pattern": "Minna L.20 基本文型",
+      "formation": "Plain Style & Casual Conversation — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.20 structure for \"Plain Style & Casual Conversation\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.20 (အခန်း ၂၀ - ရင်းနှီးသော စကားပြောပုံစံ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.20 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "普通体[ふつうたい]・友達[ともだち]との会話[かいわ]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Plain Style & Casual Conversation.",
+        "mm": "အခန်း ၂၀ - ရင်းနှီးသော စကားပြောပုံစံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_21_01",
+      "lesson_id": "mnn_21",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.21 • Core",
+      "pattern": "Minna L.21 基本文型",
+      "formation": "Opinions & Quoting Speech — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.21 structure for \"Opinions & Quoting Speech\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.21 (အခန်း ၂၁ - ထင်မြင်ချက်နှင့် တစ်ဆင့်ပြောခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.21 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～と思[おも]います・～と言[い]いますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Opinions & Quoting Speech.",
+        "mm": "အခန်း ၂၁ - ထင်မြင်ချက်နှင့် တစ်ဆင့်ပြောခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_22_01",
+      "lesson_id": "mnn_22",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.22 • Core",
+      "pattern": "Minna L.22 基本文型",
+      "formation": "Noun Modification Clauses — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.22 structure for \"Noun Modification Clauses\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.22 (အခန်း ၂၂ - နာမ်ကို အထူးပြုဝါကျဖြင့် တွဲစပ်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.22 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "名詞修飾[めいししゅうしょく]・服[ふく]と人[ひと]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Noun Modification Clauses.",
+        "mm": "အခန်း ၂၂ - နာမ်ကို အထူးပြုဝါကျဖြင့် တွဲစပ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_23_01",
+      "lesson_id": "mnn_23",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.23 • Core",
+      "pattern": "Minna L.23 基本文型",
+      "formation": "When (~とき) & Automatic Results (~と) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.23 structure for \"When (~とき) & Automatic Results (~と)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.23 (အခန်း ၂၃ - အချိန်အခါနှင့် လမ်းညွှန်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.23 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～とき・～と（道[みち]案内[あんない]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from When (~とき) & Automatic Results (~と).",
+        "mm": "အခန်း ၂၃ - အချိန်အခါနှင့် လမ်းညွှန်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_24_01",
+      "lesson_id": "mnn_24",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.24 • Core",
+      "pattern": "Minna L.24 基本文型",
+      "formation": "Giving & Receiving Favors — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.24 structure for \"Giving & Receiving Favors\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.24 (အခန်း ၂၄ - အကူအညီ ပေး/ယူခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.24 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "くれます・～てあげます／もらいますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Giving & Receiving Favors.",
+        "mm": "အခန်း ၂၄ - အကူအညီ ပေး/ယူခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_25_01",
+      "lesson_id": "mnn_25",
+      "levels": [
+        "N5"
+      ],
+      "tag": "Minna L.25 • Core",
+      "pattern": "Minna L.25 基本文型",
+      "formation": "Conditionals (~たら) & Even If (~ても) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.25 structure for \"Conditionals (~たら) & Even If (~ても)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.25 (အခန်း ၂၅ - အကယ်၍ (~たら) နှင့် သော်လည်း (~ても)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.25 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～たら・～ても（条件[じょうけん]と譲歩[じょうほ]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Conditionals (~たら) & Even If (~ても).",
+        "mm": "အခန်း ၂၅ - အကယ်၍ (~たら) နှင့် သော်လည်း (~ても) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_27_01",
+      "lesson_id": "mnn_27",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.27 • Core",
+      "pattern": "Minna L.27 文型 (N4 Grammar)",
+      "formation": "Potential Verbs & Abilities — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.27 structure for \"Potential Verbs & Abilities\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.27 (အခန်း ၂၇ - နိုင်ခြင်းပြ ကြိယာများ (Potential)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.27 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "可能動詞[かのうどうし]・できることの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Potential Verbs & Abilities.",
+        "mm": "အခန်း ၂၇ - နိုင်ခြင်းပြ ကြိယာများ (Potential) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_28_01",
+      "lesson_id": "mnn_28",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.28 • Core",
+      "pattern": "Minna L.28 文型 (N4 Grammar)",
+      "formation": "Simultaneous Actions & Listing Reasons — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.28 structure for \"Simultaneous Actions & Listing Reasons\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.28 (အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.28 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～ながら・～し、～しの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Simultaneous Actions & Listing Reasons.",
+        "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_29_01",
+      "lesson_id": "mnn_29",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.29 • Core",
+      "pattern": "Minna L.29 文型 (N4 Grammar)",
+      "formation": "Intransitive Verbs & Resulting States — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.29 structure for \"Intransitive Verbs & Resulting States\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.29 (အခန်း ၂၉ - အခြေအနေကျန်ရှိမှု (~ています / てある)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.29 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "自動詞[じどうし]・～ています（結果[けっか]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Intransitive Verbs & Resulting States.",
+        "mm": "အခန်း ၂၉ - အခြေအနေကျန်ရှိမှု (~ています / てある) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_30_01",
+      "lesson_id": "mnn_30",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.30 • Core",
+      "pattern": "Minna L.30 文型 (N4 Grammar)",
+      "formation": "Preparation & Intentional States — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.30 structure for \"Preparation & Intentional States\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.30 (အခန်း ၃၀ - ကြိုတင်ပြင်ဆင်ထားခြင်း (~ておく)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.30 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～てあります・～ておきますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Preparation & Intentional States.",
+        "mm": "အခန်း ၃၀ - ကြိုတင်ပြင်ဆင်ထားခြင်း (~ておく) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_31_01",
+      "lesson_id": "mnn_31",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.31 • Core",
+      "pattern": "Minna L.31 文型 (N4 Grammar)",
+      "formation": "Volitional Form & Intentions — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.31 structure for \"Volitional Form & Intentions\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.31 (အခန်း ၃၁ - ဆန္ဒပြပုံစံနှင့် ရည်ရွယ်ချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.31 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "意向形[いこうけい]・～つもりですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Volitional Form & Intentions.",
+        "mm": "အခန်း ၃၁ - ဆန္ဒပြပုံစံနှင့် ရည်ရွယ်ချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_32_01",
+      "lesson_id": "mnn_32",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.32 • Core",
+      "pattern": "Minna L.32 文型 (N4 Grammar)",
+      "formation": "Advice, Probability & Guess — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.32 structure for \"Advice, Probability & Guess\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.32 (အခန်း ၃၂ - အကြံပေးခြင်းနှင့် ခန့်မှန်းခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.32 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～ほうがいいです・～でしょうの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Advice, Probability & Guess.",
+        "mm": "အခန်း ၃၂ - အကြံပေးခြင်းနှင့် ခန့်မှန်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_33_01",
+      "lesson_id": "mnn_33",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.33 • Core",
+      "pattern": "Minna L.33 文型 (N4 Grammar)",
+      "formation": "Imperative, Prohibitive & Signs — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.33 structure for \"Imperative, Prohibitive & Signs\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.33 (အခန်း ၃၃ - အမိန့်ပေးခြင်းနှင့် သတိပေးဆိုင်းဘုတ်များ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.33 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "命令形[めいれいけい]・禁止形[きんしけい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Imperative, Prohibitive & Signs.",
+        "mm": "အခန်း ၃၃ - အမိန့်ပေးခြင်းနှင့် သတိပေးဆိုင်းဘုတ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_34_01",
+      "lesson_id": "mnn_34",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.34 • Core",
+      "pattern": "Minna L.34 文型 (N4 Grammar)",
+      "formation": "Following Instructions & Order — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.34 structure for \"Following Instructions & Order\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.34 (အခန်း ၃၄ - လမ်းညွှန်အတိုင်း လုပ်ဆောင်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.34 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～とおりに・～あとでの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Following Instructions & Order.",
+        "mm": "အခန်း ၃၄ - လမ်းညွှန်အတိုင်း လုပ်ဆောင်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_35_01",
+      "lesson_id": "mnn_35",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.35 • Core",
+      "pattern": "Minna L.35 文型 (N4 Grammar)",
+      "formation": "Conditional Form (~ば) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.35 structure for \"Conditional Form (~ば)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.35 (အခန်း ၃၅ - အခြေအနေပြ ~ば ပုံစံ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.35 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "条件形[じょうけんけい]（～ば）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Conditional Form (~ば).",
+        "mm": "အခန်း ၃၅ - အခြေအနေပြ ~ば ပုံစံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_36_01",
+      "lesson_id": "mnn_36",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.36 • Core",
+      "pattern": "Minna L.36 文型 (N4 Grammar)",
+      "formation": "Goals & Changes Over Time — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.36 structure for \"Goals & Changes Over Time\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.36 (အခန်း ၃၆ - ရည်မှန်းချက်နှင့် ပြောင်းလဲတိုးတက်လာမှု) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.36 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～ように・～ようになりますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Goals & Changes Over Time.",
+        "mm": "အခန်း ၃၆ - ရည်မှန်းချက်နှင့် ပြောင်းလဲတိုးတက်လာမှု မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_37_01",
+      "lesson_id": "mnn_37",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.37 • Core",
+      "pattern": "Minna L.37 文型 (N4 Grammar)",
+      "formation": "Passive Voice — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.37 structure for \"Passive Voice\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.37 (အခန်း ၃၇ - Passive (ခံရခြင်းပြ) ဝါကျများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.37 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "受身形[うけみけい]（Passive）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Passive Voice.",
+        "mm": "အခန်း ၃၇ - Passive (ခံရခြင်းပြ) ဝါကျများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_38_01",
+      "lesson_id": "mnn_38",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.38 • Core",
+      "pattern": "Minna L.38 文型 (N4 Grammar)",
+      "formation": "Nominalizing Verbs with の — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.38 structure for \"Nominalizing Verbs with の\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.38 (အခန်း ၃၈ - ကြိယာကို နာမ်ပြောင်းခြင်း (~の)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.38 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～のは／～のが／～のをの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Nominalizing Verbs with の.",
+        "mm": "အခန်း ၃၈ - ကြိယာကို နာမ်ပြောင်းခြင်း (~の) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_39_01",
+      "lesson_id": "mnn_39",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.39 • Core",
+      "pattern": "Minna L.39 文型 (N4 Grammar)",
+      "formation": "Causes, Feelings & Reasons — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.39 structure for \"Causes, Feelings & Reasons\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.39 (အခန်း ၃၉ - ခံစားချက်နှင့် အကြောင်းရင်းဖော်ပြခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.39 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～て／～で（原因[げんいん]・理由[りゆう]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Causes, Feelings & Reasons.",
+        "mm": "အခန်း ၃၉ - ခံစားချက်နှင့် အကြောင်းရင်းဖော်ပြခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_40_01",
+      "lesson_id": "mnn_40",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.40 • Core",
+      "pattern": "Minna L.40 文型 (N4 Grammar)",
+      "formation": "Embedded Questions & Trying Out — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.40 structure for \"Embedded Questions & Trying Out\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.40 (အခန်း ၄၀ - ဟုတ်/မဟုတ် မေးခွန်းထည့်သွင်းခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.40 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～かどうか・～てみますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Embedded Questions & Trying Out.",
+        "mm": "အခန်း ၄၀ - ဟုတ်/မဟုတ် မေးခွန်းထည့်သွင်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_41_01",
+      "lesson_id": "mnn_41",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.41 • Core",
+      "pattern": "Minna L.41 文型 (N4 Grammar)",
+      "formation": "Polite Giving & Receiving — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.41 structure for \"Polite Giving & Receiving\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.41 (အခန်း ၄၁ - ယဉ်ကျေးသော ပေး/ယူ အသုံးအနှုန်းများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.41 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "いただきます・くださいます・やりますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Polite Giving & Receiving.",
+        "mm": "အခန်း ၄၁ - ယဉ်ကျေးသော ပေး/ယူ အသုံးအနှုန်းများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_42_01",
+      "lesson_id": "mnn_42",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.42 • Core",
+      "pattern": "Minna L.42 文型 (N4 Grammar)",
+      "formation": "Purpose (~ために) & Use (~のに) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.42 structure for \"Purpose (~ために) & Use (~のに)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.42 (အခန်း ၄၂ - ရည်ရွယ်ချက်နှင့် အသုံးဝင်ပုံ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.42 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～ために・～のにの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Purpose (~ために) & Use (~のに).",
+        "mm": "အခန်း ၄၂ - ရည်ရွယ်ချက်နှင့် အသုံးဝင်ပုံ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_43_01",
+      "lesson_id": "mnn_43",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.43 • Core",
+      "pattern": "Minna L.43 文型 (N4 Grammar)",
+      "formation": "Appearance (~そう) & Coming Back — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.43 structure for \"Appearance (~そう) & Coming Back\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.43 (အခန်း ၄၃ - ပုံပန်းသဏ္ဌာန်ခန့်မှန်းခြင်း (~そう)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.43 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～そうです（様態[ようたい]）・～てきますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Appearance (~そう) & Coming Back.",
+        "mm": "အခန်း ၄၃ - ပုံပန်းသဏ္ဌာန်ခန့်မှန်းခြင်း (~そう) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_44_01",
+      "lesson_id": "mnn_44",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.44 • Core",
+      "pattern": "Minna L.44 文型 (N4 Grammar)",
+      "formation": "Excessiveness & Ease/Difficulty — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.44 structure for \"Excessiveness & Ease/Difficulty\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.44 (အခန်း ၄၄ - လွန်ကဲခြင်းနှင့် လွယ်/ခက်ပုံစံများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.44 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～すぎます・～やすい／～にくいの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Excessiveness & Ease/Difficulty.",
+        "mm": "အခန်း ၄၄ - လွန်ကဲခြင်းနှင့် လွယ်/ခက်ပုံစံများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_45_01",
+      "lesson_id": "mnn_45",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.45 • Core",
+      "pattern": "Minna L.45 文型 (N4 Grammar)",
+      "formation": "In Case Of (~場合) & Unexpected Contrast (~のに) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.45 structure for \"In Case Of (~場合) & Unexpected Contrast (~のに)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.45 (အခန်း ၄၅ - အခြေအနေပေါ်မူတည်၍နှင့် ဆန့်ကျင်ဘက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.45 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～場合は・～のに（逆接[ぎゃくせつ]）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from In Case Of (~場合) & Unexpected Contrast (~のに).",
+        "mm": "အခန်း ၄၅ - အခြေအနေပေါ်မူတည်၍နှင့် ဆန့်ကျင်ဘက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_46_01",
+      "lesson_id": "mnn_46",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.46 • Core",
+      "pattern": "Minna L.46 文型 (N4 Grammar)",
+      "formation": "Just About To / Just Finished — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.46 structure for \"Just About To / Just Finished\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.46 (အခန်း ၄၆ - လုပ်ဆဲ/ပြီးစ အချိန်အခါ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.46 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～ところです・～ばかりですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Just About To / Just Finished.",
+        "mm": "အခန်း ၄၆ - လုပ်ဆဲ/ပြီးစ အချိန်အခါ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_47_01",
+      "lesson_id": "mnn_47",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.47 • Core",
+      "pattern": "Minna L.47 文型 (N4 Grammar)",
+      "formation": "Hearsay (~そう) & Seeming (~よう) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.47 structure for \"Hearsay (~そう) & Seeming (~よう)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.47 (အခန်း ၄၇ - တစ်ဆင့်ကြားသိခြင်းနှင့် ပုံပေါ်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.47 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "～そうです（伝聞[でんぶん]）・～ようですの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Hearsay (~そう) & Seeming (~よう).",
+        "mm": "အခန်း ၄၇ - တစ်ဆင့်ကြားသိခြင်းနှင့် ပုံပေါ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_48_01",
+      "lesson_id": "mnn_48",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.48 • Core",
+      "pattern": "Minna L.48 文型 (N4 Grammar)",
+      "formation": "Causative Verbs (Make / Let) — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.48 structure for \"Causative Verbs (Make / Let)\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.48 (အခန်း ၄၈ - ခိုင်းစေခြင်း/ခွင့်ပြုခြင်း (Causative)) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.48 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "使役形[しえきけい]（Causative）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Causative Verbs (Make / Let).",
+        "mm": "အခန်း ၄၈ - ခိုင်းစေခြင်း/ခွင့်ပြုခြင်း (Causative) မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_49_01",
+      "lesson_id": "mnn_49",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.49 • Core",
+      "pattern": "Minna L.49 文型 (N4 Grammar)",
+      "formation": "Honorific Expressions — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.49 structure for \"Honorific Expressions\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.49 (အခန်း ၄၉ - တစ်ဖက်သားကို ချီးမြှောက်ပြောဆိုခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.49 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "尊敬語[そんけいご]（Respectful Language）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Honorific Expressions.",
+        "mm": "အခန်း ၄၉ - တစ်ဖက်သားကို ချီးမြှောက်ပြောဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_mnn_50_01",
+      "lesson_id": "mnn_50",
+      "levels": [
+        "N4"
+      ],
+      "tag": "Minna L.50 • Core",
+      "pattern": "Minna L.50 文型 (N4 Grammar)",
+      "formation": "Humble Expressions — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Minna L.50 structure for \"Humble Expressions\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Minna L.50 (အခန်း ၅၀ - မိမိကိုယ်ကို နှိမ့်ချယဉ်ကျေးပြောဆိုခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Minna L.50 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "謙譲語[けんじょうご]（Humble Language）の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Humble Expressions.",
+        "mm": "အခန်း ၅၀ - မိမိကိုယ်ကို နှိမ့်ချယဉ်ကျေးပြောဆိုခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_02_01",
+      "lesson_id": "iro_a1_02",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.2 • Core",
+      "pattern": "Irodori A1 L.2 Can-do フレーズ",
+      "formation": "Introducing Yourself & Origin — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.2 structure for \"Introducing Yourself & Origin\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.2 (အခန်း ၂ - မိမိကိုယ်ကို မိတ်ဆက်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.2 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "どうぞよろしく・自[じ]己[こ]紹[しょう]介[かい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Introducing Yourself & Origin.",
+        "mm": "အခန်း ၂ - မိမိကိုယ်ကို မိတ်ဆက်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_03_01",
+      "lesson_id": "iro_a1_03",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.3 • Core",
+      "pattern": "Irodori A1 L.3 Can-do フレーズ",
+      "formation": "Daily Routines & Days of the Week — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.3 structure for \"Daily Routines & Days of the Week\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.3 (အခန်း ၃ - နေ့စဉ်လုပ်ငန်းနှင့် ရက်သတ္တပတ်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.3 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "わたしの一[いっ]週[しゅう]間[かん]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Routines & Days of the Week.",
+        "mm": "အခန်း ၃ - နေ့စဉ်လုပ်ငန်းနှင့် ရက်သတ္တပတ် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_04_01",
+      "lesson_id": "iro_a1_04",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.4 • Core",
+      "pattern": "Irodori A1 L.4 Can-do フレーズ",
+      "formation": "Hobbies & Free Time — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.4 structure for \"Hobbies & Free Time\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.4 (အခန်း ၄ - ဝါသနာနှင့် အားလပ်ချိန်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.4 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "趣味[しゅみ]は何[なん]ですかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Hobbies & Free Time.",
+        "mm": "အခန်း ၄ - ဝါသနာနှင့် အားလပ်ချိန် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_05_01",
+      "lesson_id": "iro_a1_05",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.5 • Core",
+      "pattern": "Irodori A1 L.5 Can-do フレーズ",
+      "formation": "Days Off & Weekend Plans — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.5 structure for \"Days Off & Weekend Plans\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.5 (အခန်း ၅ - အားလပ်ရက် အစီအစဉ်များ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.5 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "休[やす]みの日[ひ]は何[なに]をしますかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Days Off & Weekend Plans.",
+        "mm": "အခန်း ၅ - အားလပ်ရက် အစီအစဉ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_06_01",
+      "lesson_id": "iro_a1_06",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.6 • Core",
+      "pattern": "Irodori A1 L.6 Can-do フレーズ",
+      "formation": "Commuting & Transportation — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.6 structure for \"Commuting & Transportation\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.6 (အခန်း ၆ - အိမ်မှ အလုပ်သို့ သွားလာရေး) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.6 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "家[いえ]から会社[かいしゃ]までの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Commuting & Transportation.",
+        "mm": "အခန်း ၆ - အိမ်မှ အလုပ်သို့ သွားလာရေး မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_07_01",
+      "lesson_id": "iro_a1_07",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.7 • Core",
+      "pattern": "Irodori A1 L.7 Can-do フレーズ",
+      "formation": "Rooms, Furniture & Locations — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.7 structure for \"Rooms, Furniture & Locations\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.7 (အခန်း ၇ - အခန်းနှင့် ပစ္စည်းတည်နေရာ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.7 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "どこにありますか・部屋[へや]の中[なか]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Rooms, Furniture & Locations.",
+        "mm": "အခန်း ၇ - အခန်းနှင့် ပစ္စည်းတည်နေရာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_08_01",
+      "lesson_id": "iro_a1_08",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.8 • Core",
+      "pattern": "Irodori A1 L.8 Can-do フレーズ",
+      "formation": "Shopping & Prices — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.8 structure for \"Shopping & Prices\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.8 (အခန်း ၈ - ဈေးဝယ်ခြင်းနှင့် ဈေးနှုန်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.8 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "これはいくらですか・買[か]い物[もの]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Shopping & Prices.",
+        "mm": "အခန်း ၈ - ဈေးဝယ်ခြင်းနှင့် ဈေးနှုန်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_09_01",
+      "lesson_id": "iro_a1_09",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.9 • Core",
+      "pattern": "Irodori A1 L.9 Can-do フレーズ",
+      "formation": "Food, Drinks & Breakfast — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.9 structure for \"Food, Drinks & Breakfast\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.9 (အခန်း ၉ - အစားအသောက်နှင့် နံနက်စာ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.9 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "朝[あさ]ごはんは何[なに]を食[た]べますかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Food, Drinks & Breakfast.",
+        "mm": "အခန်း ၉ - အစားအသောက်နှင့် နံနက်စာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_10_01",
+      "lesson_id": "iro_a1_10",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.10 • Core",
+      "pattern": "Irodori A1 L.10 Can-do フレーズ",
+      "formation": "Ordering at a Restaurant — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.10 structure for \"Ordering at a Restaurant\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.10 (အခန်း ၁၀ - စားသောက်ဆိုင်တွင် မှာယူခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.10 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "レストランで注文[ちゅうもん]するの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Ordering at a Restaurant.",
+        "mm": "အခန်း ၁၀ - စားသောက်ဆိုင်တွင် မှာယူခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_11_01",
+      "lesson_id": "iro_a1_11",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.11 • Core",
+      "pattern": "Irodori A1 L.11 Can-do フレーズ",
+      "formation": "Recommending Food & Allergies — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.11 structure for \"Recommending Food & Allergies\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.11 (အခန်း ၁၁ - အကြိုက်အစားအစာနှင့် ရှောင်ကြဉ်စရာ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.11 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "好[す]きな料[りょう]理[り]・お勧[すす]めの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Recommending Food & Allergies.",
+        "mm": "အခန်း ၁၁ - အကြိုက်အစားအစာနှင့် ရှောင်ကြဉ်စရာ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_12_01",
+      "lesson_id": "iro_a1_12",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.12 • Core",
+      "pattern": "Irodori A1 L.12 Can-do フレーズ",
+      "formation": "Talking About Family — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.12 structure for \"Talking About Family\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.12 (အခန်း ၁၂ - မိသားစုအကြောင်း ပြောပြခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.12 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "家族[かぞく]の写真[しゃしん]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Talking About Family.",
+        "mm": "အခန်း ၁၂ - မိသားစုအကြောင်း ပြောပြခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_13_01",
+      "lesson_id": "iro_a1_13",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.13 • Core",
+      "pattern": "Irodori A1 L.13 Can-do フレーズ",
+      "formation": "Invitations & Celebrations — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.13 structure for \"Invitations & Celebrations\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.13 (အခန်း ၁၃ - ဖိတ်ခေါ်ခြင်းနှင့် မွေးနေ့ပွဲ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.13 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "お誕生[たんじょう]日[び]おめでとうの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Invitations & Celebrations.",
+        "mm": "အခန်း ၁၃ - ဖိတ်ခေါ်ခြင်းနှင့် မွေးနေ့ပွဲ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_14_01",
+      "lesson_id": "iro_a1_14",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.14 • Core",
+      "pattern": "Irodori A1 L.14 Can-do フレーズ",
+      "formation": "Health & Describing Symptoms — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.14 structure for \"Health & Describing Symptoms\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.14 (အခန်း ၁၄ - ကျန်းမာရေးနှင့် နေမကောင်းဖြစ်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.14 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "体調[たいちょう]はどうですかの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Health & Describing Symptoms.",
+        "mm": "အခန်း ၁၄ - ကျန်းမာရေးနှင့် နေမကောင်းဖြစ်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_15_01",
+      "lesson_id": "iro_a1_15",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.15 • Core",
+      "pattern": "Irodori A1 L.15 Can-do フレーズ",
+      "formation": "Visiting a Clinic or Pharmacy — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.15 structure for \"Visiting a Clinic or Pharmacy\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.15 (အခန်း ၁၅ - ဆေးခန်းနှင့် ဆေးဆိုင်သွားခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.15 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "病院[びょういん]へ行[い]きますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Visiting a Clinic or Pharmacy.",
+        "mm": "အခန်း ၁၅ - ဆေးခန်းနှင့် ဆေးဆိုင်သွားခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_16_01",
+      "lesson_id": "iro_a1_16",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.16 • Core",
+      "pattern": "Irodori A1 L.16 Can-do フレーズ",
+      "formation": "Making Polite Requests at Work — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.16 structure for \"Making Polite Requests at Work\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.16 (အခန်း ၁၆ - အလုပ်တွင် အကူအညီတောင်းခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.16 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "お願[ねが]いがありますの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Making Polite Requests at Work.",
+        "mm": "အခန်း ၁၆ - အလုပ်တွင် အကူအညီတောင်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_17_01",
+      "lesson_id": "iro_a1_17",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.17 • Core",
+      "pattern": "Irodori A1 L.17 Can-do フレーズ",
+      "formation": "Travel Plans & Sightseeing — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.17 structure for \"Travel Plans & Sightseeing\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.17 (အခန်း ၁၇ - ခရီးသွားအစီအစဉ်များ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.17 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "旅行[りょこう]の予定[よてい]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Travel Plans & Sightseeing.",
+        "mm": "အခန်း ၁၇ - ခရီးသွားအစီအစဉ်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a1_18_01",
+      "lesson_id": "iro_a1_18",
+      "levels": [
+        "JFT_A1"
+      ],
+      "tag": "Irodori A1 L.18 • Core",
+      "pattern": "Irodori A1 L.18 Can-do フレーズ",
+      "formation": "Future Goals in Japan — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A1 L.18 structure for \"Future Goals in Japan\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A1 L.18 (အခန်း ၁၈ - ဂျပန်နိုင်ငံရှိ ရှေ့ဆက်ရည်မှန်းချက်) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A1 L.18 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "これからは・日本[にほん]での目標[もくひょう]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Future Goals in Japan.",
+        "mm": "အခန်း ၁၈ - ဂျပန်နိုင်ငံရှိ ရှေ့ဆက်ရည်မှန်းချက် မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_02_01",
+      "lesson_id": "iro_a2_02",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.2 • Core",
+      "pattern": "Irodori A2 L.2 場面表現",
+      "formation": "Sharing Weekend Stories — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.2 structure for \"Sharing Weekend Stories\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.2 (အခန်း ၂ - အားလပ်ရက် အတွေ့အကြုံ မျှဝေခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.2 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "休[やす]みの日[ひ]の過[す]ごし方[かた]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Sharing Weekend Stories.",
+        "mm": "အခန်း ၂ - အားလပ်ရက် အတွေ့အကြုံ မျှဝေခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_03_01",
+      "lesson_id": "iro_a2_03",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.3 • Core",
+      "pattern": "Irodori A2 L.3 場面表現",
+      "formation": "Seasons, Weather & Local Events — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.3 structure for \"Seasons, Weather & Local Events\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.3 (အခန်း ၃ - ရာသီဥတုနှင့် ပွဲတော်များ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.3 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "季節[きせつ]の行事[ぎょうじ]と天気[てんき]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Seasons, Weather & Local Events.",
+        "mm": "အခန်း ၃ - ရာသီဥတုနှင့် ပွဲတော်များ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_04_01",
+      "lesson_id": "iro_a2_04",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.4 • Core",
+      "pattern": "Irodori A2 L.4 場面表現",
+      "formation": "Recommending Neighborhood Places — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.4 structure for \"Recommending Neighborhood Places\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.4 (အခန်း ၄ - ရပ်ကွက်ထဲက ကောင်းသောနေရာများ) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.4 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "街[まち]のお勧[すす]めスポットの表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Recommending Neighborhood Places.",
+        "mm": "အခန်း ၄ - ရပ်ကွက်ထဲက ကောင်းသောနေရာများ မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_05_01",
+      "lesson_id": "iro_a2_05",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.5 • Core",
+      "pattern": "Irodori A2 L.5 場面表現",
+      "formation": "Trains & Giving Clear Directions — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.5 structure for \"Trains & Giving Clear Directions\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.5 (အခန်း ၅ - ရထားစီးခြင်းနှင့် လမ်းညွှန်ခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.5 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "日本[にほん]の電車[でんしゃ]と道[みち]案内[あんない]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Trains & Giving Clear Directions.",
+        "mm": "အခန်း ၅ - ရထားစီးခြင်းနှင့် လမ်းညွှန်ခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_06_01",
+      "lesson_id": "iro_a2_06",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.6 • Core",
+      "pattern": "Irodori A2 L.6 場面表現",
+      "formation": "Workplace Rules & Reporting Delays — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.6 structure for \"Workplace Rules & Reporting Delays\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.6 (အခန်း ၆ - လုပ်ငန်းခွင်စည်းကမ်းနှင့် ဆက်သွယ်အကြောင်းကြားခြင်း) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.6 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "仕事[しごと]のルールと連絡[れんらく]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Workplace Rules & Reporting Delays.",
+        "mm": "အခန်း ၆ - လုပ်ငန်းခွင်စည်းကမ်းနှင့် ဆက်သွယ်အကြောင်းကြားခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_07_01",
+      "lesson_id": "iro_a2_07",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.7 • Core",
+      "pattern": "Irodori A2 L.7 場面表現",
+      "formation": "Daily Life & Workplace Unit 7 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.7 structure for \"Daily Life & Workplace Unit 7\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.7 (အခန်း 7 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.7 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]7課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 7.",
+        "mm": "အခန်း 7 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_08_01",
+      "lesson_id": "iro_a2_08",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.8 • Core",
+      "pattern": "Irodori A2 L.8 場面表現",
+      "formation": "Daily Life & Workplace Unit 8 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.8 structure for \"Daily Life & Workplace Unit 8\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.8 (အခန်း 8 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.8 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]8課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 8.",
+        "mm": "အခန်း 8 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_09_01",
+      "lesson_id": "iro_a2_09",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.9 • Core",
+      "pattern": "Irodori A2 L.9 場面表現",
+      "formation": "Daily Life & Workplace Unit 9 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.9 structure for \"Daily Life & Workplace Unit 9\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.9 (အခန်း 9 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.9 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]9課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 9.",
+        "mm": "အခန်း 9 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_10_01",
+      "lesson_id": "iro_a2_10",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.10 • Core",
+      "pattern": "Irodori A2 L.10 場面表現",
+      "formation": "Daily Life & Workplace Unit 10 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.10 structure for \"Daily Life & Workplace Unit 10\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.10 (အခန်း 10 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.10 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]10課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 10.",
+        "mm": "အခန်း 10 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_11_01",
+      "lesson_id": "iro_a2_11",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.11 • Core",
+      "pattern": "Irodori A2 L.11 場面表現",
+      "formation": "Daily Life & Workplace Unit 11 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.11 structure for \"Daily Life & Workplace Unit 11\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.11 (အခန်း 11 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.11 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]11課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 11.",
+        "mm": "အခန်း 11 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_12_01",
+      "lesson_id": "iro_a2_12",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.12 • Core",
+      "pattern": "Irodori A2 L.12 場面表現",
+      "formation": "Daily Life & Workplace Unit 12 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.12 structure for \"Daily Life & Workplace Unit 12\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.12 (အခန်း 12 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.12 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]12課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 12.",
+        "mm": "အခန်း 12 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_13_01",
+      "lesson_id": "iro_a2_13",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.13 • Core",
+      "pattern": "Irodori A2 L.13 場面表現",
+      "formation": "Daily Life & Workplace Unit 13 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.13 structure for \"Daily Life & Workplace Unit 13\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.13 (အခန်း 13 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.13 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]13課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 13.",
+        "mm": "အခန်း 13 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_14_01",
+      "lesson_id": "iro_a2_14",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.14 • Core",
+      "pattern": "Irodori A2 L.14 場面表現",
+      "formation": "Daily Life & Workplace Unit 14 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.14 structure for \"Daily Life & Workplace Unit 14\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.14 (အခန်း 14 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.14 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]14課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 14.",
+        "mm": "အခန်း 14 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_15_01",
+      "lesson_id": "iro_a2_15",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.15 • Core",
+      "pattern": "Irodori A2 L.15 場面表現",
+      "formation": "Daily Life & Workplace Unit 15 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.15 structure for \"Daily Life & Workplace Unit 15\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.15 (အခန်း 15 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.15 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]15課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 15.",
+        "mm": "အခန်း 15 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_16_01",
+      "lesson_id": "iro_a2_16",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.16 • Core",
+      "pattern": "Irodori A2 L.16 場面表現",
+      "formation": "Daily Life & Workplace Unit 16 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.16 structure for \"Daily Life & Workplace Unit 16\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.16 (အခန်း 16 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.16 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]16課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 16.",
+        "mm": "အခန်း 16 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_17_01",
+      "lesson_id": "iro_a2_17",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.17 • Core",
+      "pattern": "Irodori A2 L.17 場面表現",
+      "formation": "Daily Life & Workplace Unit 17 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.17 structure for \"Daily Life & Workplace Unit 17\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.17 (အခန်း 17 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.17 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]17課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 17.",
+        "mm": "အခန်း 17 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_18_01",
+      "lesson_id": "iro_a2_18",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.18 • Core",
+      "pattern": "Irodori A2 L.18 場面表現",
+      "formation": "Daily Life & Workplace Unit 18 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.18 structure for \"Daily Life & Workplace Unit 18\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.18 (အခန်း 18 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.18 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]18課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 18.",
+        "mm": "အခန်း 18 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_19_01",
+      "lesson_id": "iro_a2_19",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.19 • Core",
+      "pattern": "Irodori A2 L.19 場面表現",
+      "formation": "Daily Life & Workplace Unit 19 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.19 structure for \"Daily Life & Workplace Unit 19\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.19 (အခန်း 19 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.19 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]19課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 19.",
+        "mm": "အခန်း 19 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_20_01",
+      "lesson_id": "iro_a2_20",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.20 • Core",
+      "pattern": "Irodori A2 L.20 場面表現",
+      "formation": "Daily Life & Workplace Unit 20 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.20 structure for \"Daily Life & Workplace Unit 20\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.20 (အခန်း 20 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.20 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]20課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 20.",
+        "mm": "အခန်း 20 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_21_01",
+      "lesson_id": "iro_a2_21",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.21 • Core",
+      "pattern": "Irodori A2 L.21 場面表現",
+      "formation": "Daily Life & Workplace Unit 21 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.21 structure for \"Daily Life & Workplace Unit 21\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.21 (အခန်း 21 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.21 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]21課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 21.",
+        "mm": "အခန်း 21 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_22_01",
+      "lesson_id": "iro_a2_22",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.22 • Core",
+      "pattern": "Irodori A2 L.22 場面表現",
+      "formation": "Daily Life & Workplace Unit 22 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.22 structure for \"Daily Life & Workplace Unit 22\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.22 (အခန်း 22 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.22 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]22課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 22.",
+        "mm": "အခန်း 22 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_23_01",
+      "lesson_id": "iro_a2_23",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.23 • Core",
+      "pattern": "Irodori A2 L.23 場面表現",
+      "formation": "Daily Life & Workplace Unit 23 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.23 structure for \"Daily Life & Workplace Unit 23\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.23 (အခန်း 23 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.23 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]23課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 23.",
+        "mm": "အခန်း 23 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_24_01",
+      "lesson_id": "iro_a2_24",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.24 • Core",
+      "pattern": "Irodori A2 L.24 場面表現",
+      "formation": "Daily Life & Workplace Unit 24 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.24 structure for \"Daily Life & Workplace Unit 24\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.24 (အခန်း 24 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.24 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]24課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 24.",
+        "mm": "အခန်း 24 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_25_01",
+      "lesson_id": "iro_a2_25",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.25 • Core",
+      "pattern": "Irodori A2 L.25 場面表現",
+      "formation": "Daily Life & Workplace Unit 25 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.25 structure for \"Daily Life & Workplace Unit 25\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.25 (အခန်း 25 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.25 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]25課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 25.",
+        "mm": "အခန်း 25 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_26_01",
+      "lesson_id": "iro_a2_26",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.26 • Core",
+      "pattern": "Irodori A2 L.26 場面表現",
+      "formation": "Daily Life & Workplace Unit 26 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.26 structure for \"Daily Life & Workplace Unit 26\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.26 (အခန်း 26 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.26 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]26課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 26.",
+        "mm": "အခန်း 26 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_27_01",
+      "lesson_id": "iro_a2_27",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.27 • Core",
+      "pattern": "Irodori A2 L.27 場面表現",
+      "formation": "Daily Life & Workplace Unit 27 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.27 structure for \"Daily Life & Workplace Unit 27\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.27 (အခန်း 27 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.27 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]27課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 27.",
+        "mm": "အခန်း 27 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_28_01",
+      "lesson_id": "iro_a2_28",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.28 • Core",
+      "pattern": "Irodori A2 L.28 場面表現",
+      "formation": "Daily Life & Workplace Unit 28 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.28 structure for \"Daily Life & Workplace Unit 28\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.28 (အခန်း 28 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.28 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]28課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 28.",
+        "mm": "အခန်း 28 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_29_01",
+      "lesson_id": "iro_a2_29",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.29 • Core",
+      "pattern": "Irodori A2 L.29 場面表現",
+      "formation": "Daily Life & Workplace Unit 29 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.29 structure for \"Daily Life & Workplace Unit 29\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.29 (အခန်း 29 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.29 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]29課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 29.",
+        "mm": "အခန်း 29 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_30_01",
+      "lesson_id": "iro_a2_30",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.30 • Core",
+      "pattern": "Irodori A2 L.30 場面表現",
+      "formation": "Daily Life & Workplace Unit 30 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.30 structure for \"Daily Life & Workplace Unit 30\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.30 (အခန်း 30 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.30 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]30課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 30.",
+        "mm": "အခန်း 30 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_31_01",
+      "lesson_id": "iro_a2_31",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.31 • Core",
+      "pattern": "Irodori A2 L.31 場面表現",
+      "formation": "Daily Life & Workplace Unit 31 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.31 structure for \"Daily Life & Workplace Unit 31\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.31 (အခန်း 31 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.31 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]31課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 31.",
+        "mm": "အခန်း 31 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_32_01",
+      "lesson_id": "iro_a2_32",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.32 • Core",
+      "pattern": "Irodori A2 L.32 場面表現",
+      "formation": "Daily Life & Workplace Unit 32 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.32 structure for \"Daily Life & Workplace Unit 32\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.32 (အခန်း 32 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.32 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]32課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 32.",
+        "mm": "အခန်း 32 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_33_01",
+      "lesson_id": "iro_a2_33",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.33 • Core",
+      "pattern": "Irodori A2 L.33 場面表現",
+      "formation": "Daily Life & Workplace Unit 33 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.33 structure for \"Daily Life & Workplace Unit 33\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.33 (အခန်း 33 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.33 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]33課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 33.",
+        "mm": "အခန်း 33 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_34_01",
+      "lesson_id": "iro_a2_34",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.34 • Core",
+      "pattern": "Irodori A2 L.34 場面表現",
+      "formation": "Daily Life & Workplace Unit 34 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.34 structure for \"Daily Life & Workplace Unit 34\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.34 (အခန်း 34 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.34 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]34課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 34.",
+        "mm": "အခန်း 34 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_35_01",
+      "lesson_id": "iro_a2_35",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.35 • Core",
+      "pattern": "Irodori A2 L.35 場面表現",
+      "formation": "Daily Life & Workplace Unit 35 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.35 structure for \"Daily Life & Workplace Unit 35\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.35 (အခန်း 35 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.35 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]35課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 35.",
+        "mm": "အခန်း 35 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    },
+    {
+      "id": "g_iro_a2_36_01",
+      "lesson_id": "iro_a2_36",
+      "levels": [
+        "JFT_A2"
+      ],
+      "tag": "Irodori A2 L.36 • Core",
+      "pattern": "Irodori A2 L.36 場面表現",
+      "formation": "Daily Life & Workplace Unit 36 — Core Pattern + Polite Ending (～ます / ～です)",
+      "textbook": {
+        "en": "Essential Irodori A2 L.36 structure for \"Daily Life & Workplace Unit 36\". Practice both affirmative and polite negative forms in daily context.",
+        "mm": "Irodori A2 L.36 (အခန်း 36 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော) တွင် အသုံးများသော ဝါကျတည်ဆောက်ပုံနှင့် ယဉ်ကျေးသော စကားပြောပုံစံ ဖြစ်ပါသည်။"
+      },
+      "teacher_note": {
+        "title": "Irodori A2 L.36 · Self-Study Tip & Exam Note",
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။",
+        "source": "Akariz Sensei Note"
+      },
+      "example": {
+        "jp": "生活[せいかつ]と仕事[しごと]・第[だい]36課[か]の表[ひょう]現[げん]をよく使[つか]います。",
+        "en": "We often use expressions from Daily Life & Workplace Unit 36.",
+        "mm": "အခန်း 36 - နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင်သုံး စကားပြော မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။"
+      }
+    }
+  ]
+}
