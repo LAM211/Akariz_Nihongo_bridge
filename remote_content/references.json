@@ -1,0 +1,201 @@
+{
+  "kana_preview": [
+    {
+      "display": "あ / ア",
+      "romaji": "a"
+    },
+    {
+      "display": "い / イ",
+      "romaji": "i"
+    },
+    {
+      "display": "う / ウ",
+      "romaji": "u"
+    },
+    {
+      "display": "え / エ",
+      "romaji": "e"
+    },
+    {
+      "display": "お / オ",
+      "romaji": "o"
+    },
+    {
+      "display": "か / カ",
+      "romaji": "ka"
+    },
+    {
+      "display": "き / キ",
+      "romaji": "ki"
+    },
+    {
+      "display": "く / ク",
+      "romaji": "ku"
+    },
+    {
+      "display": "け / ケ",
+      "romaji": "ke"
+    },
+    {
+      "display": "こ / コ",
+      "romaji": "ko"
+    },
+    {
+      "display": "さ / サ",
+      "romaji": "sa"
+    },
+    {
+      "display": "し / シ",
+      "romaji": "shi"
+    },
+    {
+      "display": "す / ス",
+      "romaji": "su"
+    },
+    {
+      "display": "せ / セ",
+      "romaji": "se"
+    },
+    {
+      "display": "そ / ソ",
+      "romaji": "so"
+    },
+    {
+      "display": "た / タ",
+      "romaji": "ta"
+    },
+    {
+      "display": "ち / チ",
+      "romaji": "chi"
+    },
+    {
+      "display": "つ / ツ",
+      "romaji": "tsu"
+    },
+    {
+      "display": "て / テ",
+      "romaji": "te"
+    },
+    {
+      "display": "と / ト",
+      "romaji": "to"
+    },
+    {
+      "display": "な / ナ",
+      "romaji": "na"
+    },
+    {
+      "display": "に / ニ",
+      "romaji": "ni"
+    },
+    {
+      "display": "ぬ / ヌ",
+      "romaji": "nu"
+    },
+    {
+      "display": "ね / ネ",
+      "romaji": "ne"
+    },
+    {
+      "display": "の / ノ",
+      "romaji": "no"
+    },
+    {
+      "display": "は / ハ",
+      "romaji": "ha"
+    },
+    {
+      "display": "ひ / ヒ",
+      "romaji": "hi"
+    },
+    {
+      "display": "ふ / フ",
+      "romaji": "fu"
+    },
+    {
+      "display": "へ / ヘ",
+      "romaji": "he"
+    },
+    {
+      "display": "ほ / ホ",
+      "romaji": "ho"
+    },
+    {
+      "display": "ま / マ",
+      "romaji": "ma"
+    },
+    {
+      "display": "み / ミ",
+      "romaji": "mi"
+    },
+    {
+      "display": "む / ム",
+      "romaji": "mu"
+    },
+    {
+      "display": "め / メ",
+      "romaji": "me"
+    },
+    {
+      "display": "も / モ",
+      "romaji": "mo"
+    },
+    {
+      "display": "や / ヤ",
+      "romaji": "ya"
+    },
+    {
+      "display": "ゆ / ユ",
+      "romaji": "yu"
+    },
+    {
+      "display": "よ / ヨ",
+      "romaji": "yo"
+    },
+    {
+      "display": "ら / ラ",
+      "romaji": "ra"
+    },
+    {
+      "display": "り / リ",
+      "romaji": "ri"
+    },
+    {
+      "display": "る / ル",
+      "romaji": "ru"
+    },
+    {
+      "display": "れ / レ",
+      "romaji": "re"
+    },
+    {
+      "display": "ろ / ロ",
+      "romaji": "ro"
+    },
+    {
+      "display": "わ / ワ",
+      "romaji": "wa"
+    },
+    {
+      "display": "を / ヲ",
+      "romaji": "wo"
+    },
+    {
+      "display": "ん / ン",
+      "romaji": "n"
+    }
+  ],
+  "curriculum_tracks": [
+    {
+      "track": "JLPT N5 & N4 Track",
+      "books": "Minna no Nihongo I (L.1–25) & II (L.26–50)",
+      "description_mm": "JLPT N5 နှင့် N4 စာမေးပွဲအတွက် အခန်း ၅၀ စလုံးကို စနစ်တကျ လေ့လာရန်"
+    },
+    {
+      "track": "JFT-Basic A1 & A2 Track",
+      "books": "Irodori Starter (L.1–18) & Elementary 1–2 (L.1–36)",
+      "description_mm": "ဂျပန်နိုင်ငံ နေ့စဉ်ဘဝနှင့် လုပ်ငန်းခွင် စကားပြောစွမ်းရည်အတွက် Can-do အခြေခံသင်ရိုး"
+    }
+  ],
+  "study_tables": []
+}
