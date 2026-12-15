@@ -1,0 +1,121 @@
+{
+  "lesson_id": "iro_a1_01",
+  "jlpt_level": "NONE",
+  "jft_level": "JFT_A1",
+  "theme_tag": "Irodori A1 L.1",
+  "title": {
+    "jp": "日本語[にほんご]で何[なん]と言[い]いますか",
+    "en": "Lesson 1: Classroom Expressions & Greetings",
+    "mm": "အခန်း ၁ - စာသင်ခန်းသုံး စကားနှင့် နှုတ်ဆက်ခြင်း"
+  },
+  "can_do": {
+    "en": "Use everyday greetings and ask how to say something in Japanese.",
+    "mm": "နေ့စဉ်နှုတ်ဆက်စကားများနှင့် ဂျပန်လို ဘယ်လိုခေါ်လဲဟု မေးမြန်းတတ်မည်။"
+  },
+  "vocab_ids": [
+    "v_iro_a1_01"
+  ],
+  "kanji_ids": [
+    "k_mnn01_02",
+    "k_mnn01_04"
+  ],
+  "grammar_ids": [
+    "g_iro_a1_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_iro_a1_01",
+      "jp": "すみません、もう一度お願いします。",
+      "furigana": "すみません、もう一[いち]度[ど]お願[ねが]いします。",
+      "en": "Excuse me, once more please.",
+      "mm": "တစ်ဆိတ်လောက်၊ နောက်တစ်ကြိမ် ထပ်ပြောပေးပါဦး။",
+      "nuance": {
+        "en": "Essential survival phrase when you miss a word in conversation.",
+        "mm": "နားမလည်လိုက်သည့်အခါ ယဉ်ကျေးစွာ ပြန်ပြောခိုင်းသည့် အသုံးဝင်ဆုံးစကားစု ဖြစ်ပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_iro_a1_01",
+      "topic_tag": "Orientation Card",
+      "title": {
+        "jp": "日本語クラスの案内",
+        "en": "Japanese Class Orientation Note",
+        "mm": "ဂျပန်စာအတန်း လမ်းညွှန်မှတ်စု"
+      },
+      "passage": {
+        "jp": "クラスの時間は毎週月曜日と木曜日の夜7時からです。分からない言葉があるときは、「これは日本語で何ですか」と聞いてください。",
+        "furigana": "クラスの時[じ]間[かん]は毎[まい]週[しゅう]月[げつ]曜[よう]日[び]と木[もく]曜[よう]日[び]の夜[よる]7時[じ]からです。分[わ]からない言[こと]葉[ば]があるときは、「これは日[に]本[ほん]語[ご]で何[なん]ですか」と聞[き]いてください。",
+        "en": "Class starts every Monday and Thursday at 7 p.m. When you encounter an unknown word, please ask \"What is this in Japanese?\".",
+        "mm": "အတန်းချိန်မှာ အပတ်စဉ် တနင်္လာနှင့် ကြာသပတေး ည ၇ နာရီ ဖြစ်ပါသည်။ နားမလည်သော စကားလုံးရှိပါက \"ဒါ ဂျပန်လို ဘာလဲ\" ဟု မေးမြန်းနိုင်ပါသည်။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "rq_iro_a1_01",
+          "question": {
+            "jp": "クラスは何時からですか。",
+            "furigana": "クラスは何[なん]時[じ]からですか。",
+            "en": "What time does class start?",
+            "mm": "အတန်း ဘယ်နှနာရီကနေ စလဲ။"
+          },
+          "options": [
+            {
+              "jp": "朝7時",
+              "furigana": "朝[あさ]7時[じ]",
+              "mm": "မနက် ၇ နာရီ"
+            },
+            {
+              "jp": "夜7時",
+              "furigana": "夜[よる]7時[じ]",
+              "mm": "ည ၇ နာရီ"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "「夜7時からです」 ဟု ဖော်ပြထားပါသည်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_iro_a1_01",
+      "title": {
+        "jp": "パン屋[や]さんで",
+        "en": "At the Neighborhood Bakery",
+        "mm": "ရပ်ကွက်ထဲက ပေါင်မုန့်ဆိုင်တွင်"
+      },
+      "scene": {
+        "setting": "Cozy neighborhood bakery and fruit counter",
+        "visual_description_en": "A customer smiling and pointing at fresh bread at a cozy neighborhood bakery counter.",
+        "visual_description_mm": "သန့်ရှင်းသပ်ရပ်သော ပေါင်မုန့်ဆိုင်တွင် ဝယ်သူက ပေါင်မုန့်ကို ညွှန်ပြပြီး မေးမြန်းဝယ်ယူနေပုံ။",
+        "image_prompt": "Cozy neighborhood bakery and fruit counter, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_iro_a1_01.jpg",
+      "audio_file": "lst_iro_a1_01.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "客 (Customer)",
+          "role": "learner",
+          "voice_gender": "male",
+          "jp": "すみません、これは日本語で何と言いますか。",
+          "furigana": "すみません、これは日[に]本[ほん]語[ご]で何[なん]と言[い]いますか。",
+          "en": "Excuse me, what do you call this in Japanese?",
+          "mm": "တစ်ဆိတ်လောက်၊ ဒါကို ဂျပန်လို ဘယ်လိုခေါ်ပါသလဲ။"
+        },
+        {
+          "turn": 2,
+          "speaker": "店員 (Clerk)",
+          "role": "staff",
+          "voice_gender": "female",
+          "jp": "メロンパンですよ。おいしいですよ。",
+          "furigana": "メロンパンですよ。おいしいですよ。",
+          "en": "That is melon-pan. It is delicious!",
+          "mm": "မယ်လွန်ပန် (Melon-pan) ပါရှင့်။ အရမ်းစားကောင်းပါတယ်။"
+        }
+      ],
+      "quiz": []
+    }
+  ]
+}
