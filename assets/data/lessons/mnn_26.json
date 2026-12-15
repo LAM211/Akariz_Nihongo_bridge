@@ -1,0 +1,151 @@
+{
+  "lesson_id": "mnn_26",
+  "jlpt_level": "N4",
+  "jft_level": "NONE",
+  "theme_tag": "Minna L.26",
+  "title": {
+    "jp": "ゴミの出し方[かた]・～んです",
+    "en": "Lesson 26: Explaining Reasons & Garbage Rules (~n desu)",
+    "mm": "အခန်း ၂၆ - အကြောင်းပြချက် ရှင်းပြခြင်းနှင့် ～んです ပုံစံ"
+  },
+  "can_do": {
+    "en": "Ask for explanations politely and explain reasons or situations with ～んです.",
+    "mm": "အကြောင်းအရာတစ်ခုကို မေးမြန်းစုံစမ်းခြင်းနှင့် ～んです သုံးပြီး ရှင်းပြခြင်းများ ပြုလုပ်နိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_mnn26_01",
+    "v_mnn26_02"
+  ],
+  "kanji_ids": [
+    "k_mnn26_01",
+    "k_mnn26_02"
+  ],
+  "grammar_ids": [
+    "g_mnn26_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_mnn26_01",
+      "jp": "どうしたんですか。— ちょっと頭が痛いんです。",
+      "furigana": "どうしたんですか。— ちょっと頭[あたま]が痛[いた]いんです。",
+      "en": "What is the matter? — I have a slight headache.",
+      "mm": "ဘာဖြစ်လို့ပါလဲ။ — ခေါင်းနည်းနည်းကိုက်နေလို့ပါ။",
+      "nuance": {
+        "en": "～んです adds a seeking/giving explanation tone to natural speech.",
+        "mm": "～んです သည် တစ်ဖက်သား၏ အခြေအနေကို စိတ်ဝင်တစား မေးမြန်းခြင်း သို့မဟုတ် အကြောင်းပြချက်ရှင်းပြခြင်းတွင် သုံးပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_mnn_26",
+      "topic_tag": "Apartment Notice",
+      "title": {
+        "jp": "マンションのゴミ出[だ]しルール",
+        "en": "Apartment Garbage Separation Rules",
+        "mm": "တိုက်ခန်း အမှိုက်ပစ်စည်းကမ်း"
+      },
+      "passage": {
+        "jp": "燃えるゴミは火曜日と金曜日です。朝8時までに緑のネットの下に出してください。ペットボトルは水曜日です。分からないときは管理人さんに聞いてください。",
+        "furigana": "燃[も]えるゴミは火[か]曜[よう]日[び]と金[きん]曜[よう]日[び]です。朝[あさ]8時[じ]までに緑[みどり]のネットの下[した]に出[だ]してください。ペットボトルは水[すい]曜[よう]日[び]です。分[わ]からないときは管[かん]理[り]人[にん]さんに聞[き]いてください。",
+        "en": "Burnable garbage is on Tuesday and Friday. Put it under the green net by 8 a.m. Plastic bottles are on Wednesday. When unsure, please ask the building manager.",
+        "mm": "မီးရှို့နိုင်သောအမှိုက်သည် အင်္ဂါနှင့် သောကြာနေ့များ ဖြစ်ပါသည်။ မနက် ၈ နာရီမတိုင်ခင် အစိမ်းရောင်ပိုက်ကွန်အောက်တွင် ထုတ်ထားပေးပါ။ ပလတ်စတစ်ရေသန့်ဘူးများမှာ ဗုဒ္ဓဟူးနေ့ ဖြစ်ပါသည်။ နားမလည်ပါက တိုက်ခန်းတာဝန်ခံကို မေးမြန်းပါ။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "rq_mnn26_01",
+          "question": {
+            "jp": "ペットボトルはいつ出しますか。",
+            "furigana": "ペットボトルはいつ出[だ]しますか。",
+            "en": "When do you put out plastic bottles?",
+            "mm": "ပလတ်စတစ်ဘူးတွေကို ဘယ်နေ့မှာ ပစ်ရမလဲ။"
+          },
+          "options": [
+            {
+              "jp": "火曜日",
+              "furigana": "火[か]曜[よう]日[び]",
+              "mm": "အင်္ဂါနေ့"
+            },
+            {
+              "jp": "水曜日",
+              "furigana": "水[すい]曜[よう]日[び]",
+              "mm": "ဗုဒ္ဓဟူးနေ့"
+            },
+            {
+              "jp": "金曜日",
+              "furigana": "金[きん]曜[よう]日[び]",
+              "mm": "သောကြာနေ့"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "「ペットボトルは水曜日です」 ဟု ဖော်ပြထားပါသည်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_mnn_26",
+      "title": {
+        "jp": "管理人さんの前で",
+        "en": "At the Recycling Station",
+        "mm": "အမှိုက်ခွဲပစ်သည့်နေရာတွင်"
+      },
+      "scene": {
+        "setting": "Clean apartment recycling area near a neighborhood station",
+        "visual_description_en": "A young resident talking politely with the Japanese apartment manager next to color-coded recycling bins.",
+        "visual_description_mm": "နေထိုင်သူလူငယ်က တိုက်ခန်းတာဝန်ခံကို ပလတ်စတစ်နှင့် သံဘူးအမှိုက်ခွဲပစ်ပုံ မေးမြန်းနေပုံ။",
+        "image_prompt": "Clean apartment recycling area near a neighborhood station, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_mnn_26.jpg",
+      "audio_file": "lst_mnn_26.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "ヤミン (Yamin)",
+          "role": "learner",
+          "voice_gender": "female",
+          "jp": "すみません、ペットボトルはどこに出せばいいんですか。",
+          "furigana": "すみません、ペットボトルはどこに出[だ]せばいいんですか。",
+          "en": "Excuse me, where should I put plastic bottles?",
+          "mm": "တစ်ဆိတ်လောက်၊ ပလတ်စတစ်ရေသန့်ဘူးတွေကို ဘယ်နားမှာ ပစ်ရမှာလဲရှင့်။"
+        },
+        {
+          "turn": 2,
+          "speaker": "管理人 (Manager)",
+          "role": "staff",
+          "voice_gender": "male",
+          "jp": "緑のボックスに入れてください。空き缶は黄色ですよ。",
+          "furigana": "緑[みどり]のボックスに入[い]れてください。空[あ]き缶[かん]は黄[き]色[いろ]ですよ。",
+          "en": "Please put them in the green bin. Empty cans go in the yellow one.",
+          "mm": "အစိမ်းရောင်ပုံးထဲ ထည့်ပေးပါ။ သံဘူးအလွတ်တွေကတော့ အဝါရောင်ပုံးပါ။"
+        }
+      ],
+      "quiz": [
+        {
+          "quiz_id": "q_mnn26_01",
+          "question": {
+            "jp": "空き缶は何色のボックスに入れますか。",
+            "furigana": "空[あ]き缶[かん]は何[なに]色[いろ]のボックスに入[い]れますか。",
+            "en": "Which colored bin do empty cans go into?",
+            "mm": "သံဘူးအလွတ်တွေကို ဘယ်အရောင်ပုံးထဲ ထည့်ရမလဲ။"
+          },
+          "options": [
+            {
+              "jp": "緑",
+              "furigana": "緑[みどり]",
+              "mm": "အစိမ်းရောင်"
+            },
+            {
+              "jp": "黄色",
+              "furigana": "黄[き]色[いろ]",
+              "mm": "အဝါရောင်"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "「空き缶は黄色ですよ」 ဟု ပြောထားပါသည်။"
+        }
+      ]
+    }
+  ]
+}

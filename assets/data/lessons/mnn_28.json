@@ -1,0 +1,156 @@
+{
+  "lesson_id": "mnn_28",
+  "jlpt_level": "N4",
+  "jft_level": "NONE",
+  "theme_tag": "Minna L.28",
+  "title": {
+    "jp": "～ながら・～し、～し",
+    "en": "Simultaneous Actions & Listing Reasons",
+    "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း"
+  },
+  "can_do": {
+    "en": "Understand and use key expressions from Simultaneous Actions & Listing Reasons.",
+    "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း မှ အဓိက ဝေါဟာရနှင့် ဝါကျပုံစံများကို လက်တွေ့အသုံးချနိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_mnn_28_01"
+  ],
+  "kanji_ids": [
+    "k_core_uru",
+    "k_core_tsukuru"
+  ],
+  "grammar_ids": [
+    "g_mnn_28_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_mnn_28_01",
+      "jp": "～ながら・～し、～しの表現をよく使います。",
+      "furigana": "～ながら・～し、～しの表[ひょう]現[げん]をよく使[つか]います。",
+      "en": "We often use expressions from Simultaneous Actions & Listing Reasons.",
+      "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။",
+      "nuance": {
+        "en": "Listen carefully to particle placement and practice speaking aloud in both polite and natural Japanese.",
+        "mm": "ဤအခန်း၏ Particle နေရာအထားအသိုနှင့် ယဉ်ကျေးသောစကားပြောပုံစံကို အသံထွက်ဖတ်၍ လေ့ကျင့်ပါ။"
+      }
+    },
+    {
+      "id": "s_mnn_28_02",
+      "jp": "すみません、連絡について確認してもいいですか。",
+      "furigana": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+      "en": "Excuse me, may I check regarding contact / notice?",
+      "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။",
+      "nuance": {
+        "en": "Polite everyday phrasing used in conversations.",
+        "mm": "နေ့စဉ်စကားပြောတွင် ယဉ်ကျေးစွာ ပြောဆိုသည့်ပုံစံ ဖြစ်ပါသည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_mnn_28_01",
+      "topic_tag": "Minna L.28 Reading",
+      "title": {
+        "jp": "～ながら・～し、～し",
+        "en": "Simultaneous Actions & Listing Reasons — Short Passage",
+        "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း — စာဖတ်လေ့ကျင့်ခန်း"
+      },
+      "passage": {
+        "jp": "～ながら・～し、～しの表現をよく使います。 すみません、連絡について確認してもいいですか。 はい、もちろんです。いっしょに確認しましょう。",
+        "furigana": "～ながら・～し、～しの表[ひょう]現[げん]をよく使[つか]います。 すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。 はい、もちろんです。いっしょに確[かく]認[にん]しましょう。",
+        "en": "We often use expressions from Simultaneous Actions & Listing Reasons. Excuse me, may I check regarding contact / notice? Yes, of course. Let’s check it together.",
+        "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း မှ စကားပြောအသုံးအနှုန်းများကို မကြာခဏ အသုံးပြုပါသည်။ တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။ ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "q_rd_mnn_28",
+          "question": {
+            "jp": "本文の内容に合うものはどれですか。",
+            "furigana": "本[ほん]文[ぶん]の内[ない]容[よう]に合[あ]うものはどれですか。",
+            "en": "Which statement matches the passage?",
+            "mm": "စာပိုဒ်၏ အကြောင်းအရာနှင့် ကိုက်ညီသော အဖြေကို ရွေးပါ။"
+          },
+          "options": [
+            {
+              "jp": "はい、もちろんです。いっしょに確認しましょう。",
+              "furigana": "はい、もちろんです。いっしょに確[かく]認[にん]しましょう。",
+              "mm": "ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။"
+            },
+            {
+              "jp": "確認しませんでした。",
+              "furigana": "確[かく]認[にん]しませんでした。",
+              "mm": "စစ်ဆေးအတည်ပြုခြင်း မလုပ်ခဲ့ပါ။"
+            }
+          ],
+          "correct_index": 0,
+          "explanation_mm": "မှန်ကန်သောအဖြေမှာ (1) ဖြစ်ပါသည် — ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_mnn_28_01",
+      "title": {
+        "jp": "Minna L.28 会話",
+        "en": "Simultaneous Actions & Listing Reasons Listening Practice",
+        "mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း — နားထောင်လေ့ကျင့်ခန်း"
+      },
+      "scene": {
+        "setting": "Minna L.28 • Everyday Dialogue Scene",
+        "visual_description_en": "Textbook scene illustration for Simultaneous Actions & Listing Reasons (hosted remotely on remote_content/listening_media/).",
+        "visual_description_mm": "အခန်း ၂၈ - တစ်ပြိုင်နက်လုပ်ခြင်းနှင့် အကြောင်းပြချက်စုစည်းခြင်း အတွက် သရုပ်ဖော်ပုံနှင့် နားထောင်ခန်း MP3 ကို Remote Server မှ Offline Cache ဆွဲသိမ်းနိုင်ပါသည်။",
+        "image_prompt": "Minna L.28 • Everyday Dialogue Scene, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_mnn_28_01.jpg",
+      "audio_file": "lst_mnn_28_01.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "Yamin",
+          "role": "Learner",
+          "voice_gender": "female",
+          "jp": "すみません、連絡について確認してもいいですか。",
+          "furigana": "すみません、連[れん]絡[らく]について確[かく]認[にん]してもいいですか。",
+          "en": "Excuse me, may I check regarding contact / notice?",
+          "mm": "တစ်ဆိတ်လောက်၊ ဆက်သွယ်အကြောင်းကြားခြင်း နဲ့ပတ်သက်ပြီး စစ်ဆေးမေးမြန်းလို့ ရမလားရှင့်။"
+        },
+        {
+          "turn": 2,
+          "speaker": "Ken",
+          "role": "Partner",
+          "voice_gender": "male",
+          "jp": "はい、もちろんです。いっしょに確認しましょう。",
+          "furigana": "はい、もちろんです。いっしょに確[かく]認[にん]しましょう。",
+          "en": "Yes, of course. Let’s check it together.",
+          "mm": "ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။"
+        }
+      ],
+      "quiz": [
+        {
+          "quiz_id": "q_lst_mnn_28",
+          "question": {
+            "jp": "会話のあと、二人はどうしますか。",
+            "furigana": "会[かい]話[わ]のあと、二[ふた]人[り]はどうしますか。",
+            "en": "What do the two speakers agree to do?",
+            "mm": "စကားပြောပြီးနောက် နှစ်ဦးသား ဘာလုပ်ကြမည်နည်း။"
+          },
+          "options": [
+            {
+              "jp": "はい、もちろんです。いっしょに確認しましょう。",
+              "furigana": "はい、もちろんです。いっしょに確[かく]認[にん]しましょう。",
+              "mm": "ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။"
+            },
+            {
+              "jp": "何もしません。",
+              "furigana": "何[なに]もしません。",
+              "mm": "ဘာမှ မလုပ်ပါ။"
+            }
+          ],
+          "correct_index": 0,
+          "explanation_mm": "ဟုတ်ကဲ့၊ ရပါတယ်ခင်ဗျာ။ အတူတူ စစ်ဆေးကြည့်ကြရအောင်။ ဟု သဘောတူခဲ့ကြပါသည်။"
+        }
+      ]
+    }
+  ]
+}

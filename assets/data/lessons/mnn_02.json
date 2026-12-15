@@ -1,0 +1,162 @@
+{
+  "lesson_id": "mnn_02",
+  "jlpt_level": "N5",
+  "jft_level": "NONE",
+  "theme_tag": "Minna L.2",
+  "title": {
+    "jp": "これは何[なん]ですか・ものと言[こと]葉[ば]",
+    "en": "Lesson 2: Demonstratives & Everyday Items",
+    "mm": "အခန်း ၂ - ညွှန်ပြနာမ်စားများနှင့် နေ့စဉ်သုံးပစ္စည်းများ"
+  },
+  "can_do": {
+    "en": "Ask what everyday items are, clarify choices, and explain who owns an item.",
+    "mm": "နေ့စဉ်သုံးပစ္စည်းများ၏ အမည်၊ ပိုင်ရှင်နှင့် ရွေးချယ်မေးမြန်းမှုများကို ပြောဆိုနိုင်မည်။"
+  },
+  "vocab_ids": [
+    "v_mnn02_01",
+    "v_mnn02_02"
+  ],
+  "kanji_ids": [
+    "k_mnn02_01",
+    "k_mnn02_02"
+  ],
+  "grammar_ids": [
+    "g_mnn02_01"
+  ],
+  "sample_sentences": [
+    {
+      "id": "s_mnn02_01",
+      "jp": "これは日本語の辞書ですか。— はい、そうです。",
+      "furigana": "これは日[に]本[ほん]語[ご]の辞[じ]書[しょ]ですか。— はい、そうです。",
+      "en": "Is this a Japanese dictionary? — Yes, it is.",
+      "mm": "ဒါက ဂျပန်စာ အဘိဓာန်လား။ — ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။",
+      "nuance": {
+        "en": "Use そう to confirm a noun predicate concisely.",
+        "mm": "Noun မေးခွန်းကို အတိုချုံး အတည်ပြုဖြေလိုလျှင် はい、そうです ဟု ဖြေနိုင်ပါသည်။"
+      }
+    },
+    {
+      "id": "s_mnn02_02",
+      "jp": "それは手帳ですか、ノートですか。— ノートです。",
+      "furigana": "それは手[て]帳[ちょう]ですか、ノートですか。— ノートです。",
+      "en": "Is that a pocket planner or a notebook? — It is a notebook.",
+      "mm": "အဲဒါက လက်ကိုင်မှတ်စုစာအုပ်လား၊ ဗလာစာအုပ်လား။ — ဗလာစာအုပ်ပါ။",
+      "nuance": {
+        "en": "Aですか、Bですか asks the listener to choose between A and B.",
+        "mm": "Aですか、Bですか ပုံစံတွင် はい/いいえ မဖြေဘဲ A သို့မဟုတ် B ကို တိုက်ရိုက်ရွေးဖြေရပါမည်။"
+      }
+    }
+  ],
+  "reading": [
+    {
+      "reading_id": "rd_mnn_02",
+      "topic_tag": "Lost & Found Memo",
+      "title": {
+        "jp": "教[きょう]室[しつ]の忘[わす]れ物[もの]メモ",
+        "en": "Classroom Lost-and-Found Memo",
+        "mm": "စာသင်ခန်းထဲ ကျန်ခဲ့သော ပစ္စည်းမှတ်စု"
+      },
+      "passage": {
+        "jp": "これは教室の机の上の忘れ物です。黒いペンはサントスさんのです。青いノートはミャオさんのです。あの傘はだれのですか。先生の傘じゃありません。たぶんケンさんの傘です。",
+        "furigana": "これは教[きょう]室[しつ]の机[つくえ]の上[うえ]の忘[わす]れ物[もの]です。黒[くろ]いペンはサントスさんのです。青[あお]いノートはミャオさんのです。あの傘[かさ]はだれのですか。先[せん]生[せい]の傘[かさ]じゃありません。たぶんケンさんの傘[かさ]です。",
+        "en": "These are items left on the classroom desk. The black pen belongs to Santos. The blue notebook belongs to Mya. Whose umbrella is that? It is not the teacher’s umbrella; it is probably Ken’s umbrella.",
+        "mm": "ဒါတွေက စာသင်ခန်း စားပွဲပေါ်မှာ ကျန်ခဲ့တဲ့ ပစ္စည်းတွေပါ။ ဘောပင်အနက်က ဆန်တို့စ်စံရဲ့ဟာ ဖြစ်ပါတယ်။ စာအုပ်အပြာက မြစံရဲ့ဟာ ဖြစ်ပါတယ်။ ဟိုထီးက ဘယ်သူ့ဟာလဲ။ ဆရာ့ထီး မဟုတ်ပါဘူး။ ကန်စံရဲ့ထီး ဖြစ်နိုင်ပါတယ်။"
+      },
+      "quiz": [
+        {
+          "quiz_id": "rq_mnn02_01",
+          "question": {
+            "jp": "青いノートはだれのですか。",
+            "furigana": "青[あお]いノートはだれのですか。",
+            "en": "Whose blue notebook is it?",
+            "mm": "စာအုပ်အပြာက ဘယ်သူ့ဟာလဲ။"
+          },
+          "options": [
+            {
+              "jp": "サントスさんの",
+              "furigana": "サントスさんの",
+              "mm": "ဆန်တို့စ်စံရဲ့ဟာ"
+            },
+            {
+              "jp": "ミャオさんの",
+              "furigana": "ミャオさんの",
+              "mm": "မြစံရဲ့ဟာ"
+            },
+            {
+              "jp": "先生の",
+              "furigana": "先[せん]生[せい]の",
+              "mm": "ဆရာ့ဟာ"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "စာပိုဒ်ထဲတွင် 「青いノートはミャオさんのです」 ဟု ရေးထားပါသည်။"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "listening_id": "lst_mnn_02",
+      "title": {
+        "jp": "ラウンジのテーブルで",
+        "en": "At the Study Lounge Table",
+        "mm": "စာကြည့်ခန်း စားပွဲဝိုင်းတွင်"
+      },
+      "scene": {
+        "setting": "Sunny study lounge table with notebooks, pens, and dictionary",
+        "visual_description_en": "A bright study table holding a notebook, teal pen, Japanese pocket dictionary, smartphone, and warm tea cup.",
+        "visual_description_mm": "နေရောင်ခြည်ဝင်နေသော စာကြည့်ခန်း စားပွဲပေါ်တွင် ဗလာစာအုပ်၊ ဘောပင်၊ ဂျပန်အဘိဓာန်နှင့် လက်ဖက်ရည်ခွက်တို့ ရှိနေပုံ။",
+        "image_prompt": "Sunny study lounge table with notebooks, pens, and dictionary, clean Japanese textbook illustration, no text"
+      },
+      "image_file": "lst_mnn_02.jpg",
+      "audio_file": "lst_mnn_02.mp3",
+      "script": [
+        {
+          "turn": 1,
+          "speaker": "ヤミン (Yamin)",
+          "role": "learner",
+          "voice_gender": "female",
+          "jp": "すみません、この赤い本は何ですか。",
+          "furigana": "すみません、この赤[あか]い本[ほん]は何[なん]ですか。",
+          "en": "Excuse me, what is this red book?",
+          "mm": "တစ်ဆိတ်လောက်၊ ဒီစာအုပ်အနီက ဘာစာအုပ်လဲ။"
+        },
+        {
+          "turn": 2,
+          "speaker": "ケン (Ken)",
+          "role": "learner",
+          "voice_gender": "male",
+          "jp": "それは日本語の辞書です。わたしのです。",
+          "furigana": "それは日[に]本[ほん]語[ご]の辞[じ]書[しょ]です。わたしのです。",
+          "en": "That is a Japanese dictionary. It is mine.",
+          "mm": "အဲဒါက ဂျပန်စာ အဘိဓာန်ပါ။ ကျွန်တော့်ဟာ ဖြစ်ပါတယ်။"
+        }
+      ],
+      "quiz": [
+        {
+          "quiz_id": "q_mnn02_01",
+          "question": {
+            "jp": "赤い辞書はだれのですか。",
+            "furigana": "赤[あか]い辞[じ]書[しょ]はだれのですか。",
+            "en": "Whose red dictionary is it?",
+            "mm": "အဘိဓာန်အနီက ဘယ်သူ့ဟာလဲ။"
+          },
+          "options": [
+            {
+              "jp": "ヤミンさんの",
+              "furigana": "ヤミンさんの",
+              "mm": "ယမင်းစံရဲ့ဟာ"
+            },
+            {
+              "jp": "ケンさんの",
+              "furigana": "ケンさんの",
+              "mm": "ကန်စံရဲ့ဟာ"
+            }
+          ],
+          "correct_index": 1,
+          "explanation_mm": "ケン က 「わたしのです」 ဟု ပြောထားသောကြောင့် ကန်စံရဲ့ဟာ ဖြစ်ပါသည်။"
+        }
+      ]
+    }
+  ]
+}
